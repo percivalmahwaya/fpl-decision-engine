@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 242,
- "latest_snapshot": 247,
+ "latest_snapshot": 248,
  "prev_taken_at": "2026-11-26T16:58:45.706678+00:00",
- "latest_taken_at": "2026-11-28T17:36:23.893327+00:00",
+ "latest_taken_at": "2026-11-28T23:42:54.850734+00:00",
  "alerts": [
   {
    "element_id": 305,
@@ -19,7 +19,7 @@
    "name": "Bogle",
    "position": "DEF",
    "price": 4.9,
-   "owned": 12.8,
+   "owned": 12.7,
    "severity": "CRITICAL",
    "tag": "OWNED",
    "message": "RULED OUT (Suspended until 5 Dec)"
@@ -33,6 +33,16 @@
    "severity": "GOOD",
    "tag": "OWNED",
    "message": "improved 50% -> 75%"
+  },
+  {
+   "element_id": 418,
+   "name": "Maguire",
+   "position": "DEF",
+   "price": 4.5,
+   "owned": 4.5,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 5 Dec)"
   },
   {
    "element_id": 403,
@@ -73,6 +83,26 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
+  },
+  {
+   "element_id": 264,
+   "name": "Bobb",
+   "position": "MID",
+   "price": 5.5,
+   "owned": 0.5,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 25% (Groin injury - 25% chance of playing)"
+  },
+  {
+   "element_id": 102,
+   "name": "Yarmoliuk",
+   "position": "MID",
+   "price": 4.7,
+   "owned": 0.4,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Knock - 75% chance of playing)"
   },
   {
    "element_id": 108,
@@ -261,7 +291,7 @@
    "name": "João Pedro",
    "old": 7.6,
    "new": 7.5,
-   "owned": 26.1,
+   "owned": 26.0,
    "direction": "down"
   },
   {
@@ -282,14 +312,14 @@
    "name": "Calvert-Lewin",
    "old": 6.0,
    "new": 6.1,
-   "owned": 19.7,
+   "owned": 19.8,
    "direction": "up"
   },
   {
    "name": "Wirtz",
    "old": 7.4,
    "new": 7.6,
-   "owned": 17.5,
+   "owned": 17.6,
    "direction": "up"
   },
   {
@@ -303,14 +333,14 @@
    "name": "Hall",
    "old": 5.2,
    "new": 5.1,
-   "owned": 14.8,
+   "owned": 14.7,
    "direction": "down"
   },
   {
    "name": "Bogle",
    "old": 4.8,
    "new": 4.9,
-   "owned": 12.8,
+   "owned": 12.7,
    "direction": "up"
   },
   {

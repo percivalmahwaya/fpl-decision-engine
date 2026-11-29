@@ -1,15 +1,25 @@
 {
  "prev_snapshot": 245,
- "latest_snapshot": 249,
+ "latest_snapshot": 250,
  "prev_taken_at": "2026-11-27T23:29:49.817118+00:00",
- "latest_taken_at": "2026-11-29T07:34:47.043455+00:00",
+ "latest_taken_at": "2026-11-29T17:55:13.850594+00:00",
  "alerts": [
+  {
+   "element_id": 449,
+   "name": "Hall",
+   "position": "DEF",
+   "price": 5.1,
+   "owned": 14.8,
+   "severity": "GOOD",
+   "tag": "SQUAD",
+   "message": "cleared - news removed, fit again"
+  },
   {
    "element_id": 426,
    "name": "B.Fernandes",
    "position": "MID",
    "price": 11.6,
-   "owned": 19.8,
+   "owned": 19.7,
    "severity": "GOOD",
    "tag": "WATCH",
    "message": "cleared - news removed, fit again"
@@ -19,17 +29,67 @@
    "name": "Bogle",
    "position": "DEF",
    "price": 4.9,
-   "owned": 12.7,
+   "owned": 12.6,
    "severity": "CRITICAL",
    "tag": "OWNED",
    "message": "RULED OUT (Suspended until 5 Dec)"
+  },
+  {
+   "element_id": 13,
+   "name": "Rice",
+   "position": "MID",
+   "price": 7.5,
+   "owned": 13.4,
+   "severity": "WARNING",
+   "tag": "OWNED",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 504,
+   "name": "Vuskovic",
+   "position": "DEF",
+   "price": 5.4,
+   "owned": 12.2,
+   "severity": "WARNING",
+   "tag": "OWNED",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 1,
+   "name": "Raya",
+   "position": "GKP",
+   "price": 6.2,
+   "owned": 42.5,
+   "severity": "GOOD",
+   "tag": "OWNED",
+   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 418,
    "name": "Maguire",
    "position": "DEF",
    "price": 4.5,
-   "owned": 4.5,
+   "owned": 4.4,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 5 Dec)"
+  },
+  {
+   "element_id": 70,
+   "name": "Kluivert",
+   "position": "MID",
+   "price": 5.9,
+   "owned": 1.3,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 5 Dec)"
+  },
+  {
+   "element_id": 114,
+   "name": "Boscagli",
+   "position": "DEF",
+   "price": 4.5,
+   "owned": 0.7,
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Suspended until 5 Dec)"
@@ -40,9 +100,59 @@
    "position": "MID",
    "price": 5.5,
    "owned": 0.5,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Groin injury - Unknown return date)"
+  },
+  {
+   "element_id": 541,
+   "name": "Meunier",
+   "position": "DEF",
+   "price": 4.4,
+   "owned": 0.2,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 20 Dec)"
+  },
+  {
+   "element_id": 153,
+   "name": "Disasi",
+   "position": "DEF",
+   "price": 4.4,
+   "owned": 0.1,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Ineligible to face parent club - Expected back 5 Dec)"
+  },
+  {
+   "element_id": 542,
+   "name": "E.Le Fée",
+   "position": "MID",
+   "price": 5.7,
+   "owned": 3.1,
    "severity": "WARNING",
    "tag": "-",
-   "message": "worsened 100% -> 25% (Groin injury - 25% chance of playing)"
+   "message": "worsened 100% -> 75% (Knee injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 116,
+   "name": "Dunk",
+   "position": "DEF",
+   "price": 4.5,
+   "owned": 1.5,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 208,
+   "name": "Sarr",
+   "position": "MID",
+   "price": 6.2,
+   "owned": 0.5,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "new news: Groin injury - Expected back 2 Dec"
   },
   {
    "element_id": 102,
@@ -65,10 +175,90 @@
    "message": "worsened 100% -> 75% (Ankle injury - 75% chance of playing)"
   },
   {
+   "element_id": 577,
+   "name": "Tomiyasu",
+   "position": "DEF",
+   "price": 4.3,
+   "owned": 0.2,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "new news: Calf injury - Expected back 2 Dec"
+  },
+  {
+   "element_id": 462,
+   "name": "Steur",
+   "position": "MID",
+   "price": 4.7,
+   "owned": 0.1,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
+  },
+  {
+   "element_id": 634,
+   "name": "Fernandez-Pardo",
+   "position": "FWD",
+   "price": 5.8,
+   "owned": 0.1,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 223,
+   "name": "Mateta",
+   "position": "FWD",
+   "price": 6.3,
+   "owned": 1.1,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 78,
+   "name": "Kroupi.Jr",
+   "position": "MID",
+   "price": 7.3,
+   "owned": 0.7,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 377,
+   "name": "Munoz",
+   "position": "MID",
+   "price": 6.5,
+   "owned": 0.6,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 211,
+   "name": "Yeremy",
+   "position": "MID",
+   "price": 5.5,
+   "owned": 0.3,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
    "element_id": 186,
    "name": "Mason-Clark",
    "position": "MID",
    "price": 5.2,
+   "owned": 0.1,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 501,
+   "name": "Danso",
+   "position": "DEF",
+   "price": 5.0,
    "owned": 0.1,
    "severity": "GOOD",
    "tag": "-",
@@ -83,6 +273,46 @@
    "severity": "GOOD",
    "tag": "-",
    "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 119,
+   "name": "Costinha",
+   "position": "DEF",
+   "price": 4.5,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 612,
+   "name": "Methalie",
+   "position": "DEF",
+   "price": 4.5,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 614,
+   "name": "Hadjam",
+   "position": "DEF",
+   "price": 4.5,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 632,
+   "name": "Ansah",
+   "position": "FWD",
+   "price": 4.9,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
   }
  ],
  "price_moves": [
@@ -90,28 +320,28 @@
    "name": "Groß",
    "old": 6.3,
    "new": 6.4,
-   "owned": 50.0,
+   "owned": 49.9,
    "direction": "up"
   },
   {
    "name": "João Pedro",
    "old": 7.6,
    "new": 7.5,
-   "owned": 26.0,
+   "owned": 25.8,
    "direction": "down"
   },
   {
    "name": "Verbruggen",
    "old": 4.7,
    "new": 4.8,
-   "owned": 25.8,
+   "owned": 25.7,
    "direction": "up"
   },
   {
    "name": "Palmer",
    "old": 9.8,
    "new": 9.7,
-   "owned": 25.1,
+   "owned": 24.9,
    "direction": "down"
   },
   {
@@ -125,49 +355,49 @@
    "name": "Wirtz",
    "old": 7.5,
    "new": 7.6,
-   "owned": 17.7,
+   "owned": 18.6,
    "direction": "up"
-  },
-  {
-   "name": "Tarkowski",
-   "old": 6.2,
-   "new": 6.1,
-   "owned": 14.9,
-   "direction": "down"
-  },
-  {
-   "name": "Hall",
-   "old": 5.2,
-   "new": 5.1,
-   "owned": 14.7,
-   "direction": "down"
   },
   {
    "name": "Szoboszlai",
    "old": 6.7,
    "new": 6.8,
-   "owned": 14.5,
+   "owned": 14.9,
    "direction": "up"
+  },
+  {
+   "name": "Hall",
+   "old": 5.2,
+   "new": 5.1,
+   "owned": 14.8,
+   "direction": "down"
+  },
+  {
+   "name": "Tarkowski",
+   "old": 6.2,
+   "new": 6.1,
+   "owned": 14.6,
+   "direction": "down"
   },
   {
    "name": "Bogle",
    "old": 4.8,
    "new": 4.9,
-   "owned": 12.7,
+   "owned": 12.6,
    "direction": "up"
   },
   {
    "name": "Vuskovic",
    "old": 5.3,
    "new": 5.4,
-   "owned": 12.3,
+   "owned": 12.2,
    "direction": "up"
   },
   {
    "name": "Schade",
    "old": 6.1,
    "new": 6.0,
-   "owned": 10.4,
+   "owned": 10.3,
    "direction": "down"
   }
  ],

@@ -92,7 +92,7 @@
    "ep": 3.39,
    "p_play": 0.906,
    "if_played": 3.74,
-   "flagged": true
+   "flagged": false
   },
   {
    "name": "Mitchell",
@@ -143,9 +143,7 @@
   }
  ],
  "autosub_value": 4.48,
- "notes": [
-  "Starting with a flag on Hall. The bench covers a blank, but only for the first one that happens."
- ],
+ "notes": [],
  "bench_boost": {
   "value_now": 10.18,
   "verdict": "hold",

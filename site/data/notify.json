@@ -1,12 +1,12 @@
 {
  "should_email": false,
- "gate": "throttled, 20h of 48h",
+ "gate": "throttled, 36h of 48h",
  "reasons": [
-  "GW13 deadline in 29h",
+  "GW13 deadline in 13h",
   "transfer worth making"
  ],
- "subject": "FPL: GW13 deadline in 29h; transfer worth making",
- "body": "DEADLINE — GW13 in 28.7 hours (2026-12-01T18:30:00Z).\n\nTRANSFER — Manzambi out, Rayan in.\n  +1.50 expected points, 0.1m, 0.1m left in the bank.\n  Owned by only 2%, so this is a differential rather than a template move.\n\nCAPTAIN — model says Haaland (6.50 xPts).\n\nSnapshot #252 at 2026-11-30T13:50:07.746112+00:00",
+ "subject": "FPL: GW13 deadline in 13h; transfer worth making",
+ "body": "DEADLINE — GW13 in 12.7 hours (2026-12-01T18:30:00Z).\n\nTRANSFER — Rúben out, Van Hecke in.\n  +1.61 expected points, -0.2m, 0.4m left in the bank.\n  Frees up 0.2m for later.\n\nCAPTAIN — model says Haaland (6.94 xPts).\n\nSnapshot #253 at 2026-12-01T05:50:10.097775+00:00",
  "last_sent_at": "2026-11-29T17:55:32.822617+00:00",
  "deadline_sent_for_gw": 12
 }

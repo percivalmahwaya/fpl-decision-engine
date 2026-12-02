@@ -1,6 +1,6 @@
 {
  "available": true,
- "gameweek": 13,
+ "gameweek": 14,
  "provisional": false,
  "formation": "3-4-3",
  "starting_xi": [
@@ -8,9 +8,9 @@
    "name": "Haaland",
    "element_id": 411,
    "position": "FWD",
-   "ep": 6.94,
-   "p_play": 0.921,
-   "if_played": 7.54,
+   "ep": 5.48,
+   "p_play": 0.914,
+   "if_played": 6.0,
    "flagged": false
   },
   {
@@ -53,27 +53,27 @@
    "name": "Isak",
    "element_id": 379,
    "position": "FWD",
-   "ep": 4.09,
-   "p_play": 0.895,
-   "if_played": 4.57,
+   "ep": 4.28,
+   "p_play": 0.886,
+   "if_played": 4.83,
    "flagged": false
   },
   {
    "name": "Barry",
    "element_id": 249,
    "position": "FWD",
-   "ep": 3.77,
-   "p_play": 0.886,
-   "if_played": 4.26,
+   "ep": 4.22,
+   "p_play": 0.887,
+   "if_played": 4.76,
    "flagged": false
   },
   {
    "name": "Pickford",
    "element_id": 226,
    "position": "GKP",
-   "ep": 3.73,
-   "p_play": 0.952,
-   "if_played": 3.92,
+   "ep": 3.8,
+   "p_play": 0.953,
+   "if_played": 3.99,
    "flagged": false
   },
   {
@@ -98,8 +98,8 @@
    "name": "Mitchell",
    "element_id": 204,
    "position": "DEF",
-   "ep": 2.29,
-   "p_play": 0.809,
+   "ep": 2.26,
+   "p_play": 0.801,
    "if_played": 2.83,
    "flagged": false
   }
@@ -127,31 +127,27 @@
    "name": "Rúben",
    "element_id": 390,
    "position": "DEF",
-   "ep": 2.05,
-   "p_play": 0.535,
-   "if_played": 3.82,
+   "ep": 1.96,
+   "p_play": 0.533,
+   "if_played": 3.67,
    "flagged": false
   },
   {
    "name": "Thomas",
    "element_id": 173,
    "position": "DEF",
-   "ep": 2.25,
-   "p_play": 0.768,
-   "if_played": 2.92,
+   "ep": 1.74,
+   "p_play": 0.762,
+   "if_played": 2.28,
    "flagged": false
   }
  ],
- "autosub_value": 4.17,
+ "autosub_value": 4.1,
  "notes": [],
  "bench_boost": {
-  "value_now": 11.08,
+  "value_now": 10.48,
   "verdict": "hold",
   "recent": [
-   [
-    8,
-    14.84
-   ],
    [
     9,
     7.48
@@ -167,11 +163,15 @@
    [
     12,
     10.63
+   ],
+   [
+    13,
+    11.44
    ]
   ],
   "double_gameweeks": [],
   "reasoning": [
-   "Your bench has been worth 10.2 points a week on average over the last 5 gameweeks, best 14.8. This week it is worth 11.1.",
+   "Your bench has been worth 9.5 points a week on average over the last 5 gameweeks, best 11.4. This week it is worth 10.5.",
    "Below the 12 point rule of thumb for a full bench of starters, so this is not the week.",
    "Bench order does not matter in a Bench Boost week: every player scores, so the ordering work is the one thing the chip switches off."
   ]

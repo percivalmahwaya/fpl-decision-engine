@@ -1,10 +1,10 @@
 {
- "gameweek": 13,
+ "gameweek": 14,
  "model_pick": {
   "name": "Haaland",
   "element_id": 411,
   "position": "FWD",
-  "ep": 6.94,
+  "ep": 5.48,
   "flagged": false
  },
  "your_pick": "Haaland",
@@ -14,7 +14,7 @@
    "name": "Haaland",
    "element_id": 411,
    "position": "FWD",
-   "ep": 6.94,
+   "ep": 5.48,
    "flagged": false
   },
   {
@@ -49,21 +49,21 @@
    "name": "Isak",
    "element_id": 379,
    "position": "FWD",
-   "ep": 4.09,
+   "ep": 4.28,
    "flagged": false
   },
   {
    "name": "Barry",
    "element_id": 249,
    "position": "FWD",
-   "ep": 3.77,
+   "ep": 4.22,
    "flagged": false
   },
   {
    "name": "Pickford",
    "element_id": 226,
    "position": "GKP",
-   "ep": 3.73,
+   "ep": 3.8,
    "flagged": false
   }
  ]

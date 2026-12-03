@@ -118,9 +118,9 @@
    "name": "Manzambi",
    "element_id": 53,
    "position": "MID",
-   "ep": 3.65,
+   "ep": 3.91,
    "p_play": 0.83,
-   "if_played": 4.39,
+   "if_played": 4.71,
    "flagged": false
   },
   {
@@ -142,10 +142,10 @@
    "flagged": false
   }
  ],
- "autosub_value": 4.1,
+ "autosub_value": 4.29,
  "notes": [],
  "bench_boost": {
-  "value_now": 10.48,
+  "value_now": 10.74,
   "verdict": "hold",
   "recent": [
    [
@@ -171,7 +171,7 @@
   ],
   "double_gameweeks": [],
   "reasoning": [
-   "Your bench has been worth 9.5 points a week on average over the last 5 gameweeks, best 11.4. This week it is worth 10.5.",
+   "Your bench has been worth 9.5 points a week on average over the last 5 gameweeks, best 11.4. This week it is worth 10.7.",
    "Below the 12 point rule of thumb for a full bench of starters, so this is not the week.",
    "Bench order does not matter in a Bench Boost week: every player scores, so the ordering work is the one thing the chip switches off."
   ]

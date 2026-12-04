@@ -101,7 +101,7 @@
    "ep": 2.26,
    "p_play": 0.801,
    "if_played": 2.83,
-   "flagged": false
+   "flagged": true
   }
  ],
  "bench": [
@@ -143,7 +143,9 @@
   }
  ],
  "autosub_value": 4.29,
- "notes": [],
+ "notes": [
+  "Starting with a flag on Mitchell. The bench covers a blank, but only for the first one that happens."
+ ],
  "bench_boost": {
   "value_now": 10.74,
   "verdict": "hold",

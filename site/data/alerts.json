@@ -1,15 +1,15 @@
 {
  "prev_snapshot": 254,
- "latest_snapshot": 256,
+ "latest_snapshot": 257,
  "prev_taken_at": "2026-12-02T02:45:30.834145+00:00",
- "latest_taken_at": "2026-12-04T04:25:06.555694+00:00",
+ "latest_taken_at": "2026-12-04T14:56:20.684029+00:00",
  "alerts": [
   {
    "element_id": 204,
    "name": "Mitchell",
    "position": "DEF",
    "price": 4.3,
-   "owned": 3.9,
+   "owned": 3.8,
    "severity": "WARNING",
    "tag": "SQUAD",
    "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
@@ -19,7 +19,7 @@
    "name": "Rice",
    "position": "MID",
    "price": 7.4,
-   "owned": 12.0,
+   "owned": 11.9,
    "severity": "GOOD",
    "tag": "OWNED",
    "message": "cleared - news removed, fit again"
@@ -29,7 +29,7 @@
    "name": "Bogle",
    "position": "DEF",
    "price": 4.9,
-   "owned": 11.5,
+   "owned": 11.6,
    "severity": "GOOD",
    "tag": "OWNED",
    "message": "cleared - news removed, fit again"
@@ -39,7 +39,7 @@
    "name": "Vuskovic",
    "position": "DEF",
    "price": 5.4,
-   "owned": 11.1,
+   "owned": 11.2,
    "severity": "GOOD",
    "tag": "OWNED",
    "message": "cleared - news removed, fit again"
@@ -49,7 +49,7 @@
    "name": "McBurnie",
    "position": "FWD",
    "price": 5.6,
-   "owned": 3.3,
+   "owned": 3.2,
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Suspended until 14 Dec)"
@@ -75,6 +75,16 @@
    "message": "RULED OUT (Hamstring injury - Unknown return date)"
   },
   {
+   "element_id": 619,
+   "name": "Palacios",
+   "position": "MID",
+   "price": 5.0,
+   "owned": 0.1,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Hamstring injury - Unknown return date)"
+  },
+  {
    "element_id": 42,
    "name": "Guessand",
    "position": "MID",
@@ -83,16 +93,6 @@
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Ineligible to face parent club - Expected back 13 Dec)"
-  },
-  {
-   "element_id": 481,
-   "name": "Anderson",
-   "position": "MID",
-   "price": 6.2,
-   "owned": 3.5,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Hip injury - 75% chance of playing)"
   },
   {
    "element_id": 282,
@@ -143,6 +143,26 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "new news: Groin injury - Expected back 5 Dec"
+  },
+  {
+   "element_id": 308,
+   "name": "Furlong",
+   "position": "DEF",
+   "price": 3.9,
+   "owned": 0.5,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 50% (Knee injury - 50% chance of playing)"
+  },
+  {
+   "element_id": 19,
+   "name": "Zubimendi",
+   "position": "MID",
+   "price": 5.2,
+   "owned": 0.4,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "new news: Hamstring injury - Expected back 13 Dec"
   },
   {
    "element_id": 264,
@@ -249,7 +269,7 @@
    "name": "Brobbey",
    "position": "FWD",
    "price": 5.6,
-   "owned": 3.5,
+   "owned": 3.4,
    "severity": "GOOD",
    "tag": "-",
    "message": "improved 0% -> 50%"
@@ -295,6 +315,16 @@
    "message": "improved 25% -> 50%"
   },
   {
+   "element_id": 130,
+   "name": "Wieffer",
+   "position": "DEF",
+   "price": 4.8,
+   "owned": 0.1,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
    "element_id": 147,
    "name": "Tosin",
    "position": "DEF",
@@ -335,6 +365,16 @@
    "message": "cleared - news removed, fit again"
   },
   {
+   "element_id": 158,
+   "name": "Gittens",
+   "position": "MID",
+   "price": 5.8,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
    "element_id": 543,
    "name": "Diarra",
    "position": "MID",
@@ -350,49 +390,49 @@
    "name": "Rogers",
    "old": 8.2,
    "new": 8.1,
-   "owned": 49.4,
+   "owned": 48.1,
    "direction": "down"
   },
   {
    "name": "Calafiori",
    "old": 5.8,
    "new": 5.7,
-   "owned": 44.0,
+   "owned": 43.5,
    "direction": "down"
   },
   {
    "name": "N.Jackson",
    "old": 7.3,
    "new": 7.2,
-   "owned": 35.5,
+   "owned": 35.2,
    "direction": "down"
   },
   {
    "name": "Wirtz",
    "old": 7.7,
    "new": 7.8,
-   "owned": 28.5,
+   "owned": 29.3,
    "direction": "up"
   },
   {
    "name": "Cherki",
    "old": 7.7,
    "new": 7.6,
-   "owned": 24.3,
+   "owned": 23.8,
    "direction": "down"
   },
   {
    "name": "Konsa",
    "old": 4.9,
    "new": 4.8,
-   "owned": 23.4,
+   "owned": 22.9,
    "direction": "down"
   },
   {
    "name": "Palmer",
    "old": 9.7,
    "new": 9.6,
-   "owned": 21.1,
+   "owned": 20.4,
    "direction": "down"
   },
   {
@@ -406,28 +446,28 @@
    "name": "Ødegaard",
    "old": 6.7,
    "new": 6.6,
-   "owned": 15.6,
+   "owned": 15.4,
    "direction": "down"
   },
   {
    "name": "Barnes",
    "old": 6.1,
    "new": 6.2,
-   "owned": 13.5,
+   "owned": 15.2,
    "direction": "up"
   },
   {
    "name": "Rice",
    "old": 7.5,
    "new": 7.4,
-   "owned": 12.0,
+   "owned": 11.9,
    "direction": "down"
   },
   {
    "name": "Muharemović",
    "old": 5.2,
    "new": 5.3,
-   "owned": 10.7,
+   "owned": 11.1,
    "direction": "up"
   }
  ],
@@ -437,7 +477,7 @@
    "name": "Mitchell",
    "position": "DEF",
    "price": 4.3,
-   "owned": 3.9,
+   "owned": 3.8,
    "severity": "WARNING",
    "tag": "SQUAD",
    "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"

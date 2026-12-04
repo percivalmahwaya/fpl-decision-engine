@@ -1,69 +1,69 @@
 {
  "gameweek": 14,
  "model_pick": {
-  "name": "Haaland",
-  "element_id": 411,
-  "position": "FWD",
-  "ep": 5.48,
+  "name": "Palmer",
+  "element_id": 154,
+  "position": "MID",
+  "ep": 4.97,
   "flagged": false
  },
  "your_pick": "Haaland",
- "agrees": true,
+ "agrees": false,
  "ranked": [
+  {
+   "name": "Palmer",
+   "element_id": 154,
+   "position": "MID",
+   "ep": 4.97,
+   "flagged": false
+  },
   {
    "name": "Haaland",
    "element_id": 411,
    "position": "FWD",
-   "ep": 5.48,
-   "flagged": false
-  },
-  {
-   "name": "Tavernier",
-   "element_id": 68,
-   "position": "MID",
-   "ep": 4.46,
+   "ep": 4.91,
    "flagged": false
   },
   {
    "name": "Rogers",
    "element_id": 40,
    "position": "MID",
-   "ep": 4.45,
-   "flagged": false
-  },
-  {
-   "name": "Groß",
-   "element_id": 124,
-   "position": "MID",
-   "ep": 4.37,
-   "flagged": false
-  },
-  {
-   "name": "Palmer",
-   "element_id": 154,
-   "position": "MID",
-   "ep": 4.33,
+   "ep": 4.9,
    "flagged": false
   },
   {
    "name": "Isak",
    "element_id": 379,
    "position": "FWD",
-   "ep": 4.28,
+   "ep": 4.07,
    "flagged": false
   },
   {
    "name": "Barry",
    "element_id": 249,
    "position": "FWD",
-   "ep": 4.22,
+   "ep": 3.89,
    "flagged": false
   },
   {
    "name": "Manzambi",
    "element_id": 53,
    "position": "MID",
-   "ep": 3.91,
+   "ep": 3.82,
+   "flagged": false
+  },
+  {
+   "name": "Groß",
+   "element_id": 124,
+   "position": "MID",
+   "ep": 3.77,
+   "flagged": false
+  },
+  {
+   "name": "Pickford",
+   "element_id": 226,
+   "position": "GKP",
+   "ep": 3.55,
    "flagged": false
   }
  ]

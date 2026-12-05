@@ -1,13 +1,13 @@
 {
- "should_email": false,
- "gate": "throttled, 18h of 48h",
+ "should_email": true,
+ "gate": "deadline",
  "reasons": [
   "1 squad/watchlist change(s)",
-  "GW14 deadline in 12h",
+  "GW14 deadline in 3h",
   "transfer worth making"
  ],
- "subject": "FPL: 1 squad/watchlist change(s); GW14 deadline in 12h; transfer worth making",
- "body": "AVAILABILITY — players you own or watch:\n  [SQUAD] WARNING  Mitchell (DEF)  worsened 100% -> 75% (Unspecified injury - 75% chance of playing)\n\nDEADLINE — GW14 in 12.4 hours (2026-12-05T11:00:00Z).\n\nFLAGGED IN YOUR SQUAD:\n  Mitchell (DEF) chance 75% — Unspecified injury - 75% chance of playing\n\nTRANSFER — Rúben out, Silva in.\n  +2.81 expected points, -0.3m, 0.5m left in the bank.\n  Frees up 0.3m for later.\n  Owned by only 6%, so this is a differential rather than a template move.\n\nCAPTAIN — model says Palmer (4.97 xPts).\n  You have Haaland recorded. Model disagrees.\n\nSnapshot #258 at 2026-12-04T22:32:40.816421+00:00",
- "last_sent_at": "2026-12-04T04:25:25.541245+00:00",
- "deadline_sent_for_gw": 12
+ "subject": "FPL: 1 squad/watchlist change(s); GW14 deadline in 3h; transfer worth making",
+ "body": "AVAILABILITY — players you own or watch:\n  [SQUAD] WARNING  Mitchell (DEF)  worsened 100% -> 75% (Unspecified injury - 75% chance of playing)\n\nDEADLINE — GW14 in 3.1 hours (2026-12-05T11:00:00Z).\n\nFLAGGED IN YOUR SQUAD:\n  Mitchell (DEF) chance 75% — Unspecified injury - 75% chance of playing\n\nTRANSFER — Rúben out, Silva in.\n  +2.81 expected points, -0.3m, 0.5m left in the bank.\n  Frees up 0.3m for later.\n  Owned by only 7%, so this is a differential rather than a template move.\n\nCAPTAIN — model says Palmer (4.97 xPts).\n  You have Haaland recorded. Model disagrees.\n\nSnapshot #259 at 2026-12-05T07:54:55.382278+00:00",
+ "last_sent_at": "2026-12-05T07:55:14.735019+00:00",
+ "deadline_sent_for_gw": 14
 }

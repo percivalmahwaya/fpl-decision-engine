@@ -1,11 +1,11 @@
 {
  "should_email": false,
- "gate": "throttled, 16h of 48h",
+ "gate": "throttled, 24h of 48h",
  "reasons": [
   "transfer worth making"
  ],
  "subject": "FPL: transfer worth making",
- "body": "TRANSFER — Barry out, McBurnie in.\n  +1.74 expected points, -0.1m, 1.3m left in the bank.\n  McBurnie is his club's first-choice penalty taker.\n  Frees up 0.1m for later.\n  Owned by only 3%, so this is a differential rather than a template move.\n\nCAPTAIN — model says Haaland (6.31 xPts).\n\nSnapshot #261 at 2026-12-06T00:10:10.633443+00:00",
+ "body": "TRANSFER — Barry out, McBurnie in.\n  +1.74 expected points, -0.1m, 1.3m left in the bank.\n  McBurnie is his club's first-choice penalty taker.\n  Frees up 0.1m for later.\n  Owned by only 3%, so this is a differential rather than a template move.\n\nCAPTAIN — model says Haaland (6.31 xPts).\n\nSnapshot #262 at 2026-12-06T07:41:03.186847+00:00",
  "last_sent_at": "2026-12-05T07:55:14.735019+00:00",
  "deadline_sent_for_gw": 14
 }

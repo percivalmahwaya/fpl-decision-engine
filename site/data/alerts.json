@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 258,
- "latest_snapshot": 261,
+ "latest_snapshot": 262,
  "prev_taken_at": "2026-12-04T22:32:40.816421+00:00",
- "latest_taken_at": "2026-12-06T00:10:10.633443+00:00",
+ "latest_taken_at": "2026-12-06T07:41:03.186847+00:00",
  "alerts": [
   {
    "element_id": 627,
@@ -210,14 +210,14 @@
    "name": "De Cuyper",
    "old": 5.6,
    "new": 5.7,
-   "owned": 52.1,
+   "owned": 52.2,
    "direction": "up"
   },
   {
    "name": "Rogers",
    "old": 8.1,
    "new": 8.0,
-   "owned": 44.5,
+   "owned": 44.4,
    "direction": "down"
   },
   {
@@ -231,14 +231,14 @@
    "name": "Wirtz",
    "old": 7.8,
    "new": 7.9,
-   "owned": 32.4,
+   "owned": 32.5,
    "direction": "up"
   },
   {
    "name": "Evanilson",
    "old": 6.7,
    "new": 6.8,
-   "owned": 32.2,
+   "owned": 32.1,
    "direction": "up"
   },
   {
@@ -252,14 +252,14 @@
    "name": "Calvert-Lewin",
    "old": 6.1,
    "new": 6.2,
-   "owned": 23.3,
+   "owned": 23.4,
    "direction": "up"
   },
   {
    "name": "Barnes",
    "old": 6.2,
    "new": 6.4,
-   "owned": 20.3,
+   "owned": 20.4,
    "direction": "up"
   },
   {
@@ -280,7 +280,7 @@
    "name": "Hall",
    "old": 5.1,
    "new": 5.2,
-   "owned": 17.0,
+   "owned": 17.1,
    "direction": "up"
   },
   {

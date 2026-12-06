@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-06T07:41:21.902412+00:00",
+ "generated_at": "2026-12-06T17:57:06.449287+00:00",
  "published_by": "github-actions",
- "snapshot_id": 262,
- "snapshot_taken_at": "2026-12-06T07:41:03.186847+00:00",
+ "snapshot_id": 263,
+ "snapshot_taken_at": "2026-12-06T17:56:46.097854+00:00",
  "current_gw": 14,
  "next_gw": 15,
  "deadline": "2026-12-12T13:30:00Z",
- "hours_to_deadline": 149.81,
+ "hours_to_deadline": 139.55,
  "deadline_passed": false,
  "row_counts": {
   "history": 113582,
   "player_gw": 8588,
   "predictions": 30809,
-  "players": 174833,
-  "snapshots": 262,
+  "players": 175512,
+  "snapshots": 263,
   "my_squad": 210,
   "watchlist": 15
  }

@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 260,
- "latest_snapshot": 264,
+ "latest_snapshot": 265,
  "prev_taken_at": "2026-12-05T18:04:12.994296+00:00",
- "latest_taken_at": "2026-12-07T00:18:34.536507+00:00",
+ "latest_taken_at": "2026-12-07T13:37:29.610351+00:00",
  "alerts": [
   {
    "element_id": 367,
@@ -79,7 +79,7 @@
    "name": "Okafor",
    "position": "MID",
    "price": 5.8,
-   "owned": 2.6,
+   "owned": 2.5,
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Knock - 75% chance of playing)"
@@ -294,21 +294,21 @@
    "name": "Rogers",
    "old": 8.1,
    "new": 8.0,
-   "owned": 43.9,
+   "owned": 43.6,
    "direction": "down"
   },
   {
    "name": "N.Jackson",
    "old": 7.2,
    "new": 7.1,
-   "owned": 33.6,
+   "owned": 33.4,
    "direction": "down"
   },
   {
    "name": "Wirtz",
    "old": 7.9,
    "new": 8.0,
-   "owned": 33.0,
+   "owned": 33.2,
    "direction": "up"
   },
   {
@@ -322,28 +322,28 @@
    "name": "Calvert-Lewin",
    "old": 6.2,
    "new": 6.3,
-   "owned": 23.9,
+   "owned": 24.1,
    "direction": "up"
   },
   {
    "name": "Cherki",
    "old": 7.6,
    "new": 7.5,
-   "owned": 21.7,
+   "owned": 21.6,
    "direction": "down"
   },
   {
    "name": "Barnes",
    "old": 6.3,
    "new": 6.4,
-   "owned": 21.0,
+   "owned": 21.2,
    "direction": "up"
   },
   {
    "name": "Palmer",
    "old": 9.6,
    "new": 9.5,
-   "owned": 18.0,
+   "owned": 17.9,
    "direction": "down"
   },
   {

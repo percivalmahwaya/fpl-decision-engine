@@ -280,10 +280,37 @@
    "n": 675,
    "mae": 1.006,
    "mae_high_return": 4.943
+  },
+  {
+   "gameweek": 14,
+   "model": "form_fdr",
+   "n": 677,
+   "mae": 1.221,
+   "mae_high_return": 5.117
+  },
+  {
+   "gameweek": 14,
+   "model": "naive_form",
+   "n": 677,
+   "mae": 1.272,
+   "mae_high_return": 5.072
+  },
+  {
+   "gameweek": 14,
+   "model": "two_stage_ml",
+   "n": 677,
+   "mae": 1.043,
+   "mae_high_return": 5.3
+  },
+  {
+   "gameweek": 14,
+   "model": "two_stage_opp",
+   "n": 677,
+   "mae": 1.11,
+   "mae_high_return": 5.233
   }
  ],
  "pending": [
-  14,
   15
  ]
 }

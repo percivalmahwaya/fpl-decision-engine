@@ -1,8 +1,8 @@
 {
- "prev_snapshot": 258,
- "latest_snapshot": 263,
- "prev_taken_at": "2026-12-04T22:32:40.816421+00:00",
- "latest_taken_at": "2026-12-06T17:56:46.097854+00:00",
+ "prev_snapshot": 260,
+ "latest_snapshot": 264,
+ "prev_taken_at": "2026-12-05T18:04:12.994296+00:00",
+ "latest_taken_at": "2026-12-07T00:18:34.536507+00:00",
  "alerts": [
   {
    "element_id": 367,
@@ -23,26 +23,6 @@
    "severity": "GOOD",
    "tag": "OWNED",
    "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 627,
-   "name": "Barcola",
-   "position": "MID",
-   "price": 8.1,
-   "owned": 3.7,
-   "severity": "CRITICAL",
-   "tag": "-",
-   "message": "RULED OUT (Suspended until 19 Dec)"
-  },
-  {
-   "element_id": 372,
-   "name": "Mac Allister",
-   "position": "MID",
-   "price": 5.4,
-   "owned": 1.3,
-   "severity": "CRITICAL",
-   "tag": "-",
-   "message": "RULED OUT (Suspended until 19 Dec)"
   },
   {
    "element_id": 257,
@@ -115,11 +95,11 @@
    "message": "worsened 100% -> 75% (Ankle injury - 75% chance of playing)"
   },
   {
-   "element_id": 357,
-   "name": "Frimpong",
-   "position": "DEF",
-   "price": 5.1,
-   "owned": 1.1,
+   "element_id": 432,
+   "name": "Mainoo",
+   "position": "MID",
+   "price": 5.5,
+   "owned": 1.0,
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
@@ -152,7 +132,7 @@
    "owned": 0.4,
    "severity": "WARNING",
    "tag": "-",
-   "message": "worsened 100% -> 50% (Hamstring injury - 50% chance of playing)"
+   "message": "worsened 75% -> 50% (Hamstring injury - 50% chance of playing)"
   },
   {
    "element_id": 33,
@@ -183,6 +163,16 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Thigh injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 514,
+   "name": "Tel",
+   "position": "MID",
+   "price": 5.6,
+   "owned": 0.2,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "new news: Ankle injury - Unknown return date"
   },
   {
    "element_id": 90,
@@ -225,16 +215,6 @@
    "message": "new news: Lack of match fitness - Expected back 12 Dec"
   },
   {
-   "element_id": 561,
-   "name": "Anselmino",
-   "position": "DEF",
-   "price": 4.5,
-   "owned": 0.0,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "new news: Thigh injury - Unknown return date"
-  },
-  {
    "element_id": 635,
    "name": "Larsson",
    "position": "MID",
@@ -243,36 +223,6 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
-  },
-  {
-   "element_id": 586,
-   "name": "Mendy",
-   "position": "DEF",
-   "price": 4.1,
-   "owned": 4.3,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 295,
-   "name": "McBurnie",
-   "position": "FWD",
-   "price": 5.6,
-   "owned": 3.1,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 282,
-   "name": "Giles",
-   "position": "DEF",
-   "price": 4.0,
-   "owned": 2.0,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 167,
@@ -290,56 +240,6 @@
    "position": "DEF",
    "price": 5.3,
    "owned": 1.4,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 289,
-   "name": "Crooks",
-   "position": "MID",
-   "price": 4.3,
-   "owned": 0.4,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 422,
-   "name": "Mazraoui",
-   "position": "DEF",
-   "price": 4.3,
-   "owned": 0.4,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 638,
-   "name": "Norton-Cuffy",
-   "position": "DEF",
-   "price": 3.9,
-   "owned": 0.4,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 278,
-   "name": "Hughes",
-   "position": "DEF",
-   "price": 3.9,
-   "owned": 0.1,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 331,
-   "name": "Gudmundsson",
-   "position": "DEF",
-   "price": 4.5,
-   "owned": 0.1,
    "severity": "GOOD",
    "tag": "-",
    "message": "cleared - news removed, fit again"
@@ -377,73 +277,80 @@
  ],
  "price_moves": [
   {
+   "name": "Haaland",
+   "old": 15.7,
+   "new": 15.8,
+   "owned": 77.0,
+   "direction": "up"
+  },
+  {
    "name": "De Cuyper",
    "old": 5.6,
    "new": 5.7,
-   "owned": 52.2,
+   "owned": 52.3,
    "direction": "up"
   },
   {
    "name": "Rogers",
    "old": 8.1,
    "new": 8.0,
-   "owned": 44.1,
+   "owned": 43.9,
    "direction": "down"
   },
   {
-   "name": "Tavernier",
-   "old": 6.9,
-   "new": 7.0,
-   "owned": 38.3,
-   "direction": "up"
+   "name": "N.Jackson",
+   "old": 7.2,
+   "new": 7.1,
+   "owned": 33.6,
+   "direction": "down"
   },
   {
    "name": "Wirtz",
-   "old": 7.8,
-   "new": 7.9,
-   "owned": 32.8,
+   "old": 7.9,
+   "new": 8.0,
+   "owned": 33.0,
    "direction": "up"
   },
   {
-   "name": "Evanilson",
-   "old": 6.7,
-   "new": 6.8,
-   "owned": 32.0,
-   "direction": "up"
-  },
-  {
-   "name": "Gabriel",
-   "old": 8.1,
-   "new": 8.2,
-   "owned": 28.0,
-   "direction": "up"
+   "name": "Isak",
+   "old": 9.5,
+   "new": 9.4,
+   "owned": 29.1,
+   "direction": "down"
   },
   {
    "name": "Calvert-Lewin",
-   "old": 6.1,
-   "new": 6.2,
-   "owned": 23.7,
+   "old": 6.2,
+   "new": 6.3,
+   "owned": 23.9,
    "direction": "up"
   },
   {
+   "name": "Cherki",
+   "old": 7.6,
+   "new": 7.5,
+   "owned": 21.7,
+   "direction": "down"
+  },
+  {
    "name": "Barnes",
-   "old": 6.2,
+   "old": 6.3,
    "new": 6.4,
-   "owned": 20.7,
+   "owned": 21.0,
    "direction": "up"
   },
   {
    "name": "Palmer",
    "old": 9.6,
    "new": 9.5,
-   "owned": 18.1,
+   "owned": 18.0,
    "direction": "down"
   },
   {
    "name": "Szoboszlai",
    "old": 6.8,
    "new": 6.9,
-   "owned": 17.6,
+   "owned": 17.7,
    "direction": "up"
   },
   {
@@ -452,13 +359,6 @@
    "new": 5.2,
    "owned": 17.1,
    "direction": "up"
-  },
-  {
-   "name": "Dubravka",
-   "old": 3.9,
-   "new": 3.8,
-   "owned": 13.2,
-   "direction": "down"
   }
  ],
  "urgent": [

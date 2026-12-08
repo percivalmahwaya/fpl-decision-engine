@@ -1,9 +1,19 @@
 {
  "prev_snapshot": 263,
- "latest_snapshot": 266,
+ "latest_snapshot": 267,
  "prev_taken_at": "2026-12-06T17:56:46.097854+00:00",
- "latest_taken_at": "2026-12-08T04:26:17.437909+00:00",
+ "latest_taken_at": "2026-12-08T18:37:07.413856+00:00",
  "alerts": [
+  {
+   "element_id": 367,
+   "name": "Gakpo",
+   "position": "MID",
+   "price": 7.0,
+   "owned": 4.8,
+   "severity": "GOOD",
+   "tag": "WATCH",
+   "message": "improved 0% -> 50%"
+  },
   {
    "element_id": 420,
    "name": "Yoro",
@@ -77,14 +87,14 @@
    "name": "Wirtz",
    "old": 7.9,
    "new": 8.0,
-   "owned": 33.4,
+   "owned": 33.5,
    "direction": "up"
   },
   {
    "name": "N.Jackson",
    "old": 7.2,
    "new": 7.1,
-   "owned": 33.3,
+   "owned": 33.2,
    "direction": "down"
   },
   {
@@ -98,21 +108,21 @@
    "name": "Calvert-Lewin",
    "old": 6.2,
    "new": 6.3,
-   "owned": 24.2,
+   "owned": 24.3,
    "direction": "up"
   },
   {
    "name": "Cherki",
    "old": 7.6,
    "new": 7.5,
-   "owned": 21.4,
+   "owned": 21.3,
    "direction": "down"
   },
   {
    "name": "Gibbs-White",
    "old": 7.9,
    "new": 8.0,
-   "owned": 14.1,
+   "owned": 14.2,
    "direction": "up"
   },
   {

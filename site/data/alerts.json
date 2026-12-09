@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 265,
- "latest_snapshot": 268,
+ "latest_snapshot": 269,
  "prev_taken_at": "2026-12-07T13:37:29.610351+00:00",
- "latest_taken_at": "2026-12-09T05:50:56.170951+00:00",
+ "latest_taken_at": "2026-12-09T21:10:53.277311+00:00",
  "alerts": [
   {
    "element_id": 367,
@@ -12,7 +12,7 @@
    "owned": 4.8,
    "severity": "GOOD",
    "tag": "WATCH",
-   "message": "improved 0% -> 50%"
+   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 420,
@@ -55,6 +55,16 @@
    "message": "cleared - news removed, fit again"
   },
   {
+   "element_id": 357,
+   "name": "Frimpong",
+   "position": "DEF",
+   "price": 5.1,
+   "owned": 1.1,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
    "element_id": 429,
    "name": "Rashford",
    "position": "MID",
@@ -80,7 +90,7 @@
    "name": "Gibbs-White",
    "old": 7.9,
    "new": 8.0,
-   "owned": 14.3,
+   "owned": 14.4,
    "direction": "up"
   },
   {

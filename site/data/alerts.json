@@ -1,8 +1,8 @@
 {
- "prev_snapshot": 263,
- "latest_snapshot": 267,
- "prev_taken_at": "2026-12-06T17:56:46.097854+00:00",
- "latest_taken_at": "2026-12-08T18:37:07.413856+00:00",
+ "prev_snapshot": 265,
+ "latest_snapshot": 268,
+ "prev_taken_at": "2026-12-07T13:37:29.610351+00:00",
+ "latest_taken_at": "2026-12-09T05:50:56.170951+00:00",
  "alerts": [
   {
    "element_id": 367,
@@ -25,16 +25,6 @@
    "message": "RULED OUT (Hamstring injury - Unknown return date)"
   },
   {
-   "element_id": 432,
-   "name": "Mainoo",
-   "position": "MID",
-   "price": 5.5,
-   "owned": 1.0,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
-  },
-  {
    "element_id": 419,
    "name": "Martinez",
    "position": "DEF",
@@ -45,14 +35,14 @@
    "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
   },
   {
-   "element_id": 514,
-   "name": "Tel",
-   "position": "MID",
-   "price": 5.6,
-   "owned": 0.2,
-   "severity": "WARNING",
+   "element_id": 418,
+   "name": "Maguire",
+   "position": "DEF",
+   "price": 4.5,
+   "owned": 4.0,
+   "severity": "GOOD",
    "tag": "-",
-   "message": "new news: Ankle injury - Unknown return date"
+   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 423,
@@ -62,7 +52,7 @@
    "owned": 2.8,
    "severity": "GOOD",
    "tag": "-",
-   "message": "improved 50% -> 75%"
+   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 429,
@@ -73,71 +63,25 @@
    "severity": "GOOD",
    "tag": "-",
    "message": "improved 0% -> 75%"
+  },
+  {
+   "element_id": 33,
+   "name": "Mings",
+   "position": "DEF",
+   "price": 4.4,
+   "owned": 0.3,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
   }
  ],
  "price_moves": [
   {
-   "name": "Haaland",
-   "old": 15.7,
-   "new": 15.8,
-   "owned": 77.0,
-   "direction": "up"
-  },
-  {
-   "name": "Wirtz",
-   "old": 7.9,
-   "new": 8.0,
-   "owned": 33.5,
-   "direction": "up"
-  },
-  {
-   "name": "N.Jackson",
-   "old": 7.2,
-   "new": 7.1,
-   "owned": 33.2,
-   "direction": "down"
-  },
-  {
-   "name": "Isak",
-   "old": 9.5,
-   "new": 9.4,
-   "owned": 29.0,
-   "direction": "down"
-  },
-  {
-   "name": "Calvert-Lewin",
-   "old": 6.2,
-   "new": 6.3,
-   "owned": 24.3,
-   "direction": "up"
-  },
-  {
-   "name": "Cherki",
-   "old": 7.6,
-   "new": 7.5,
-   "owned": 21.3,
-   "direction": "down"
-  },
-  {
    "name": "Gibbs-White",
    "old": 7.9,
    "new": 8.0,
-   "owned": 14.2,
+   "owned": 14.3,
    "direction": "up"
-  },
-  {
-   "name": "M.Sangaré",
-   "old": 5.3,
-   "new": 5.2,
-   "owned": 4.8,
-   "direction": "down"
-  },
-  {
-   "name": "McGinn",
-   "old": 5.5,
-   "new": 5.4,
-   "owned": 4.1,
-   "direction": "down"
   },
   {
    "name": "White",
@@ -147,6 +91,13 @@
    "direction": "down"
   },
   {
+   "name": "Lewis-Potter",
+   "old": 5.5,
+   "new": 5.6,
+   "owned": 2.4,
+   "direction": "up"
+  },
+  {
    "name": "Gonzalo",
    "old": 5.7,
    "new": 5.6,
@@ -154,10 +105,45 @@
    "direction": "down"
   },
   {
-   "name": "Tonali",
+   "name": "Robinson",
+   "old": 4.4,
+   "new": 4.3,
+   "owned": 1.1,
+   "direction": "down"
+  },
+  {
+   "name": "Hinshelwood",
+   "old": 5.9,
+   "new": 5.8,
+   "owned": 0.5,
+   "direction": "down"
+  },
+  {
+   "name": "Amenda",
+   "old": 3.9,
+   "new": 3.8,
+   "owned": 0.4,
+   "direction": "down"
+  },
+  {
+   "name": "Mings",
+   "old": 4.5,
+   "new": 4.4,
+   "owned": 0.3,
+   "direction": "down"
+  },
+  {
+   "name": "Barkley",
+   "old": 4.9,
+   "new": 4.8,
+   "owned": 0.2,
+   "direction": "down"
+  },
+  {
+   "name": "Torp",
    "old": 5.3,
    "new": 5.2,
-   "owned": 1.6,
+   "owned": 0.1,
    "direction": "down"
   }
  ],

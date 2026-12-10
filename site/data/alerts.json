@@ -1,8 +1,8 @@
 {
- "prev_snapshot": 265,
- "latest_snapshot": 269,
- "prev_taken_at": "2026-12-07T13:37:29.610351+00:00",
- "latest_taken_at": "2026-12-09T21:10:53.277311+00:00",
+ "prev_snapshot": 267,
+ "latest_snapshot": 270,
+ "prev_taken_at": "2026-12-08T18:37:07.413856+00:00",
+ "latest_taken_at": "2026-12-10T09:43:32.506821+00:00",
  "alerts": [
   {
    "element_id": 367,
@@ -15,24 +15,14 @@
    "message": "cleared - news removed, fit again"
   },
   {
-   "element_id": 420,
-   "name": "Yoro",
+   "element_id": 356,
+   "name": "Virgil",
    "position": "DEF",
-   "price": 4.8,
-   "owned": 0.4,
-   "severity": "CRITICAL",
-   "tag": "-",
-   "message": "RULED OUT (Hamstring injury - Unknown return date)"
-  },
-  {
-   "element_id": 419,
-   "name": "Martinez",
-   "position": "DEF",
-   "price": 4.8,
-   "owned": 0.9,
+   "price": 6.5,
+   "owned": 15.9,
    "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+   "tag": "OWNED",
+   "message": "worsened 100% -> 75% (Knee injury - 75% chance of playing)"
   },
   {
    "element_id": 418,
@@ -65,16 +55,6 @@
    "message": "cleared - news removed, fit again"
   },
   {
-   "element_id": 429,
-   "name": "Rashford",
-   "position": "MID",
-   "price": 6.8,
-   "owned": 0.8,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "improved 0% -> 75%"
-  },
-  {
    "element_id": 33,
    "name": "Mings",
    "position": "DEF",
@@ -87,17 +67,10 @@
  ],
  "price_moves": [
   {
-   "name": "Gibbs-White",
-   "old": 7.9,
-   "new": 8.0,
-   "owned": 14.4,
-   "direction": "up"
-  },
-  {
-   "name": "White",
-   "old": 5.3,
-   "new": 5.2,
-   "owned": 3.3,
+   "name": "Calafiori",
+   "old": 5.7,
+   "new": 5.6,
+   "owned": 41.5,
    "direction": "down"
   },
   {
@@ -108,31 +81,10 @@
    "direction": "up"
   },
   {
-   "name": "Gonzalo",
-   "old": 5.7,
-   "new": 5.6,
-   "owned": 2.3,
-   "direction": "down"
-  },
-  {
-   "name": "Robinson",
-   "old": 4.4,
-   "new": 4.3,
-   "owned": 1.1,
-   "direction": "down"
-  },
-  {
-   "name": "Hinshelwood",
-   "old": 5.9,
-   "new": 5.8,
-   "owned": 0.5,
-   "direction": "down"
-  },
-  {
-   "name": "Amenda",
-   "old": 3.9,
-   "new": 3.8,
-   "owned": 0.4,
+   "name": "Keane",
+   "old": 4.7,
+   "new": 4.6,
+   "owned": 0.6,
    "direction": "down"
   },
   {
@@ -143,16 +95,16 @@
    "direction": "down"
   },
   {
-   "name": "Barkley",
-   "old": 4.9,
-   "new": 4.8,
-   "owned": 0.2,
+   "name": "Benitez",
+   "old": 4.5,
+   "new": 4.4,
+   "owned": 0.1,
    "direction": "down"
   },
   {
-   "name": "Torp",
-   "old": 5.3,
-   "new": 5.2,
+   "name": "Alcaraz",
+   "old": 4.8,
+   "new": 4.7,
    "owned": 0.1,
    "direction": "down"
   }

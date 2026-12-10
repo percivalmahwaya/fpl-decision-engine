@@ -1,11 +1,11 @@
 {
- "should_email": true,
- "gate": "routine",
+ "should_email": false,
+ "gate": "throttled, 13h of 48h",
  "reasons": [
   "transfer worth making"
  ],
  "subject": "FPL: transfer worth making",
- "body": "TRANSFER — Manzambi out, Rudoni in.\n  +1.69 expected points, -1.2m, 2.4m left in the bank.\n  Rudoni is his club's first-choice penalty taker.\n  Rudoni is his club's first-choice penalty taker. The model cannot see that: it is a scoring route assigned by the manager rather than earned in the form data.\n  Frees up 1.2m for later.\n\nCAPTAIN — model says Haaland (6.46 xPts).\n\nSnapshot #269 at 2026-12-09T21:10:53.277311+00:00",
+ "body": "TRANSFER — Manzambi out, Rudoni in.\n  +1.69 expected points, -1.2m, 2.4m left in the bank.\n  Rudoni is his club's first-choice penalty taker.\n  Rudoni is his club's first-choice penalty taker. The model cannot see that: it is a scoring route assigned by the manager rather than earned in the form data.\n  Frees up 1.2m for later.\n\nCAPTAIN — model says Haaland (6.46 xPts).\n\nSnapshot #270 at 2026-12-10T09:43:32.506821+00:00",
  "last_sent_at": "2026-12-09T21:11:12.106749+00:00",
  "deadline_sent_for_gw": 14
 }

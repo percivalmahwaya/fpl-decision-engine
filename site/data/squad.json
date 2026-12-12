@@ -1,5 +1,5 @@
 {
- "gameweek": 14,
+ "gameweek": 15,
  "squad": [
   {
    "name": "Pickford",
@@ -29,7 +29,7 @@
    "news": null,
    "is_captain": false,
    "is_vice": false,
-   "started": 1,
+   "started": 0,
    "ep": 3.19,
    "flagged": false
   },
@@ -39,7 +39,7 @@
    "position": "DEF",
    "club": "BHA",
    "price": 5.7,
-   "owned": 52.8,
+   "owned": 53.0,
    "status": "a",
    "chance": null,
    "news": null,
@@ -55,7 +55,7 @@
    "position": "DEF",
    "club": "NEW",
    "price": 5.2,
-   "owned": 17.5,
+   "owned": 17.4,
    "status": "a",
    "chance": 100,
    "news": null,
@@ -71,14 +71,14 @@
    "position": "DEF",
    "club": "LEE",
    "price": 4.9,
-   "owned": 11.5,
+   "owned": 11.6,
    "status": "a",
    "chance": 100,
    "news": null,
    "is_captain": false,
    "is_vice": false,
-   "started": 1,
-   "ep": 2.81,
+   "started": 0,
+   "ep": 2.93,
    "flagged": false
   },
   {
@@ -94,7 +94,7 @@
    "is_captain": false,
    "is_vice": false,
    "started": 1,
-   "ep": 2.5,
+   "ep": 2.1,
    "flagged": false
   },
   {
@@ -109,8 +109,8 @@
    "news": null,
    "is_captain": false,
    "is_vice": false,
-   "started": 1,
-   "ep": 2.49,
+   "started": 0,
+   "ep": 2.05,
    "flagged": false
   },
   {
@@ -119,14 +119,14 @@
    "position": "MID",
    "club": "CHE",
    "price": 8.0,
-   "owned": 41.3,
+   "owned": 40.4,
    "status": "a",
    "chance": null,
    "news": null,
    "is_captain": false,
    "is_vice": false,
    "started": 1,
-   "ep": 4.43,
+   "ep": 4.81,
    "flagged": false
   },
   {
@@ -135,7 +135,7 @@
    "position": "MID",
    "club": "LIV",
    "price": 8.0,
-   "owned": 34.9,
+   "owned": 36.0,
    "status": "a",
    "chance": 100,
    "news": null,
@@ -146,12 +146,28 @@
    "flagged": false
   },
   {
+   "name": "Tavernier",
+   "element_id": 68,
+   "position": "MID",
+   "club": "BOU",
+   "price": 7.0,
+   "owned": 36.5,
+   "status": "a",
+   "chance": null,
+   "news": null,
+   "is_captain": false,
+   "is_vice": false,
+   "started": 1,
+   "ep": 3.98,
+   "flagged": false
+  },
+  {
    "name": "Groß",
    "element_id": 124,
    "position": "MID",
    "club": "BHA",
-   "price": 6.4,
-   "owned": 47.6,
+   "price": 6.3,
+   "owned": 47.8,
    "status": "a",
    "chance": null,
    "news": null,
@@ -162,28 +178,12 @@
    "flagged": false
   },
   {
-   "name": "Tavernier",
-   "element_id": 68,
-   "position": "MID",
-   "club": "BOU",
-   "price": 7.0,
-   "owned": 36.7,
-   "status": "a",
-   "chance": null,
-   "news": null,
-   "is_captain": false,
-   "is_vice": false,
-   "started": 1,
-   "ep": 3.52,
-   "flagged": false
-  },
-  {
    "name": "Manzambi",
    "element_id": 53,
    "position": "MID",
    "club": "AVL",
    "price": 6.3,
-   "owned": 9.0,
+   "owned": 8.9,
    "status": "a",
    "chance": 100,
    "news": null,
@@ -199,7 +199,7 @@
    "position": "FWD",
    "club": "MCI",
    "price": 15.8,
-   "owned": 77.3,
+   "owned": 77.5,
    "status": "a",
    "chance": 100,
    "news": null,
@@ -215,13 +215,13 @@
    "position": "FWD",
    "club": "EVE",
    "price": 5.7,
-   "owned": 11.3,
+   "owned": 11.5,
    "status": "a",
    "chance": null,
    "news": null,
    "is_captain": false,
    "is_vice": false,
-   "started": 1,
+   "started": 0,
    "ep": 3.88,
    "flagged": false
   },
@@ -231,7 +231,7 @@
    "position": "FWD",
    "club": "LIV",
    "price": 9.4,
-   "owned": 28.7,
+   "owned": 28.6,
    "status": "a",
    "chance": 100,
    "news": null,
@@ -242,6 +242,6 @@
    "flagged": false
   }
  ],
- "squad_value": 100.9,
+ "squad_value": 100.8,
  "count": 15
 }

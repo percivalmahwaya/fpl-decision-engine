@@ -1,15 +1,15 @@
 {
- "prev_snapshot": 269,
- "latest_snapshot": 272,
- "prev_taken_at": "2026-12-09T21:10:53.277311+00:00",
- "latest_taken_at": "2026-12-11T23:38:21.697621+00:00",
+ "prev_snapshot": 270,
+ "latest_snapshot": 273,
+ "prev_taken_at": "2026-12-10T09:43:32.506821+00:00",
+ "latest_taken_at": "2026-12-12T14:52:04.617522+00:00",
  "alerts": [
   {
    "element_id": 204,
    "name": "Mitchell",
    "position": "DEF",
    "price": 4.3,
-   "owned": 3.3,
+   "owned": 3.2,
    "severity": "WARNING",
    "tag": "WATCH",
    "message": "new news: Knee injury - 75% chance of playing"
@@ -19,30 +19,30 @@
    "name": "Virgil",
    "position": "DEF",
    "price": 6.5,
-   "owned": 15.3,
+   "owned": 14.8,
    "severity": "WARNING",
    "tag": "OWNED",
-   "message": "worsened 100% -> 50% (Knee injury - 50% chance of playing)"
-  },
-  {
-   "element_id": 336,
-   "name": "Okafor",
-   "position": "MID",
-   "price": 5.8,
-   "owned": 1.9,
-   "severity": "CRITICAL",
-   "tag": "-",
-   "message": "RULED OUT (Thigh injury - Expected back 1 Jan)"
+   "message": "worsened 75% -> 50% (Knee injury - 50% chance of playing)"
   },
   {
    "element_id": 268,
    "name": "King",
    "position": "MID",
    "price": 5.2,
-   "owned": 1.7,
+   "owned": 1.6,
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Ankle injury - Expected back 16 Jan)"
+  },
+  {
+   "element_id": 336,
+   "name": "Okafor",
+   "position": "MID",
+   "price": 5.8,
+   "owned": 1.5,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Thigh injury - Expected back 1 Jan)"
   },
   {
    "element_id": 308,
@@ -115,6 +115,16 @@
    "message": "RULED OUT (Muscular injury - Expected back 26 Dec)"
   },
   {
+   "element_id": 87,
+   "name": "Ajer",
+   "position": "DEF",
+   "price": 4.6,
+   "owned": 6.3,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
+  },
+  {
    "element_id": 12,
    "name": "Saka",
    "position": "MID",
@@ -145,26 +155,6 @@
    "message": "new news: Knee injury - Unknown return date"
   },
   {
-   "element_id": 335,
-   "name": "Stach",
-   "position": "MID",
-   "price": 5.9,
-   "owned": 1.4,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Hip injury - 75% chance of playing)"
-  },
-  {
-   "element_id": 116,
-   "name": "Dunk",
-   "position": "DEF",
-   "price": 4.5,
-   "owned": 1.1,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "new news: Hip injury - Unknown return date"
-  },
-  {
    "element_id": 491,
    "name": "Igor Jesus",
    "position": "FWD",
@@ -173,6 +163,16 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
+  },
+  {
+   "element_id": 116,
+   "name": "Dunk",
+   "position": "DEF",
+   "price": 4.5,
+   "owned": 1.0,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "new news: Hip injury - Unknown return date"
   },
   {
    "element_id": 419,
@@ -193,16 +193,6 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "new news: Knee injury - Expected back 19 Dec"
-  },
-  {
-   "element_id": 347,
-   "name": "Nmecha",
-   "position": "FWD",
-   "price": 5.2,
-   "owned": 0.3,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
   },
   {
    "element_id": 108,
@@ -263,16 +253,6 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "new news: Hamstring injury - Expected back 19 Dec"
-  },
-  {
-   "element_id": 99,
-   "name": "Milambo",
-   "position": "MID",
-   "price": 5.0,
-   "owned": 0.0,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "new news: Lack of match fitness - Expected back 19 Dec"
   },
   {
    "element_id": 360,
@@ -392,7 +372,17 @@
    "owned": 0.1,
    "severity": "GOOD",
    "tag": "-",
-   "message": "improved 0% -> 50%"
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 99,
+   "name": "Milambo",
+   "position": "MID",
+   "price": 5.0,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 137,
@@ -413,6 +403,16 @@
    "severity": "GOOD",
    "tag": "-",
    "message": "improved 0% -> 50%"
+  },
+  {
+   "element_id": 462,
+   "name": "Steur",
+   "position": "MID",
+   "price": 4.7,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 543,
@@ -437,45 +437,87 @@
  ],
  "price_moves": [
   {
-   "name": "Calafiori",
+   "name": "Groß",
+   "old": 6.4,
+   "new": 6.3,
+   "owned": 47.8,
+   "direction": "down"
+  },
+  {
+   "name": "Verbruggen",
+   "old": 4.8,
+   "new": 4.9,
+   "owned": 27.3,
+   "direction": "up"
+  },
+  {
+   "name": "Konsa",
+   "old": 4.8,
+   "new": 4.7,
+   "owned": 20.6,
+   "direction": "down"
+  },
+  {
+   "name": "Vuskovic",
+   "old": 5.4,
+   "new": 5.5,
+   "owned": 13.0,
+   "direction": "up"
+  },
+  {
+   "name": "Mbeumo",
+   "old": 7.7,
+   "new": 7.6,
+   "owned": 12.8,
+   "direction": "down"
+  },
+  {
+   "name": "Cunha",
+   "old": 7.7,
+   "new": 7.8,
+   "owned": 6.8,
+   "direction": "up"
+  },
+  {
+   "name": "Kostoulas",
+   "old": 5.5,
+   "new": 5.4,
+   "owned": 5.2,
+   "direction": "down"
+  },
+  {
+   "name": "Ndiaye",
    "old": 5.7,
    "new": 5.6,
-   "owned": 40.9,
+   "owned": 4.3,
    "direction": "down"
   },
   {
-   "name": "Gusto",
-   "old": 4.8,
-   "new": 4.7,
-   "owned": 0.7,
+   "name": "Doku",
+   "old": 7.5,
+   "new": 7.4,
+   "owned": 3.1,
    "direction": "down"
   },
   {
-   "name": "Keane",
-   "old": 4.7,
-   "new": 4.6,
-   "owned": 0.6,
+   "name": "Steele",
+   "old": 3.9,
+   "new": 3.8,
+   "owned": 3.0,
    "direction": "down"
   },
   {
-   "name": "Richards",
-   "old": 4.9,
-   "new": 4.8,
-   "owned": 0.5,
+   "name": "Barcola",
+   "old": 8.1,
+   "new": 8.0,
+   "owned": 2.7,
    "direction": "down"
   },
   {
-   "name": "Benitez",
-   "old": 4.5,
-   "new": 4.4,
-   "owned": 0.1,
-   "direction": "down"
-  },
-  {
-   "name": "Alcaraz",
-   "old": 4.8,
-   "new": 4.7,
-   "owned": 0.1,
+   "name": "Mosquera",
+   "old": 5.1,
+   "new": 5.0,
+   "owned": 1.0,
    "direction": "down"
   }
  ],
@@ -485,7 +527,7 @@
    "name": "Mitchell",
    "position": "DEF",
    "price": 4.3,
-   "owned": 3.3,
+   "owned": 3.2,
    "severity": "WARNING",
    "tag": "WATCH",
    "message": "new news: Knee injury - 75% chance of playing"

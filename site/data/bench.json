@@ -1,6 +1,6 @@
 {
  "available": true,
- "gameweek": 15,
+ "gameweek": 16,
  "provisional": false,
  "formation": "3-4-3",
  "starting_xi": [
@@ -17,9 +17,9 @@
    "name": "Rogers",
    "element_id": 40,
    "position": "MID",
-   "ep": 4.43,
-   "p_play": 0.907,
-   "if_played": 4.89,
+   "ep": 4.81,
+   "p_play": 0.906,
+   "if_played": 5.31,
    "flagged": false
   },
   {
@@ -29,6 +29,15 @@
    "ep": 4.32,
    "p_play": 0.839,
    "if_played": 5.14,
+   "flagged": false
+  },
+  {
+   "name": "Tavernier",
+   "element_id": 68,
+   "position": "MID",
+   "ep": 3.98,
+   "p_play": 0.813,
+   "if_played": 4.9,
    "flagged": false
   },
   {
@@ -47,15 +56,6 @@
    "ep": 3.88,
    "p_play": 0.907,
    "if_played": 4.28,
-   "flagged": false
-  },
-  {
-   "name": "Tavernier",
-   "element_id": 68,
-   "position": "MID",
-   "ep": 3.52,
-   "p_play": 0.783,
-   "if_played": 4.5,
    "flagged": false
   },
   {
@@ -98,9 +98,9 @@
    "name": "Bogle",
    "element_id": 330,
    "position": "DEF",
-   "ep": 2.81,
-   "p_play": 0.818,
-   "if_played": 3.44,
+   "ep": 2.93,
+   "p_play": 0.824,
+   "if_played": 3.55,
    "flagged": false
   }
  ],
@@ -127,31 +127,27 @@
    "name": "Thomas",
    "element_id": 173,
    "position": "DEF",
-   "ep": 2.49,
-   "p_play": 0.819,
-   "if_played": 3.05,
+   "ep": 2.05,
+   "p_play": 0.816,
+   "if_played": 2.52,
    "flagged": false
   },
   {
    "name": "Davis",
    "element_id": 305,
    "position": "DEF",
-   "ep": 2.5,
-   "p_play": 0.846,
-   "if_played": 2.95,
+   "ep": 2.1,
+   "p_play": 0.842,
+   "if_played": 2.49,
    "flagged": false
   }
  ],
- "autosub_value": 5.59,
+ "autosub_value": 5.02,
  "notes": [],
  "bench_boost": {
-  "value_now": 11.11,
+  "value_now": 10.27,
   "verdict": "hold",
   "recent": [
-   [
-    10,
-    8.9
-   ],
    [
     11,
     9.25
@@ -163,11 +159,15 @@
    [
     13,
     11.2
+   ],
+   [
+    15,
+    12.38
    ]
   ],
   "double_gameweeks": [],
   "reasoning": [
-   "Your bench has been worth 10.0 points a week on average over the last 4 gameweeks, best 11.2. This week it is worth 11.1.",
+   "Your bench has been worth 10.9 points a week on average over the last 4 gameweeks, best 12.4. This week it is worth 10.3.",
    "Below the 12 point rule of thumb for a full bench of starters, so this is not the week.",
    "Bench order does not matter in a Bench Boost week: every player scores, so the ordering work is the one thing the chip switches off."
   ]

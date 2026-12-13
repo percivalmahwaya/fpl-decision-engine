@@ -35,9 +35,9 @@
    "name": "Tavernier",
    "element_id": 68,
    "position": "MID",
-   "ep": 3.98,
-   "p_play": 0.813,
-   "if_played": 4.9,
+   "ep": 3.95,
+   "p_play": 0.81,
+   "if_played": 4.88,
    "flagged": false
   },
   {
@@ -142,7 +142,7 @@
    "flagged": false
   }
  ],
- "autosub_value": 5.02,
+ "autosub_value": 5.04,
  "notes": [],
  "bench_boost": {
   "value_now": 10.27,

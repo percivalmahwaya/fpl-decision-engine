@@ -90,7 +90,7 @@
   },
   {
    "out": "Isak",
-   "out_price": 9.4,
+   "out_price": 9.3,
    "out_ep": 3.47,
    "in": "Evanilson",
    "in_price": 6.7,
@@ -99,13 +99,13 @@
    "position": "FWD",
    "gain": 1.094,
    "net": -2.906,
-   "cost": -2.7,
-   "bank_after": 3.9,
+   "cost": -2.6,
+   "bank_after": 3.8,
    "free": false,
    "penalties": false,
    "worth_it": false,
    "reasons": [
-    "Frees up 2.7m for later.",
+    "Frees up 2.6m for later.",
     "Costs a 4 point hit, which this gain does not cover. Shown so the arithmetic is visible, not as advice."
    ]
   }

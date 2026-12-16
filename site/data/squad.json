@@ -14,7 +14,7 @@
    "is_captain": false,
    "is_vice": false,
    "started": 1,
-   "ep": 3.48,
+   "ep": 3.53,
    "flagged": false
   },
   {
@@ -30,7 +30,7 @@
    "is_captain": false,
    "is_vice": false,
    "started": 0,
-   "ep": 3.19,
+   "ep": 3.24,
    "flagged": false
   },
   {
@@ -46,7 +46,7 @@
    "is_captain": false,
    "is_vice": false,
    "started": 1,
-   "ep": 3.51,
+   "ep": 4.28,
    "flagged": false
   },
   {
@@ -62,7 +62,7 @@
    "is_captain": false,
    "is_vice": false,
    "started": 1,
-   "ep": 3.09,
+   "ep": 3.15,
    "flagged": false
   },
   {
@@ -78,7 +78,7 @@
    "is_captain": false,
    "is_vice": false,
    "started": 0,
-   "ep": 2.93,
+   "ep": 2.97,
    "flagged": false
   },
   {
@@ -94,7 +94,7 @@
    "is_captain": false,
    "is_vice": false,
    "started": 1,
-   "ep": 2.1,
+   "ep": 1.98,
    "flagged": false
   },
   {
@@ -110,7 +110,7 @@
    "is_captain": false,
    "is_vice": false,
    "started": 0,
-   "ep": 2.05,
+   "ep": 1.94,
    "flagged": false
   },
   {
@@ -126,39 +126,7 @@
    "is_captain": false,
    "is_vice": false,
    "started": 1,
-   "ep": 4.81,
-   "flagged": false
-  },
-  {
-   "name": "Wirtz",
-   "element_id": 366,
-   "position": "MID",
-   "club": "LIV",
-   "price": 8.1,
-   "owned": 36.4,
-   "status": "a",
-   "chance": 100,
-   "news": null,
-   "is_captain": false,
-   "is_vice": true,
-   "started": 1,
-   "ep": 4.32,
-   "flagged": false
-  },
-  {
-   "name": "Tavernier",
-   "element_id": 68,
-   "position": "MID",
-   "club": "BOU",
-   "price": 6.9,
-   "owned": 36.8,
-   "status": "a",
-   "chance": null,
-   "news": null,
-   "is_captain": false,
-   "is_vice": false,
-   "started": 1,
-   "ep": 3.95,
+   "ep": 4.99,
    "flagged": false
   },
   {
@@ -167,14 +135,46 @@
    "position": "MID",
    "club": "BHA",
    "price": 6.3,
-   "owned": 48.4,
+   "owned": 48.6,
    "status": "a",
    "chance": null,
    "news": null,
    "is_captain": false,
    "is_vice": false,
    "started": 1,
-   "ep": 3.91,
+   "ep": 4.66,
+   "flagged": false
+  },
+  {
+   "name": "Wirtz",
+   "element_id": 366,
+   "position": "MID",
+   "club": "LIV",
+   "price": 8.1,
+   "owned": 36.5,
+   "status": "a",
+   "chance": 100,
+   "news": null,
+   "is_captain": false,
+   "is_vice": true,
+   "started": 1,
+   "ep": 4.19,
+   "flagged": false
+  },
+  {
+   "name": "Tavernier",
+   "element_id": 68,
+   "position": "MID",
+   "club": "BOU",
+   "price": 6.9,
+   "owned": 36.9,
+   "status": "a",
+   "chance": null,
+   "news": null,
+   "is_captain": false,
+   "is_vice": false,
+   "started": 1,
+   "ep": 3.59,
    "flagged": false
   },
   {
@@ -190,7 +190,7 @@
    "is_captain": false,
    "is_vice": false,
    "started": 1,
-   "ep": 2.93,
+   "ep": 3.5,
    "flagged": false
   },
   {
@@ -206,23 +206,7 @@
    "is_captain": true,
    "is_vice": false,
    "started": 1,
-   "ep": 6.46,
-   "flagged": false
-  },
-  {
-   "name": "Barry",
-   "element_id": 249,
-   "position": "FWD",
-   "club": "EVE",
-   "price": 5.7,
-   "owned": 11.4,
-   "status": "a",
-   "chance": null,
-   "news": null,
-   "is_captain": false,
-   "is_vice": false,
-   "started": 0,
-   "ep": 3.88,
+   "ep": 5.75,
    "flagged": false
   },
   {
@@ -231,14 +215,30 @@
    "position": "FWD",
    "club": "LIV",
    "price": 9.3,
-   "owned": 26.9,
+   "owned": 26.6,
    "status": "a",
    "chance": 100,
    "news": null,
    "is_captain": false,
    "is_vice": false,
    "started": 1,
-   "ep": 3.47,
+   "ep": 3.79,
+   "flagged": false
+  },
+  {
+   "name": "Barry",
+   "element_id": 249,
+   "position": "FWD",
+   "club": "EVE",
+   "price": 5.7,
+   "owned": 11.3,
+   "status": "a",
+   "chance": null,
+   "news": null,
+   "is_captain": false,
+   "is_vice": false,
+   "started": 0,
+   "ep": 3.01,
    "flagged": false
   }
  ],

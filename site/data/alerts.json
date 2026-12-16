@@ -1,18 +1,38 @@
 {
- "prev_snapshot": 275,
- "latest_snapshot": 277,
- "prev_taken_at": "2026-12-13T21:45:42.551054+00:00",
- "latest_taken_at": "2026-12-15T12:02:13.459582+00:00",
+ "prev_snapshot": 276,
+ "latest_snapshot": 278,
+ "prev_taken_at": "2026-12-14T14:17:23.720246+00:00",
+ "latest_taken_at": "2026-12-16T05:59:12.509065+00:00",
  "alerts": [
   {
    "element_id": 112,
    "name": "Van Hecke",
    "position": "DEF",
    "price": 5.3,
-   "owned": 23.7,
+   "owned": 23.2,
    "severity": "WARNING",
    "tag": "OWNED",
    "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
+  },
+  {
+   "element_id": 374,
+   "name": "Endo",
+   "position": "MID",
+   "price": 4.8,
+   "owned": 0.1,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Muscular injury - Expected back 30 Jan)"
+  },
+  {
+   "element_id": 673,
+   "name": "Browne",
+   "position": "MID",
+   "price": 4.5,
+   "owned": 0.0,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Ankle injury - Unknown return date)"
   },
   {
    "element_id": 295,
@@ -35,6 +55,16 @@
    "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
   },
   {
+   "element_id": 532,
+   "name": "Ballard",
+   "position": "DEF",
+   "price": 4.7,
+   "owned": 0.8,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "new news: Hamstring injury - Expected back 2 Jan"
+  },
+  {
    "element_id": 147,
    "name": "Tosin",
    "position": "DEF",
@@ -42,17 +72,27 @@
    "owned": 0.1,
    "severity": "WARNING",
    "tag": "-",
-   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+   "message": "worsened 100% -> 75% (Calf injury - 75% chance of playing)"
   },
   {
-   "element_id": 421,
-   "name": "Heaven",
+   "element_id": 363,
+   "name": "Leoni",
    "position": "DEF",
-   "price": 4.2,
-   "owned": 0.2,
-   "severity": "GOOD",
+   "price": 3.9,
+   "owned": 0.0,
+   "severity": "WARNING",
    "tag": "-",
-   "message": "cleared - news removed, fit again"
+   "message": "new news: Knee injury - Expected back 30 Dec"
+  },
+  {
+   "element_id": 547,
+   "name": "Mundle",
+   "position": "MID",
+   "price": 4.8,
+   "owned": 0.0,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "new news: Knee injury - Expected back 2 Jan"
   },
   {
    "element_id": 340,
@@ -70,50 +110,22 @@
    "name": "Wirtz",
    "old": 8.0,
    "new": 8.1,
-   "owned": 36.4,
-   "direction": "up"
-  },
-  {
-   "name": "Isak",
-   "old": 9.4,
-   "new": 9.3,
-   "owned": 26.9,
-   "direction": "down"
-  },
-  {
-   "name": "Calvert-Lewin",
-   "old": 6.3,
-   "new": 6.4,
-   "owned": 26.7,
+   "owned": 36.5,
    "direction": "up"
   },
   {
    "name": "Konsa",
    "old": 4.7,
    "new": 4.6,
-   "owned": 18.9,
+   "owned": 18.7,
    "direction": "down"
   },
   {
    "name": "Muharemović",
    "old": 5.3,
    "new": 5.4,
-   "owned": 13.0,
+   "owned": 13.2,
    "direction": "up"
-  },
-  {
-   "name": "Hill",
-   "old": 5.8,
-   "new": 5.9,
-   "owned": 10.8,
-   "direction": "up"
-  },
-  {
-   "name": "Schade",
-   "old": 5.9,
-   "new": 5.8,
-   "owned": 7.4,
-   "direction": "down"
   },
   {
    "name": "Wissa",
@@ -130,24 +142,31 @@
    "direction": "down"
   },
   {
-   "name": "Ayari",
-   "old": 5.4,
-   "new": 5.3,
-   "owned": 1.8,
+   "name": "Cairns",
+   "old": 4.0,
+   "new": 3.9,
+   "owned": 0.2,
    "direction": "down"
   },
   {
-   "name": "Reed",
-   "old": 4.3,
-   "new": 4.2,
-   "owned": 0.9,
+   "name": "Onyeka",
+   "old": 4.8,
+   "new": 4.7,
+   "owned": 0.1,
    "direction": "down"
   },
   {
-   "name": "McAteer",
-   "old": 4.3,
-   "new": 4.2,
-   "owned": 0.8,
+   "name": "Davies",
+   "old": 4.0,
+   "new": 3.9,
+   "owned": 0.1,
+   "direction": "down"
+  },
+  {
+   "name": "Flemming",
+   "old": 5.5,
+   "new": 5.4,
+   "owned": 0.1,
    "direction": "down"
   }
  ],

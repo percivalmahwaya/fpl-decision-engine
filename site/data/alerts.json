@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 277,
- "latest_snapshot": 280,
+ "latest_snapshot": 281,
  "prev_taken_at": "2026-12-15T12:02:13.459582+00:00",
- "latest_taken_at": "2026-12-17T00:11:47.715459+00:00",
+ "latest_taken_at": "2026-12-17T05:58:38.178841+00:00",
  "alerts": [
   {
    "element_id": 374,

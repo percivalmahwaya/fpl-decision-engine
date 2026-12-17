@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 277,
- "latest_snapshot": 281,
+ "latest_snapshot": 282,
  "prev_taken_at": "2026-12-15T12:02:13.459582+00:00",
- "latest_taken_at": "2026-12-17T05:58:38.178841+00:00",
+ "latest_taken_at": "2026-12-17T13:15:05.172784+00:00",
  "alerts": [
   {
    "element_id": 374,
@@ -13,6 +13,16 @@
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Muscular injury - Expected back 30 Jan)"
+  },
+  {
+   "element_id": 549,
+   "name": "Talbi",
+   "position": "MID",
+   "price": 5.2,
+   "owned": 0.1,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Hamstring injury - Expected back 16 Jan)"
   },
   {
    "element_id": 673,
@@ -35,6 +45,16 @@
    "message": "new news: Hamstring injury - Expected back 2 Jan"
   },
   {
+   "element_id": 553,
+   "name": "Isidor",
+   "position": "FWD",
+   "price": 5.3,
+   "owned": 0.7,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 75% -> 50% (Hamstring injury - 50% chance of playing)"
+  },
+  {
    "element_id": 147,
    "name": "Tosin",
    "position": "DEF",
@@ -43,6 +63,16 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "new news: Calf injury - 75% chance of playing"
+  },
+  {
+   "element_id": 262,
+   "name": "Smith Rowe",
+   "position": "MID",
+   "price": 5.2,
+   "owned": 0.1,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "new news: Hip injury - Expected back 26 Dec"
   },
   {
    "element_id": 363,
@@ -65,6 +95,16 @@
    "message": "new news: Knee injury - Expected back 2 Jan"
   },
   {
+   "element_id": 548,
+   "name": "Rigg",
+   "position": "MID",
+   "price": 4.7,
+   "owned": 0.0,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  },
+  {
    "element_id": 207,
    "name": "Mingueza",
    "position": "DEF",
@@ -80,7 +120,7 @@
    "name": "Ødegaard",
    "old": 6.6,
    "new": 6.7,
-   "owned": 16.6,
+   "owned": 16.8,
    "direction": "up"
   },
   {

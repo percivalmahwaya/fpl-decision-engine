@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 279,
- "latest_snapshot": 284,
+ "latest_snapshot": 285,
  "prev_taken_at": "2026-12-16T17:19:22.147514+00:00",
- "latest_taken_at": "2026-12-18T00:40:21.208809+00:00",
+ "latest_taken_at": "2026-12-18T09:43:17.669445+00:00",
  "alerts": [
   {
    "element_id": 165,
@@ -19,7 +19,7 @@
    "name": "Calvert-Lewin",
    "position": "FWD",
    "price": 6.4,
-   "owned": 27.0,
+   "owned": 26.9,
    "severity": "WARNING",
    "tag": "OWNED",
    "message": "worsened 100% -> 75% (Knock - 75% chance of playing)"
@@ -29,7 +29,7 @@
    "name": "McBurnie",
    "position": "FWD",
    "price": 5.6,
-   "owned": 3.3,
+   "owned": 3.2,
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Thigh injury - Unknown return date)"
@@ -49,7 +49,7 @@
    "name": "Emegha",
    "position": "FWD",
    "price": 4.9,
-   "owned": 1.0,
+   "owned": 0.9,
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Hamstring injury - Unknown return date)"
@@ -140,7 +140,7 @@
    "name": "Ødegaard",
    "old": 6.6,
    "new": 6.7,
-   "owned": 17.1,
+   "owned": 17.3,
    "direction": "up"
   },
   {

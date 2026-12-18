@@ -1,8 +1,8 @@
 {
- "prev_snapshot": 277,
- "latest_snapshot": 283,
- "prev_taken_at": "2026-12-15T12:02:13.459582+00:00",
- "latest_taken_at": "2026-12-17T19:46:14.452060+00:00",
+ "prev_snapshot": 279,
+ "latest_snapshot": 284,
+ "prev_taken_at": "2026-12-16T17:19:22.147514+00:00",
+ "latest_taken_at": "2026-12-18T00:40:21.208809+00:00",
  "alerts": [
   {
    "element_id": 165,
@@ -35,6 +35,16 @@
    "message": "RULED OUT (Thigh injury - Unknown return date)"
   },
   {
+   "element_id": 282,
+   "name": "Giles",
+   "position": "DEF",
+   "price": 4.0,
+   "owned": 1.9,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Calf injury - Expected back 26 Dec)"
+  },
+  {
    "element_id": 170,
    "name": "Emegha",
    "position": "FWD",
@@ -43,16 +53,6 @@
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Hamstring injury - Unknown return date)"
-  },
-  {
-   "element_id": 374,
-   "name": "Endo",
-   "position": "MID",
-   "price": 4.8,
-   "owned": 0.1,
-   "severity": "CRITICAL",
-   "tag": "-",
-   "message": "RULED OUT (Muscular injury - Expected back 30 Jan)"
   },
   {
    "element_id": 549,
@@ -65,16 +65,6 @@
    "message": "RULED OUT (Hamstring injury - Expected back 16 Jan)"
   },
   {
-   "element_id": 673,
-   "name": "Browne",
-   "position": "MID",
-   "price": 4.5,
-   "owned": 0.0,
-   "severity": "CRITICAL",
-   "tag": "-",
-   "message": "RULED OUT (Ankle injury - Unknown return date)"
-  },
-  {
    "element_id": 332,
    "name": "Justin",
    "position": "DEF",
@@ -85,16 +75,6 @@
    "message": "worsened 100% -> 75% (Knock - 75% chance of playing)"
   },
   {
-   "element_id": 532,
-   "name": "Ballard",
-   "position": "DEF",
-   "price": 4.7,
-   "owned": 0.8,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "new news: Hamstring injury - Expected back 2 Jan"
-  },
-  {
    "element_id": 331,
    "name": "Gudmundsson",
    "position": "DEF",
@@ -103,36 +83,6 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Knock - 75% chance of playing)"
-  },
-  {
-   "element_id": 147,
-   "name": "Tosin",
-   "position": "DEF",
-   "price": 4.3,
-   "owned": 0.1,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "new news: Calf injury - 75% chance of playing"
-  },
-  {
-   "element_id": 363,
-   "name": "Leoni",
-   "position": "DEF",
-   "price": 3.9,
-   "owned": 0.0,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "new news: Knee injury - Expected back 30 Dec"
-  },
-  {
-   "element_id": 547,
-   "name": "Mundle",
-   "position": "MID",
-   "price": 4.8,
-   "owned": 0.0,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "new news: Knee injury - Expected back 2 Jan"
   },
   {
    "element_id": 548,
@@ -190,8 +140,15 @@
    "name": "Ødegaard",
    "old": 6.6,
    "new": 6.7,
-   "owned": 17.0,
+   "owned": 17.1,
    "direction": "up"
+  },
+  {
+   "name": "Davis",
+   "old": 4.0,
+   "new": 3.9,
+   "owned": 5.3,
+   "direction": "down"
   },
   {
    "name": "Maitland-Niles",
@@ -201,10 +158,10 @@
    "direction": "down"
   },
   {
-   "name": "Cairns",
-   "old": 4.0,
-   "new": 3.9,
-   "owned": 0.2,
+   "name": "Sarr",
+   "old": 6.2,
+   "new": 6.1,
+   "owned": 0.5,
    "direction": "down"
   },
   {
@@ -218,13 +175,6 @@
    "name": "Philogene",
    "old": 5.4,
    "new": 5.3,
-   "owned": 0.1,
-   "direction": "down"
-  },
-  {
-   "name": "Davies",
-   "old": 4.0,
-   "new": 3.9,
    "owned": 0.1,
    "direction": "down"
   }

@@ -1,15 +1,25 @@
 {
  "prev_snapshot": 279,
- "latest_snapshot": 285,
+ "latest_snapshot": 286,
  "prev_taken_at": "2026-12-16T17:19:22.147514+00:00",
- "latest_taken_at": "2026-12-18T09:43:17.669445+00:00",
+ "latest_taken_at": "2026-12-18T17:44:07.762861+00:00",
  "alerts": [
+  {
+   "element_id": 204,
+   "name": "Mitchell",
+   "position": "DEF",
+   "price": 4.2,
+   "owned": 2.9,
+   "severity": "WARNING",
+   "tag": "WATCH",
+   "message": "worsened 75% -> 25% (Knee injury - 25% chance of playing)"
+  },
   {
    "element_id": 165,
    "name": "João Pedro",
    "position": "FWD",
    "price": 7.5,
-   "owned": 22.4,
+   "owned": 22.5,
    "severity": "GOOD",
    "tag": "WATCH",
    "message": "improved 0% -> 75%"
@@ -19,17 +29,37 @@
    "name": "Calvert-Lewin",
    "position": "FWD",
    "price": 6.4,
-   "owned": 26.9,
+   "owned": 26.7,
    "severity": "WARNING",
    "tag": "OWNED",
    "message": "worsened 100% -> 75% (Knock - 75% chance of playing)"
+  },
+  {
+   "element_id": 356,
+   "name": "Virgil",
+   "position": "DEF",
+   "price": 6.5,
+   "owned": 13.2,
+   "severity": "WARNING",
+   "tag": "OWNED",
+   "message": "worsened 50% -> 25% (Knee injury - 25% chance of playing)"
+  },
+  {
+   "element_id": 112,
+   "name": "Van Hecke",
+   "position": "DEF",
+   "price": 5.3,
+   "owned": 21.5,
+   "severity": "GOOD",
+   "tag": "OWNED",
+   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 295,
    "name": "McBurnie",
    "position": "FWD",
    "price": 5.6,
-   "owned": 3.2,
+   "owned": 3.1,
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Thigh injury - Unknown return date)"
@@ -39,7 +69,7 @@
    "name": "Giles",
    "position": "DEF",
    "price": 4.0,
-   "owned": 1.9,
+   "owned": 1.8,
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Calf injury - Expected back 26 Dec)"
@@ -55,6 +85,66 @@
    "message": "RULED OUT (Hamstring injury - Unknown return date)"
   },
   {
+   "element_id": 490,
+   "name": "Wood",
+   "position": "FWD",
+   "price": 5.6,
+   "owned": 0.7,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Hamstring injury - Expected back 5 Jan)"
+  },
+  {
+   "element_id": 37,
+   "name": "Lindelöf",
+   "position": "DEF",
+   "price": 4.5,
+   "owned": 0.6,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Hamstring injury - Expected back 2 Jan)"
+  },
+  {
+   "element_id": 601,
+   "name": "Williams-Barnett",
+   "position": "MID",
+   "price": 4.4,
+   "owned": 0.6,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Fatigue - Expected back 26 Dec)"
+  },
+  {
+   "element_id": 107,
+   "name": "Furo",
+   "position": "FWD",
+   "price": 4.4,
+   "owned": 0.5,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Foot injury - Expected back 26 Dec)"
+  },
+  {
+   "element_id": 147,
+   "name": "Tosin",
+   "position": "DEF",
+   "price": 4.3,
+   "owned": 0.1,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Calf injury - Unknown return date)"
+  },
+  {
+   "element_id": 406,
+   "name": "Kovačić",
+   "position": "MID",
+   "price": 5.3,
+   "owned": 0.1,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Unspecified injury - Unknown return date)"
+  },
+  {
    "element_id": 549,
    "name": "Talbi",
    "position": "MID",
@@ -65,14 +155,64 @@
    "message": "RULED OUT (Hamstring injury - Expected back 16 Jan)"
   },
   {
+   "element_id": 618,
+   "name": "Goretzka",
+   "position": "MID",
+   "price": 5.9,
+   "owned": 0.1,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Unspecified injury - Expected back 16 Jan)"
+  },
+  {
+   "element_id": 633,
+   "name": "Ahanor",
+   "position": "DEF",
+   "price": 4.5,
+   "owned": 0.0,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Hamstring injury - Expected back 6 Jan)"
+  },
+  {
+   "element_id": 644,
+   "name": "Timber",
+   "position": "MID",
+   "price": 4.9,
+   "owned": 0.0,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Ankle injury - Expected back 2 Jan)"
+  },
+  {
    "element_id": 332,
    "name": "Justin",
    "position": "DEF",
    "price": 4.6,
-   "owned": 3.3,
+   "owned": 3.2,
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Knock - 75% chance of playing)"
+  },
+  {
+   "element_id": 84,
+   "name": "Collins",
+   "position": "DEF",
+   "price": 5.4,
+   "owned": 0.7,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "new news: Knee injury - Expected back 26 Dec"
+  },
+  {
+   "element_id": 208,
+   "name": "Sarr",
+   "position": "MID",
+   "price": 6.1,
+   "owned": 0.5,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "new news: Groin injury - Unknown return date"
   },
   {
    "element_id": 331,
@@ -85,6 +225,36 @@
    "message": "worsened 100% -> 75% (Knock - 75% chance of playing)"
   },
   {
+   "element_id": 247,
+   "name": "Hackney",
+   "position": "MID",
+   "price": 5.2,
+   "owned": 0.1,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Knock - 75% chance of playing)"
+  },
+  {
+   "element_id": 328,
+   "name": "Struijk",
+   "position": "DEF",
+   "price": 4.9,
+   "owned": 0.1,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 218,
+   "name": "Doucouré",
+   "position": "MID",
+   "price": 4.7,
+   "owned": 0.0,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  },
+  {
    "element_id": 548,
    "name": "Rigg",
    "position": "MID",
@@ -95,11 +265,71 @@
    "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
   },
   {
+   "element_id": 87,
+   "name": "Ajer",
+   "position": "DEF",
+   "price": 4.7,
+   "owned": 5.8,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 542,
+   "name": "E.Le Fée",
+   "position": "MID",
+   "price": 5.6,
+   "owned": 1.7,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "improved 0% -> 50%"
+  },
+  {
+   "element_id": 455,
+   "name": "Tonali",
+   "position": "MID",
+   "price": 5.2,
+   "owned": 1.5,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
    "element_id": 159,
    "name": "Caicedo",
    "position": "MID",
    "price": 5.3,
    "owned": 1.2,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 491,
+   "name": "Igor Jesus",
+   "position": "FWD",
+   "price": 5.6,
+   "owned": 1.1,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 419,
+   "name": "Martinez",
+   "position": "DEF",
+   "price": 4.8,
+   "owned": 0.9,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "improved 25% -> 50%"
+  },
+  {
+   "element_id": 102,
+   "name": "Yarmoliuk",
+   "position": "MID",
+   "price": 4.6,
+   "owned": 0.3,
    "severity": "GOOD",
    "tag": "-",
    "message": "cleared - news removed, fit again"
@@ -140,7 +370,7 @@
    "name": "Ødegaard",
    "old": 6.6,
    "new": 6.7,
-   "owned": 17.3,
+   "owned": 17.9,
    "direction": "up"
   },
   {
@@ -179,7 +409,18 @@
    "direction": "down"
   }
  ],
- "urgent": [],
+ "urgent": [
+  {
+   "element_id": 204,
+   "name": "Mitchell",
+   "position": "DEF",
+   "price": 4.2,
+   "owned": 2.9,
+   "severity": "WARNING",
+   "tag": "WATCH",
+   "message": "worsened 75% -> 25% (Knee injury - 25% chance of playing)"
+  }
+ ],
  "available": true,
  "window_hours": 24
 }

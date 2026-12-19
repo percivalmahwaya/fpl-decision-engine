@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 283,
- "latest_snapshot": 290,
+ "latest_snapshot": 291,
  "prev_taken_at": "2026-12-17T19:46:14.452060+00:00",
- "latest_taken_at": "2026-12-19T19:08:34.593140+00:00",
+ "latest_taken_at": "2026-12-19T23:54:21.672680+00:00",
  "alerts": [
   {
    "element_id": 204,
@@ -29,7 +29,7 @@
    "name": "Calvert-Lewin",
    "position": "FWD",
    "price": 6.4,
-   "owned": 26.5,
+   "owned": 26.8,
    "severity": "GOOD",
    "tag": "OWNED",
    "message": "cleared - news removed, fit again"
@@ -60,6 +60,16 @@
    "position": "FWD",
    "price": 5.7,
    "owned": 5.9,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 30 Dec)"
+  },
+  {
+   "element_id": 579,
+   "name": "Araujo",
+   "position": "DEF",
+   "price": 5.5,
+   "owned": 5.5,
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Suspended until 30 Dec)"
@@ -223,6 +233,16 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "new news: Knee injury - Expected back 26 Dec"
+  },
+  {
+   "element_id": 593,
+   "name": "Dedić",
+   "position": "DEF",
+   "price": 4.3,
+   "owned": 0.7,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Hamstring injury - 75% chance of playing)"
   },
   {
    "element_id": 447,
@@ -417,7 +437,7 @@
    "name": "Evanilson",
    "old": 6.7,
    "new": 6.8,
-   "owned": 33.0,
+   "owned": 32.8,
    "direction": "up"
   },
   {
@@ -452,7 +472,7 @@
    "name": "Thiago",
    "old": 7.7,
    "new": 7.8,
-   "owned": 8.0,
+   "owned": 8.1,
    "direction": "up"
   },
   {

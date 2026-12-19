@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 283,
- "latest_snapshot": 289,
+ "latest_snapshot": 290,
  "prev_taken_at": "2026-12-17T19:46:14.452060+00:00",
- "latest_taken_at": "2026-12-19T12:20:02.983833+00:00",
+ "latest_taken_at": "2026-12-19T19:08:34.593140+00:00",
  "alerts": [
   {
    "element_id": 204,
@@ -19,20 +19,50 @@
    "name": "Virgil",
    "position": "DEF",
    "price": 6.4,
-   "owned": 12.7,
+   "owned": 12.6,
    "severity": "WARNING",
    "tag": "OWNED",
    "message": "worsened 50% -> 25% (Knee injury - 25% chance of playing)"
+  },
+  {
+   "element_id": 346,
+   "name": "Calvert-Lewin",
+   "position": "FWD",
+   "price": 6.4,
+   "owned": 26.5,
+   "severity": "GOOD",
+   "tag": "OWNED",
+   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 112,
    "name": "Van Hecke",
    "position": "DEF",
    "price": 5.2,
-   "owned": 20.7,
+   "owned": 20.6,
    "severity": "GOOD",
    "tag": "OWNED",
    "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 82,
+   "name": "Kelleher",
+   "position": "GKP",
+   "price": 5.0,
+   "owned": 6.5,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 30 Dec)"
+  },
+  {
+   "element_id": 464,
+   "name": "Wissa",
+   "position": "FWD",
+   "price": 5.7,
+   "owned": 5.9,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 30 Dec)"
   },
   {
    "element_id": 282,
@@ -43,6 +73,26 @@
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Calf injury - Expected back 26 Dec)"
+  },
+  {
+   "element_id": 254,
+   "name": "Robinson",
+   "position": "DEF",
+   "price": 4.3,
+   "owned": 1.1,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 30 Dec)"
+  },
+  {
+   "element_id": 338,
+   "name": "Ampadu",
+   "position": "MID",
+   "price": 5.3,
+   "owned": 0.8,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 29 Dec)"
   },
   {
    "element_id": 490,
@@ -105,6 +155,16 @@
    "message": "RULED OUT (Unspecified injury - Unknown return date)"
   },
   {
+   "element_id": 580,
+   "name": "Charles",
+   "position": "MID",
+   "price": 4.9,
+   "owned": 0.1,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 30 Dec)"
+  },
+  {
    "element_id": 618,
    "name": "Goretzka",
    "position": "MID",
@@ -135,6 +195,26 @@
    "message": "RULED OUT (Ankle injury - Expected back 2 Jan)"
   },
   {
+   "element_id": 69,
+   "name": "Scott",
+   "position": "MID",
+   "price": 5.9,
+   "owned": 2.1,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Head injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 448,
+   "name": "Burn",
+   "position": "DEF",
+   "price": 4.8,
+   "owned": 0.9,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Ankle injury - 75% chance of playing)"
+  },
+  {
    "element_id": 84,
    "name": "Collins",
    "position": "DEF",
@@ -143,6 +223,16 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "new news: Knee injury - Expected back 26 Dec"
+  },
+  {
+   "element_id": 447,
+   "name": "Botman",
+   "position": "DEF",
+   "price": 5.0,
+   "owned": 0.6,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Back injury - 75% chance of playing)"
   },
   {
    "element_id": 208,
@@ -225,6 +315,16 @@
    "message": "cleared - news removed, fit again"
   },
   {
+   "element_id": 332,
+   "name": "Justin",
+   "position": "DEF",
+   "price": 4.6,
+   "owned": 3.1,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
    "element_id": 454,
    "name": "Elanga",
    "position": "MID",
@@ -269,7 +369,7 @@
    "name": "Martinez",
    "position": "DEF",
    "price": 4.8,
-   "owned": 0.9,
+   "owned": 0.8,
    "severity": "GOOD",
    "tag": "-",
    "message": "improved 25% -> 50%"
@@ -293,6 +393,16 @@
    "severity": "GOOD",
    "tag": "-",
    "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 331,
+   "name": "Gudmundsson",
+   "position": "DEF",
+   "price": 4.5,
+   "owned": 0.2,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
   }
  ],
  "price_moves": [
@@ -307,14 +417,14 @@
    "name": "Evanilson",
    "old": 6.7,
    "new": 6.8,
-   "owned": 33.5,
+   "owned": 33.0,
    "direction": "up"
   },
   {
    "name": "Van Hecke",
    "old": 5.3,
    "new": 5.2,
-   "owned": 20.7,
+   "owned": 20.6,
    "direction": "down"
   },
   {
@@ -328,7 +438,7 @@
    "name": "Virgil",
    "old": 6.5,
    "new": 6.4,
-   "owned": 12.7,
+   "owned": 12.6,
    "direction": "down"
   },
   {
@@ -342,7 +452,7 @@
    "name": "Thiago",
    "old": 7.7,
    "new": 7.8,
-   "owned": 7.8,
+   "owned": 8.0,
    "direction": "up"
   },
   {

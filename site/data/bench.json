@@ -2,7 +2,7 @@
  "available": true,
  "gameweek": 16,
  "provisional": false,
- "formation": "3-5-2",
+ "formation": "3-4-3",
  "starting_xi": [
   {
    "name": "Haaland",
@@ -27,7 +27,7 @@
    "element_id": 124,
    "position": "MID",
    "ep": 4.66,
-   "p_play": 0.92,
+   "p_play": 0.919,
    "if_played": 5.07,
    "flagged": false
   },
@@ -77,21 +77,21 @@
    "flagged": false
   },
   {
-   "name": "Manzambi",
-   "element_id": 53,
-   "position": "MID",
-   "ep": 3.5,
-   "p_play": 0.733,
-   "if_played": 4.77,
-   "flagged": false
-  },
-  {
    "name": "Hall",
    "element_id": 449,
    "position": "DEF",
    "ep": 3.15,
    "p_play": 0.926,
    "if_played": 3.41,
+   "flagged": false
+  },
+  {
+   "name": "Barry",
+   "element_id": 249,
+   "position": "FWD",
+   "ep": 3.01,
+   "p_play": 0.698,
+   "if_played": 4.31,
    "flagged": false
   },
   {
@@ -115,12 +115,12 @@
    "flagged": false
   },
   {
-   "name": "Barry",
-   "element_id": 249,
-   "position": "FWD",
-   "ep": 3.01,
-   "p_play": 0.698,
-   "if_played": 4.31,
+   "name": "Manzambi",
+   "element_id": 53,
+   "position": "MID",
+   "ep": 2.82,
+   "p_play": 0.733,
+   "if_played": 3.85,
    "flagged": false
   },
   {
@@ -142,10 +142,10 @@
    "flagged": false
   }
  ],
- "autosub_value": 5.01,
+ "autosub_value": 4.83,
  "notes": [],
  "bench_boost": {
-  "value_now": 10.17,
+  "value_now": 9.99,
   "verdict": "hold",
   "recent": [
    [
@@ -167,7 +167,7 @@
   ],
   "double_gameweeks": [],
   "reasoning": [
-   "Your bench has been worth 10.9 points a week on average over the last 4 gameweeks, best 12.4. This week it is worth 10.2.",
+   "Your bench has been worth 10.9 points a week on average over the last 4 gameweeks, best 12.4. This week it is worth 10.0.",
    "Below the 12 point rule of thumb for a full bench of starters, so this is not the week.",
    "Bench order does not matter in a Bench Boost week: every player scores, so the ordering work is the one thing the chip switches off."
   ]

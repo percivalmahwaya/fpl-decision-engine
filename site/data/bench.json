@@ -1,106 +1,106 @@
 {
  "available": true,
- "gameweek": 16,
+ "gameweek": 17,
  "provisional": false,
- "formation": "3-4-3",
+ "formation": "3-5-2",
  "starting_xi": [
   {
    "name": "Haaland",
    "element_id": 411,
    "position": "FWD",
-   "ep": 5.75,
-   "p_play": 0.935,
-   "if_played": 6.15,
+   "ep": 4.67,
+   "p_play": 0.933,
+   "if_played": 5.0,
    "flagged": false
   },
   {
    "name": "Rogers",
    "element_id": 40,
    "position": "MID",
-   "ep": 4.99,
-   "p_play": 0.927,
-   "if_played": 5.38,
-   "flagged": false
-  },
-  {
-   "name": "Groß",
-   "element_id": 124,
-   "position": "MID",
-   "ep": 4.66,
-   "p_play": 0.919,
-   "if_played": 5.07,
-   "flagged": false
-  },
-  {
-   "name": "De Cuyper",
-   "element_id": 115,
-   "position": "DEF",
-   "ep": 4.28,
-   "p_play": 0.878,
-   "if_played": 4.87,
+   "ep": 4.43,
+   "p_play": 0.916,
+   "if_played": 4.84,
    "flagged": false
   },
   {
    "name": "Wirtz",
    "element_id": 366,
    "position": "MID",
-   "ep": 4.19,
-   "p_play": 0.877,
-   "if_played": 4.78,
+   "ep": 4.4,
+   "p_play": 0.86,
+   "if_played": 5.11,
    "flagged": false
   },
   {
-   "name": "Isak",
-   "element_id": 379,
-   "position": "FWD",
-   "ep": 3.79,
-   "p_play": 0.746,
-   "if_played": 5.07,
-   "flagged": false
-  },
-  {
-   "name": "Tavernier",
-   "element_id": 68,
+   "name": "Groß",
+   "element_id": 124,
    "position": "MID",
-   "ep": 3.59,
-   "p_play": 0.734,
-   "if_played": 4.89,
+   "ep": 3.99,
+   "p_play": 0.909,
+   "if_played": 4.39,
+   "flagged": false
+  },
+  {
+   "name": "Manzambi",
+   "element_id": 53,
+   "position": "MID",
+   "ep": 3.69,
+   "p_play": 0.768,
+   "if_played": 4.81,
    "flagged": false
   },
   {
    "name": "Pickford",
    "element_id": 226,
    "position": "GKP",
-   "ep": 3.53,
+   "ep": 3.6,
    "p_play": 0.951,
-   "if_played": 3.71,
+   "if_played": 3.78,
+   "flagged": false
+  },
+  {
+   "name": "Mateta",
+   "element_id": 223,
+   "position": "FWD",
+   "ep": 3.55,
+   "p_play": 0.796,
+   "if_played": 4.46,
+   "flagged": false
+  },
+  {
+   "name": "De Cuyper",
+   "element_id": 115,
+   "position": "DEF",
+   "ep": 3.38,
+   "p_play": 0.87,
+   "if_played": 3.88,
+   "flagged": false
+  },
+  {
+   "name": "Tavernier",
+   "element_id": 68,
+   "position": "MID",
+   "ep": 3.24,
+   "p_play": 0.718,
+   "if_played": 4.52,
    "flagged": false
   },
   {
    "name": "Hall",
    "element_id": 449,
    "position": "DEF",
-   "ep": 3.15,
-   "p_play": 0.926,
-   "if_played": 3.41,
-   "flagged": false
-  },
-  {
-   "name": "Barry",
-   "element_id": 249,
-   "position": "FWD",
-   "ep": 3.01,
-   "p_play": 0.698,
-   "if_played": 4.31,
+   "ep": 3.23,
+   "p_play": 0.932,
+   "if_played": 3.47,
    "flagged": false
   },
   {
    "name": "Bogle",
    "element_id": 330,
    "position": "DEF",
-   "ep": 2.97,
-   "p_play": 0.85,
-   "if_played": 3.5,
+   "ep": 2.74,
+   "p_play": 0.83,
+   "if_played": 3.31,
    "flagged": false
   }
  ],
@@ -109,49 +109,45 @@
    "name": "Horníček",
    "element_id": 567,
    "position": "GKP",
-   "ep": 3.24,
-   "p_play": 0.949,
-   "if_played": 3.41,
+   "ep": 3.28,
+   "p_play": 0.95,
+   "if_played": 3.45,
    "flagged": false
   },
   {
-   "name": "Manzambi",
-   "element_id": 53,
-   "position": "MID",
-   "ep": 2.82,
-   "p_play": 0.733,
-   "if_played": 3.85,
-   "flagged": false
-  },
-  {
-   "name": "Thomas",
-   "element_id": 173,
-   "position": "DEF",
-   "ep": 1.94,
-   "p_play": 0.798,
-   "if_played": 2.43,
+   "name": "Isak",
+   "element_id": 379,
+   "position": "FWD",
+   "ep": 3.23,
+   "p_play": 0.727,
+   "if_played": 4.45,
    "flagged": false
   },
   {
    "name": "Davis",
    "element_id": 305,
    "position": "DEF",
-   "ep": 1.98,
-   "p_play": 0.824,
-   "if_played": 2.4,
+   "ep": 2.52,
+   "p_play": 0.829,
+   "if_played": 3.04,
+   "flagged": false
+  },
+  {
+   "name": "Thomas",
+   "element_id": 173,
+   "position": "DEF",
+   "ep": 2.37,
+   "p_play": 0.802,
+   "if_played": 2.96,
    "flagged": false
   }
  ],
- "autosub_value": 4.83,
+ "autosub_value": 5.51,
  "notes": [],
  "bench_boost": {
-  "value_now": 9.99,
+  "value_now": 11.41,
   "verdict": "hold",
   "recent": [
-   [
-    11,
-    9.25
-   ],
    [
     12,
     10.63
@@ -163,11 +159,15 @@
    [
     15,
     12.38
+   ],
+   [
+    16,
+    9.99
    ]
   ],
   "double_gameweeks": [],
   "reasoning": [
-   "Your bench has been worth 10.9 points a week on average over the last 4 gameweeks, best 12.4. This week it is worth 10.0.",
+   "Your bench has been worth 11.1 points a week on average over the last 4 gameweeks, best 12.4. This week it is worth 11.4.",
    "Below the 12 point rule of thumb for a full bench of starters, so this is not the week.",
    "Bench order does not matter in a Bench Boost week: every player scores, so the ordering work is the one thing the chip switches off."
   ]

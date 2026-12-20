@@ -71,8 +71,8 @@
    "name": "De Cuyper",
    "element_id": 115,
    "position": "DEF",
-   "ep": 3.38,
-   "p_play": 0.87,
+   "ep": 3.37,
+   "p_play": 0.867,
    "if_played": 3.88,
    "flagged": false
   },
@@ -142,7 +142,7 @@
    "flagged": false
   }
  ],
- "autosub_value": 5.51,
+ "autosub_value": 5.52,
  "notes": [],
  "bench_boost": {
   "value_now": 11.41,

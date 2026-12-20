@@ -38,7 +38,7 @@
    "element_id": 115,
    "position": "DEF",
    "club": "BHA",
-   "price": 5.7,
+   "price": 5.8,
    "owned": 54.2,
    "status": "a",
    "chance": null,
@@ -46,7 +46,7 @@
    "is_captain": false,
    "is_vice": false,
    "started": 1,
-   "ep": 3.38,
+   "ep": 3.37,
    "flagged": false
   },
   {
@@ -183,7 +183,7 @@
    "position": "MID",
    "club": "BOU",
    "price": 6.9,
-   "owned": 37.5,
+   "owned": 37.4,
    "status": "a",
    "chance": null,
    "news": null,
@@ -198,7 +198,7 @@
    "element_id": 411,
    "position": "FWD",
    "club": "MCI",
-   "price": 15.8,
+   "price": 15.9,
    "owned": 78.6,
    "status": "a",
    "chance": 100,
@@ -230,7 +230,7 @@
    "element_id": 379,
    "position": "FWD",
    "club": "LIV",
-   "price": 9.3,
+   "price": 9.2,
    "owned": 24.4,
    "status": "a",
    "chance": 100,
@@ -242,6 +242,6 @@
    "flagged": false
   }
  ],
- "squad_value": 101.2,
+ "squad_value": 101.3,
  "count": 15
 }

@@ -5,7 +5,7 @@
   {
    "element_id": 426,
    "ep": 5.94,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "B.Fernandes",
    "position": "MID",
    "club": "MUN",
@@ -19,11 +19,11 @@
   {
    "element_id": 411,
    "ep": 4.67,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Haaland",
    "position": "FWD",
    "club": "MCI",
-   "price": 15.8,
+   "price": 15.9,
    "owned": 78.6,
    "status": "a",
    "chance": 100,
@@ -33,7 +33,7 @@
   {
    "element_id": 156,
    "ep": 4.5,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Neto",
    "position": "MID",
    "club": "CHE",
@@ -47,7 +47,7 @@
   {
    "element_id": 154,
    "ep": 4.49,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Palmer",
    "position": "MID",
    "club": "CHE",
@@ -59,23 +59,9 @@
    "owned_by_me": false
   },
   {
-   "element_id": 45,
-   "ep": 4.47,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
-   "name": "McGinn",
-   "position": "MID",
-   "club": "AVL",
-   "price": 5.4,
-   "owned": 3.5,
-   "status": "a",
-   "chance": null,
-   "news": null,
-   "owned_by_me": false
-  },
-  {
    "element_id": 480,
    "ep": 4.45,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Gibbs-White",
    "position": "MID",
    "club": "NFO",
@@ -89,7 +75,7 @@
   {
    "element_id": 40,
    "ep": 4.43,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Rogers",
    "position": "MID",
    "club": "CHE",
@@ -103,7 +89,7 @@
   {
    "element_id": 366,
    "ep": 4.4,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Wirtz",
    "position": "MID",
    "club": "LIV",
@@ -117,7 +103,7 @@
   {
    "element_id": 427,
    "ep": 4.29,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Mbeumo",
    "position": "MID",
    "club": "MUN",
@@ -131,7 +117,7 @@
   {
    "element_id": 236,
    "ep": 4.26,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Dewsbury-Hall",
    "position": "MID",
    "club": "EVE",
@@ -145,12 +131,12 @@
   {
    "element_id": 346,
    "ep": 4.21,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Calvert-Lewin",
    "position": "FWD",
    "club": "LEE",
    "price": 6.4,
-   "owned": 26.8,
+   "owned": 26.9,
    "status": "a",
    "chance": 100,
    "news": null,
@@ -159,7 +145,7 @@
   {
    "element_id": 400,
    "ep": 4.1,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Doku",
    "position": "MID",
    "club": "MCI",
@@ -173,7 +159,7 @@
   {
    "element_id": 271,
    "ep": 4.07,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Muniz",
    "position": "FWD",
    "club": "FUL",
@@ -187,11 +173,11 @@
   {
    "element_id": 512,
    "ep": 4.06,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Kudus",
    "position": "MID",
    "club": "TOT",
-   "price": 6.5,
+   "price": 6.4,
    "owned": 1.3,
    "status": "a",
    "chance": 100,
@@ -201,7 +187,7 @@
   {
    "element_id": 124,
    "ep": 3.99,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Groß",
    "position": "MID",
    "club": "BHA",
@@ -215,7 +201,7 @@
   {
    "element_id": 183,
    "ep": 3.98,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Rudoni",
    "position": "MID",
    "club": "COV",
@@ -229,7 +215,7 @@
   {
    "element_id": 4,
    "ep": 3.98,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Gabriel",
    "position": "DEF",
    "club": "ARS",
@@ -243,7 +229,7 @@
   {
    "element_id": 368,
    "ep": 3.93,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Szoboszlai",
    "position": "MID",
    "club": "LIV",
@@ -255,9 +241,23 @@
    "owned_by_me": false
   },
   {
+   "element_id": 45,
+   "ep": 3.83,
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
+   "name": "McGinn",
+   "position": "MID",
+   "club": "AVL",
+   "price": 5.3,
+   "owned": 3.5,
+   "status": "a",
+   "chance": null,
+   "news": null,
+   "owned_by_me": false
+  },
+  {
    "element_id": 91,
    "ep": 3.81,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Pinnock",
    "position": "DEF",
    "club": "COV",
@@ -271,7 +271,7 @@
   {
    "element_id": 166,
    "ep": 3.75,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "N.Jackson",
    "position": "FWD",
    "club": "AVL",
@@ -285,7 +285,7 @@
   {
    "element_id": 60,
    "ep": 3.71,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Hill",
    "position": "DEF",
    "club": "BOU",
@@ -299,7 +299,7 @@
   {
    "element_id": 53,
    "ep": 3.69,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Manzambi",
    "position": "MID",
    "club": "AVL",
@@ -313,7 +313,7 @@
   {
    "element_id": 467,
    "ep": 3.69,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Sels",
    "position": "GKP",
    "club": "NFO",
@@ -327,7 +327,7 @@
   {
    "element_id": 109,
    "ep": 3.65,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Verbruggen",
    "position": "GKP",
    "club": "BHA",
@@ -341,7 +341,7 @@
   {
    "element_id": 304,
    "ep": 3.64,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "O'Shea",
    "position": "DEF",
    "club": "IPS",
@@ -355,7 +355,7 @@
   {
    "element_id": 529,
    "ep": 3.61,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Roefs",
    "position": "GKP",
    "club": "SUN",
@@ -369,7 +369,7 @@
   {
    "element_id": 226,
    "ep": 3.6,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Pickford",
    "position": "GKP",
    "club": "EVE",
@@ -383,7 +383,7 @@
   {
    "element_id": 155,
    "ep": 3.58,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Enzo",
    "position": "MID",
    "club": "MCI",
@@ -397,7 +397,7 @@
   {
    "element_id": 127,
    "ep": 3.57,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Gomez",
    "position": "MID",
    "club": "BHA",
@@ -411,7 +411,7 @@
   {
    "element_id": 223,
    "ep": 3.55,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Mateta",
    "position": "FWD",
    "club": "CRY",
@@ -425,7 +425,7 @@
   {
    "element_id": 110,
    "ep": 3.55,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Rushworth",
    "position": "GKP",
    "club": "COV",
@@ -439,7 +439,7 @@
   {
    "element_id": 452,
    "ep": 3.53,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Bruno G.",
    "position": "MID",
    "club": "ARS",
@@ -453,7 +453,7 @@
   {
    "element_id": 249,
    "ep": 3.5,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Barry",
    "position": "FWD",
    "club": "EVE",
@@ -467,7 +467,7 @@
   {
    "element_id": 13,
    "ep": 3.49,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Rice",
    "position": "MID",
    "club": "ARS",
@@ -481,7 +481,7 @@
   {
    "element_id": 239,
    "ep": 3.48,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Garner",
    "position": "MID",
    "club": "EVE",
@@ -495,7 +495,7 @@
   {
    "element_id": 350,
    "ep": 3.48,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "A.Becker",
    "position": "GKP",
    "club": "LIV",
@@ -509,7 +509,7 @@
   {
    "element_id": 384,
    "ep": 3.45,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Donnarumma",
    "position": "GKP",
    "club": "MCI",
@@ -523,7 +523,7 @@
   {
    "element_id": 453,
    "ep": 3.43,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Barnes",
    "position": "MID",
    "club": "NEW",
@@ -537,7 +537,7 @@
   {
    "element_id": 230,
    "ep": 3.42,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Branthwaite",
    "position": "DEF",
    "club": "EVE",
@@ -551,7 +551,7 @@
   {
    "element_id": 481,
    "ep": 3.41,
-   "made_at": "2026-12-19T23:54:33.200089+00:00",
+   "made_at": "2026-12-20T05:09:58.139373+00:00",
    "name": "Anderson",
    "position": "MID",
    "club": "MCI",

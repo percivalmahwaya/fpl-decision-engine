@@ -57,7 +57,7 @@
    "element_id": 223,
    "position": "FWD",
    "ep": 3.55,
-   "flagged": false
+   "flagged": true
   },
   {
    "name": "De Cuyper",

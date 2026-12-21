@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 291,
- "latest_snapshot": 296,
+ "latest_snapshot": 297,
  "prev_taken_at": "2026-12-19T23:54:21.672680+00:00",
- "latest_taken_at": "2026-12-21T10:43:14.982355+00:00",
+ "latest_taken_at": "2026-12-21T21:06:50.283527+00:00",
  "alerts": [
   {
    "element_id": 305,
@@ -19,10 +19,30 @@
    "name": "Mateta",
    "position": "FWD",
    "price": 6.4,
-   "owned": 3.6,
+   "owned": 3.5,
    "severity": "WARNING",
    "tag": "SQUAD",
    "message": "worsened 100% -> 75% (Thigh injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 165,
+   "name": "João Pedro",
+   "position": "FWD",
+   "price": 7.5,
+   "owned": 22.8,
+   "severity": "GOOD",
+   "tag": "WATCH",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 149,
+   "name": "Colwill",
+   "position": "DEF",
+   "price": 4.8,
+   "owned": 1.0,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 30 Dec)"
   },
   {
    "element_id": 239,
@@ -39,7 +59,7 @@
    "name": "Brobbey",
    "position": "FWD",
    "price": 5.6,
-   "owned": 3.3,
+   "owned": 3.2,
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Hamstring injury - 75% chance of playing)"
@@ -73,6 +93,16 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
+  },
+  {
+   "element_id": 158,
+   "name": "Gittens",
+   "position": "MID",
+   "price": 5.8,
+   "owned": 0.0,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
   },
   {
    "element_id": 428,
@@ -140,28 +170,28 @@
    "name": "Haaland",
    "old": 15.8,
    "new": 15.9,
-   "owned": 78.7,
+   "owned": 78.8,
    "direction": "up"
   },
   {
    "name": "De Cuyper",
    "old": 5.7,
    "new": 5.8,
-   "owned": 54.5,
+   "owned": 54.6,
    "direction": "up"
   },
   {
    "name": "Calvert-Lewin",
    "old": 6.4,
    "new": 6.5,
-   "owned": 28.0,
+   "owned": 28.2,
    "direction": "up"
   },
   {
    "name": "Isak",
    "old": 9.3,
    "new": 9.2,
-   "owned": 23.8,
+   "owned": 23.7,
    "direction": "down"
   },
   {
@@ -196,7 +226,7 @@
    "name": "Silva",
    "old": 5.2,
    "new": 5.3,
-   "owned": 7.5,
+   "owned": 7.6,
    "direction": "up"
   },
   {
@@ -237,7 +267,7 @@
    "name": "Mateta",
    "position": "FWD",
    "price": 6.4,
-   "owned": 3.6,
+   "owned": 3.5,
    "severity": "WARNING",
    "tag": "SQUAD",
    "message": "worsened 100% -> 75% (Thigh injury - 75% chance of playing)"

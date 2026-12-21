@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 291,
- "latest_snapshot": 295,
+ "latest_snapshot": 296,
  "prev_taken_at": "2026-12-19T23:54:21.672680+00:00",
- "latest_taken_at": "2026-12-21T00:25:39.969373+00:00",
+ "latest_taken_at": "2026-12-21T10:43:14.982355+00:00",
  "alerts": [
   {
    "element_id": 305,
@@ -12,7 +12,7 @@
    "owned": 5.1,
    "severity": "WARNING",
    "tag": "SQUAD",
-   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
   },
   {
    "element_id": 223,
@@ -59,6 +59,16 @@
    "name": "Canvot",
    "position": "DEF",
    "price": 4.7,
+   "owned": 0.1,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
+  },
+  {
+   "element_id": 318,
+   "name": "Philogene",
+   "position": "MID",
+   "price": 5.3,
    "owned": 0.1,
    "severity": "WARNING",
    "tag": "-",
@@ -144,14 +154,14 @@
    "name": "Calvert-Lewin",
    "old": 6.4,
    "new": 6.5,
-   "owned": 27.8,
+   "owned": 28.0,
    "direction": "up"
   },
   {
    "name": "Isak",
    "old": 9.3,
    "new": 9.2,
-   "owned": 23.9,
+   "owned": 23.8,
    "direction": "down"
   },
   {
@@ -165,14 +175,14 @@
    "name": "Cherki",
    "old": 7.5,
    "new": 7.4,
-   "owned": 18.4,
+   "owned": 18.3,
    "direction": "down"
   },
   {
    "name": "Mbeumo",
    "old": 7.6,
    "new": 7.5,
-   "owned": 11.5,
+   "owned": 11.4,
    "direction": "down"
   },
   {
@@ -220,7 +230,7 @@
    "owned": 5.1,
    "severity": "WARNING",
    "tag": "SQUAD",
-   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
   },
   {
    "element_id": 223,

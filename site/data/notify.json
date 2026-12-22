@@ -1,12 +1,12 @@
 {
  "should_email": false,
- "gate": "throttled, 16h of 48h",
+ "gate": "throttled, 24h of 48h",
  "reasons": [
   "1 squad/watchlist change(s)",
   "transfer worth making"
  ],
  "subject": "FPL: 1 squad/watchlist change(s); transfer worth making",
- "body": "AVAILABILITY — players you own or watch:\n  [SQUAD] WARNING  Davis (DEF)  new news: Illness - 75% chance of playing\n\nFLAGGED IN YOUR SQUAD:\n  Davis (DEF) chance 75% — Illness - 75% chance of playing\n  Mateta (FWD) chance 75% — Thigh injury - 75% chance of playing\n\nTRANSFER — Thomas out, O'Shea in.\n  +1.27 expected points, 0.0m, 0.4m left in the bank.\n  Owned by only 2%, so this is a differential rather than a template move.\n\nCAPTAIN — model says Haaland (4.67 xPts).\n\nSnapshot #298 at 2026-12-22T02:42:21.985953+00:00",
+ "body": "AVAILABILITY — players you own or watch:\n  [SQUAD] WARNING  Davis (DEF)  new news: Illness - 75% chance of playing\n\nFLAGGED IN YOUR SQUAD:\n  Davis (DEF) chance 75% — Illness - 75% chance of playing\n  Mateta (FWD) chance 75% — Thigh injury - 75% chance of playing\n\nTRANSFER — Thomas out, O'Shea in.\n  +1.27 expected points, 0.0m, 0.4m left in the bank.\n  Owned by only 2%, so this is a differential rather than a template move.\n\nCAPTAIN — model says Haaland (4.67 xPts).\n\nSnapshot #299 at 2026-12-22T10:21:39.451516+00:00",
  "last_sent_at": "2026-12-21T10:43:30.372324+00:00",
  "deadline_sent_for_gw": 16
 }

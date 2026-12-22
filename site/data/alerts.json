@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 294,
- "latest_snapshot": 299,
+ "latest_snapshot": 300,
  "prev_taken_at": "2026-12-20T19:21:59.989740+00:00",
- "latest_taken_at": "2026-12-22T10:21:39.451516+00:00",
+ "latest_taken_at": "2026-12-22T19:23:22.340360+00:00",
  "alerts": [
   {
    "element_id": 305,
@@ -19,7 +19,7 @@
    "name": "João Pedro",
    "position": "FWD",
    "price": 7.5,
-   "owned": 23.6,
+   "owned": 24.1,
    "severity": "GOOD",
    "tag": "WATCH",
    "message": "cleared - news removed, fit again"
@@ -90,28 +90,28 @@
    "name": "Calafiori",
    "old": 5.6,
    "new": 5.5,
-   "owned": 38.9,
+   "owned": 38.6,
    "direction": "down"
   },
   {
    "name": "Tavernier",
    "old": 6.9,
    "new": 6.8,
-   "owned": 35.6,
+   "owned": 35.2,
    "direction": "down"
   },
   {
    "name": "Calvert-Lewin",
    "old": 6.4,
    "new": 6.5,
-   "owned": 28.6,
+   "owned": 28.8,
    "direction": "up"
   },
   {
    "name": "Verbruggen",
    "old": 4.9,
    "new": 5.0,
-   "owned": 28.5,
+   "owned": 28.6,
    "direction": "up"
   },
   {
@@ -125,7 +125,7 @@
    "name": "Cherki",
    "old": 7.5,
    "new": 7.4,
-   "owned": 18.2,
+   "owned": 18.1,
    "direction": "down"
   },
   {
@@ -139,14 +139,14 @@
    "name": "Neto",
    "old": 6.5,
    "new": 6.6,
-   "owned": 5.3,
+   "owned": 5.4,
    "direction": "up"
   },
   {
    "name": "McBurnie",
    "old": 5.6,
    "new": 5.5,
-   "owned": 2.5,
+   "owned": 2.4,
    "direction": "down"
   },
   {

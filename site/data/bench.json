@@ -2,105 +2,105 @@
  "available": true,
  "gameweek": 17,
  "provisional": false,
- "formation": "3-5-2",
+ "formation": "3-4-3",
  "starting_xi": [
+  {
+   "name": "Wirtz",
+   "element_id": 366,
+   "position": "MID",
+   "ep": 5.59,
+   "p_play": 0.877,
+   "if_played": 6.38,
+   "flagged": false
+  },
   {
    "name": "Haaland",
    "element_id": 411,
    "position": "FWD",
-   "ep": 4.67,
-   "p_play": 0.933,
-   "if_played": 5.0,
+   "ep": 4.71,
+   "p_play": 0.949,
+   "if_played": 4.96,
    "flagged": false
   },
   {
    "name": "Rogers",
    "element_id": 40,
    "position": "MID",
-   "ep": 4.43,
-   "p_play": 0.916,
-   "if_played": 4.84,
-   "flagged": false
-  },
-  {
-   "name": "Wirtz",
-   "element_id": 366,
-   "position": "MID",
-   "ep": 4.4,
-   "p_play": 0.86,
-   "if_played": 5.11,
+   "ep": 4.42,
+   "p_play": 0.93,
+   "if_played": 4.75,
    "flagged": false
   },
   {
    "name": "Groß",
    "element_id": 124,
    "position": "MID",
-   "ep": 3.99,
-   "p_play": 0.909,
-   "if_played": 4.39,
-   "flagged": false
-  },
-  {
-   "name": "Manzambi",
-   "element_id": 53,
-   "position": "MID",
-   "ep": 3.69,
-   "p_play": 0.768,
-   "if_played": 4.81,
+   "ep": 4.23,
+   "p_play": 0.915,
+   "if_played": 4.63,
    "flagged": false
   },
   {
    "name": "Pickford",
    "element_id": 226,
    "position": "GKP",
-   "ep": 3.6,
-   "p_play": 0.951,
-   "if_played": 3.78,
+   "ep": 3.71,
+   "p_play": 0.942,
+   "if_played": 3.94,
    "flagged": false
   },
   {
-   "name": "Mateta",
-   "element_id": 223,
+   "name": "Isak",
+   "element_id": 379,
    "position": "FWD",
-   "ep": 3.55,
-   "p_play": 0.796,
-   "if_played": 4.46,
-   "flagged": true
-  },
-  {
-   "name": "De Cuyper",
-   "element_id": 115,
-   "position": "DEF",
-   "ep": 3.37,
-   "p_play": 0.867,
-   "if_played": 3.88,
+   "ep": 3.62,
+   "p_play": 0.757,
+   "if_played": 4.78,
    "flagged": false
   },
   {
    "name": "Tavernier",
    "element_id": 68,
    "position": "MID",
-   "ep": 3.35,
-   "p_play": 0.718,
-   "if_played": 4.67,
+   "ep": 3.59,
+   "p_play": 0.758,
+   "if_played": 4.73,
    "flagged": false
+  },
+  {
+   "name": "Mateta",
+   "element_id": 223,
+   "position": "FWD",
+   "ep": 3.54,
+   "p_play": 0.799,
+   "if_played": 4.43,
+   "flagged": true
   },
   {
    "name": "Hall",
    "element_id": 449,
    "position": "DEF",
-   "ep": 3.23,
-   "p_play": 0.932,
-   "if_played": 3.47,
+   "ep": 3.35,
+   "p_play": 0.938,
+   "if_played": 3.58,
+   "flagged": false
+  },
+  {
+   "name": "De Cuyper",
+   "element_id": 115,
+   "position": "DEF",
+   "ep": 3.15,
+   "p_play": 0.864,
+   "if_played": 3.64,
    "flagged": false
   },
   {
    "name": "Bogle",
    "element_id": 330,
    "position": "DEF",
-   "ep": 2.74,
-   "p_play": 0.83,
-   "if_played": 3.31,
+   "ep": 3.05,
+   "p_play": 0.885,
+   "if_played": 3.45,
    "flagged": false
   }
  ],
@@ -110,44 +110,45 @@
    "element_id": 567,
    "position": "GKP",
    "ep": 3.28,
-   "p_play": 0.95,
-   "if_played": 3.45,
+   "p_play": 0.953,
+   "if_played": 3.44,
    "flagged": false
   },
   {
-   "name": "Isak",
-   "element_id": 379,
-   "position": "FWD",
-   "ep": 3.23,
-   "p_play": 0.727,
-   "if_played": 4.45,
+   "name": "Manzambi",
+   "element_id": 53,
+   "position": "MID",
+   "ep": 3.31,
+   "p_play": 0.782,
+   "if_played": 4.24,
+   "flagged": false
+  },
+  {
+   "name": "Thomas",
+   "element_id": 173,
+   "position": "DEF",
+   "ep": 2.73,
+   "p_play": 0.865,
+   "if_played": 3.16,
    "flagged": false
   },
   {
    "name": "Davis",
    "element_id": 305,
    "position": "DEF",
-   "ep": 2.52,
-   "p_play": 0.829,
-   "if_played": 3.04,
+   "ep": 1.06,
+   "p_play": 0.361,
+   "if_played": 2.94,
    "flagged": true
-  },
-  {
-   "name": "Thomas",
-   "element_id": 173,
-   "position": "DEF",
-   "ep": 2.37,
-   "p_play": 0.802,
-   "if_played": 2.96,
-   "flagged": false
   }
  ],
- "autosub_value": 5.53,
+ "autosub_value": 4.89,
  "notes": [
-  "Starting with a flag on Mateta. The bench covers a blank, but only for the first one that happens."
+  "Starting with a flag on Mateta. The bench covers a blank, but only for the first one that happens.",
+  "At least one bench player is more likely than not to sit out. That costs nothing in the ordering, since the autosub falls through to the next player, but it does thin the cover."
  ],
  "bench_boost": {
-  "value_now": 11.41,
+  "value_now": 10.38,
   "verdict": "hold",
   "recent": [
    [
@@ -169,7 +170,7 @@
   ],
   "double_gameweeks": [],
   "reasoning": [
-   "Your bench has been worth 11.1 points a week on average over the last 4 gameweeks, best 12.4. This week it is worth 11.4.",
+   "Your bench has been worth 11.1 points a week on average over the last 4 gameweeks, best 12.4. This week it is worth 10.4.",
    "Below the 12 point rule of thumb for a full bench of starters, so this is not the week.",
    "Bench order does not matter in a Bench Boost week: every player scores, so the ordering work is the one thing the chip switches off."
   ]

@@ -1,8 +1,8 @@
 {
- "prev_snapshot": 291,
- "latest_snapshot": 297,
- "prev_taken_at": "2026-12-19T23:54:21.672680+00:00",
- "latest_taken_at": "2026-12-21T21:06:50.283527+00:00",
+ "prev_snapshot": 294,
+ "latest_snapshot": 298,
+ "prev_taken_at": "2026-12-20T19:21:59.989740+00:00",
+ "latest_taken_at": "2026-12-22T02:42:21.985953+00:00",
  "alerts": [
   {
    "element_id": 305,
@@ -12,24 +12,14 @@
    "owned": 5.1,
    "severity": "WARNING",
    "tag": "SQUAD",
-   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
-  },
-  {
-   "element_id": 223,
-   "name": "Mateta",
-   "position": "FWD",
-   "price": 6.4,
-   "owned": 3.5,
-   "severity": "WARNING",
-   "tag": "SQUAD",
-   "message": "worsened 100% -> 75% (Thigh injury - 75% chance of playing)"
+   "message": "new news: Illness - 75% chance of playing"
   },
   {
    "element_id": 165,
    "name": "João Pedro",
    "position": "FWD",
    "price": 7.5,
-   "owned": 22.8,
+   "owned": 23.3,
    "severity": "GOOD",
    "tag": "WATCH",
    "message": "cleared - news removed, fit again"
@@ -45,34 +35,14 @@
    "message": "RULED OUT (Suspended until 30 Dec)"
   },
   {
-   "element_id": 239,
-   "name": "Garner",
+   "element_id": 54,
+   "name": "Gomes",
    "position": "MID",
-   "price": 6.0,
-   "owned": 0.2,
+   "price": 5.5,
+   "owned": 0.1,
    "severity": "CRITICAL",
    "tag": "-",
-   "message": "RULED OUT (Suspended until 29 Dec)"
-  },
-  {
-   "element_id": 552,
-   "name": "Brobbey",
-   "position": "FWD",
-   "price": 5.6,
-   "owned": 3.2,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Hamstring injury - 75% chance of playing)"
-  },
-  {
-   "element_id": 643,
-   "name": "Chilwell",
-   "position": "DEF",
-   "price": 4.3,
-   "owned": 0.2,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Leg injury - 75% chance of playing)"
+   "message": "RULED OUT (Suspended until 2 Jan)"
   },
   {
    "element_id": 203,
@@ -105,61 +75,11 @@
    "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
   },
   {
-   "element_id": 428,
-   "name": "Cunha",
+   "element_id": 160,
+   "name": "Garnacho",
    "position": "MID",
-   "price": 7.7,
-   "owned": 5.4,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 472,
-   "name": "Murillo",
-   "position": "DEF",
-   "price": 5.5,
-   "owned": 1.7,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 19,
-   "name": "Zubimendi",
-   "position": "MID",
-   "price": 5.2,
-   "owned": 0.4,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 545,
-   "name": "Sadiki",
-   "position": "MID",
-   "price": 4.7,
+   "price": 5.6,
    "owned": 0.2,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 247,
-   "name": "Hackney",
-   "position": "MID",
-   "price": 5.2,
-   "owned": 0.1,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 328,
-   "name": "Struijk",
-   "position": "DEF",
-   "price": 4.9,
-   "owned": 0.1,
    "severity": "GOOD",
    "tag": "-",
    "message": "cleared - news removed, fit again"
@@ -167,45 +87,45 @@
  ],
  "price_moves": [
   {
-   "name": "Haaland",
-   "old": 15.8,
-   "new": 15.9,
-   "owned": 78.8,
-   "direction": "up"
+   "name": "Calafiori",
+   "old": 5.6,
+   "new": 5.5,
+   "owned": 39.0,
+   "direction": "down"
   },
   {
-   "name": "De Cuyper",
-   "old": 5.7,
-   "new": 5.8,
-   "owned": 54.6,
+   "name": "Tavernier",
+   "old": 6.9,
+   "new": 6.8,
+   "owned": 35.9,
+   "direction": "down"
+  },
+  {
+   "name": "Verbruggen",
+   "old": 4.9,
+   "new": 5.0,
+   "owned": 28.4,
    "direction": "up"
   },
   {
    "name": "Calvert-Lewin",
    "old": 6.4,
    "new": 6.5,
-   "owned": 28.2,
+   "owned": 28.4,
    "direction": "up"
-  },
-  {
-   "name": "Isak",
-   "old": 9.3,
-   "new": 9.2,
-   "owned": 23.7,
-   "direction": "down"
   },
   {
    "name": "Ødegaard",
    "old": 6.7,
    "new": 6.8,
-   "owned": 19.7,
+   "owned": 19.8,
    "direction": "up"
   },
   {
    "name": "Cherki",
    "old": 7.5,
    "new": 7.4,
-   "owned": 18.3,
+   "owned": 18.2,
    "direction": "down"
   },
   {
@@ -216,38 +136,38 @@
    "direction": "down"
   },
   {
-   "name": "Jacquet",
-   "old": 5.2,
-   "new": 5.3,
-   "owned": 8.4,
+   "name": "Neto",
+   "old": 6.5,
+   "new": 6.6,
+   "owned": 5.3,
    "direction": "up"
   },
   {
-   "name": "Silva",
-   "old": 5.2,
-   "new": 5.3,
-   "owned": 7.6,
-   "direction": "up"
-  },
-  {
-   "name": "O'Reilly",
-   "old": 6.2,
-   "new": 6.1,
-   "owned": 7.4,
+   "name": "McBurnie",
+   "old": 5.6,
+   "new": 5.5,
+   "owned": 2.5,
    "direction": "down"
   },
   {
-   "name": "Belloumi",
-   "old": 5.1,
-   "new": 5.0,
-   "owned": 6.8,
+   "name": "Rúben",
+   "old": 5.5,
+   "new": 5.4,
+   "owned": 1.7,
    "direction": "down"
   },
   {
-   "name": "Cunha",
-   "old": 7.8,
-   "new": 7.7,
-   "owned": 5.4,
+   "name": "Foden",
+   "old": 6.8,
+   "new": 6.7,
+   "owned": 1.5,
+   "direction": "down"
+  },
+  {
+   "name": "Yalcouyé",
+   "old": 4.3,
+   "new": 4.2,
+   "owned": 1.3,
    "direction": "down"
   }
  ],
@@ -260,17 +180,7 @@
    "owned": 5.1,
    "severity": "WARNING",
    "tag": "SQUAD",
-   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
-  },
-  {
-   "element_id": 223,
-   "name": "Mateta",
-   "position": "FWD",
-   "price": 6.4,
-   "owned": 3.5,
-   "severity": "WARNING",
-   "tag": "SQUAD",
-   "message": "worsened 100% -> 75% (Thigh injury - 75% chance of playing)"
+   "message": "new news: Illness - 75% chance of playing"
   }
  ],
  "available": true,

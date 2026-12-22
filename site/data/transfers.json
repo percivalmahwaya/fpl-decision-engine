@@ -3,29 +3,8 @@
  "free_transfers": 1,
  "noise_floor": 0.17,
  "has_recommendation": true,
- "headline": "Tavernier to Neto, +1.36 expected points",
+ "headline": "Thomas to O'Shea, +1.27 expected points",
  "moves": [
-  {
-   "out": "Tavernier",
-   "out_price": 6.9,
-   "out_ep": 3.24,
-   "in": "Neto",
-   "in_price": 6.6,
-   "in_ep": 4.6,
-   "in_club": "CHE",
-   "position": "MID",
-   "gain": 1.361,
-   "net": 1.361,
-   "cost": -0.3,
-   "bank_after": 0.7,
-   "free": true,
-   "penalties": false,
-   "worth_it": true,
-   "reasons": [
-    "Frees up 0.3m for later.",
-    "Owned by only 5%, so this is a differential rather than a template move."
-   ]
-  },
   {
    "out": "Thomas",
    "out_price": 3.9,
@@ -36,14 +15,35 @@
    "in_club": "IPS",
    "position": "DEF",
    "gain": 1.269,
-   "net": -2.731,
+   "net": 1.269,
    "cost": 0.0,
    "bank_after": 0.4,
+   "free": true,
+   "penalties": false,
+   "worth_it": true,
+   "reasons": [
+    "Owned by only 2%, so this is a differential rather than a template move."
+   ]
+  },
+  {
+   "out": "Tavernier",
+   "out_price": 6.8,
+   "out_ep": 3.35,
+   "in": "Neto",
+   "in_price": 6.6,
+   "in_ep": 4.6,
+   "in_club": "CHE",
+   "position": "MID",
+   "gain": 1.254,
+   "net": -2.746,
+   "cost": -0.2,
+   "bank_after": 0.6,
    "free": false,
    "penalties": false,
    "worth_it": false,
    "reasons": [
-    "Owned by only 2%, so this is a differential rather than a template move.",
+    "Frees up 0.2m for later.",
+    "Owned by only 5%, so this is a differential rather than a template move.",
     "Costs a 4 point hit, which this gain does not cover. Shown so the arithmetic is visible, not as advice."
    ]
   },

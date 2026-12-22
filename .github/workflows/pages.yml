@@ -67,7 +67,7 @@ jobs:
       github.event.workflow_run.conclusion == 'success'
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy_1.outputs.page_url || steps.deploy_2.outputs.page_url || steps.deploy_3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -85,9 +85,40 @@ jobs:
           du -b site/index.html site/assets/app.js site/assets/pfl.css | \
             awk '{ s += $1 } END { printf "  page shell: %.0f KB\n", s/1024 }'
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
-      - id: deploy
-        uses: actions/deploy-pages@v4
+
+      # deploy-pages occasionally can't see the artifact the step above just
+      # uploaded - a propagation race in GitHub's own Pages API, still open
+      # upstream even on the latest version (actions/deploy-pages#451,
+      # #305). Hit live 3 times in ~23 runs over 6 days (2026-12-18, then
+      # twice on 2026-12-22), each time against an artifact that really was
+      # there a few seconds later.
+      #
+      # Re-running the FAILED job is NOT the fix - tried live on 2026-12-22
+      # and it re-ran the upload step too, leaving two artifacts with the
+      # same name and a worse "multiple artifacts found" error. So this
+      # retries only the deploy step itself, with a growing delay, and never
+      # touches the upload.
+      - id: deploy_1
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait before retrying the deploy (attempt 2)
+        if: steps.deploy_1.outcome == 'failure'
+        run: sleep 15
+
+      - id: deploy_2
+        if: steps.deploy_1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait before retrying the deploy (attempt 3)
+        if: steps.deploy_1.outcome == 'failure' && steps.deploy_2.outcome == 'failure'
+        run: sleep 45
+
+      - id: deploy_3
+        if: steps.deploy_1.outcome == 'failure' && steps.deploy_2.outcome == 'failure'
+        uses: actions/deploy-pages@v5

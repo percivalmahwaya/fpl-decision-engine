@@ -3,8 +3,28 @@
  "free_transfers": 1,
  "noise_floor": 0.17,
  "has_recommendation": true,
- "headline": "Davis to Mendy, +2.05 expected points",
+ "headline": "Mateta to Calvert-Lewin, +4.81 expected points",
  "moves": [
+  {
+   "out": "Mateta",
+   "out_price": 6.4,
+   "out_ep": 0.0,
+   "in": "Calvert-Lewin",
+   "in_price": 6.5,
+   "in_ep": 4.81,
+   "in_club": "LEE",
+   "position": "FWD",
+   "gain": 4.814,
+   "net": 4.814,
+   "cost": 0.1,
+   "bank_after": 0.3,
+   "free": true,
+   "penalties": true,
+   "worth_it": true,
+   "reasons": [
+    "Mateta is flagged in the team news."
+   ]
+  },
   {
    "out": "Davis",
    "out_price": 3.9,
@@ -15,35 +35,15 @@
    "in_club": "HUL",
    "position": "DEF",
    "gain": 2.052,
-   "net": 2.052,
+   "net": -1.948,
    "cost": 0.2,
    "bank_after": 0.2,
-   "free": true,
-   "penalties": false,
-   "worth_it": true,
-   "reasons": [
-    "Davis is flagged in the team news.",
-    "Owned by only 4%, so this is a differential rather than a template move."
-   ]
-  },
-  {
-   "out": "Mateta",
-   "out_price": 6.4,
-   "out_ep": 3.54,
-   "in": "Calvert-Lewin",
-   "in_price": 6.5,
-   "in_ep": 4.81,
-   "in_club": "LEE",
-   "position": "FWD",
-   "gain": 1.274,
-   "net": -2.726,
-   "cost": 0.1,
-   "bank_after": 0.3,
    "free": false,
-   "penalties": true,
+   "penalties": false,
    "worth_it": false,
    "reasons": [
-    "Mateta is flagged in the team news.",
+    "Davis is flagged in the team news.",
+    "Owned by only 4%, so this is a differential rather than a template move.",
     "Costs a 4 point hit, which this gain does not cover. Shown so the arithmetic is visible, not as advice."
    ]
   },

@@ -1,39 +1,9 @@
 {
- "prev_snapshot": 294,
- "latest_snapshot": 300,
- "prev_taken_at": "2026-12-20T19:21:59.989740+00:00",
- "latest_taken_at": "2026-12-22T19:23:22.340360+00:00",
+ "prev_snapshot": 297,
+ "latest_snapshot": 301,
+ "prev_taken_at": "2026-12-21T21:06:50.283527+00:00",
+ "latest_taken_at": "2026-12-23T01:26:58.698073+00:00",
  "alerts": [
-  {
-   "element_id": 305,
-   "name": "Davis",
-   "position": "DEF",
-   "price": 3.9,
-   "owned": 5.0,
-   "severity": "WARNING",
-   "tag": "SQUAD",
-   "message": "new news: Illness - 75% chance of playing"
-  },
-  {
-   "element_id": 165,
-   "name": "João Pedro",
-   "position": "FWD",
-   "price": 7.5,
-   "owned": 24.1,
-   "severity": "GOOD",
-   "tag": "WATCH",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 149,
-   "name": "Colwill",
-   "position": "DEF",
-   "price": 4.8,
-   "owned": 0.9,
-   "severity": "CRITICAL",
-   "tag": "-",
-   "message": "RULED OUT (Suspended until 30 Dec)"
-  },
   {
    "element_id": 54,
    "name": "Gomes",
@@ -43,36 +13,6 @@
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Suspended until 2 Jan)"
-  },
-  {
-   "element_id": 203,
-   "name": "Canvot",
-   "position": "DEF",
-   "price": 4.7,
-   "owned": 0.1,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
-  },
-  {
-   "element_id": 318,
-   "name": "Philogene",
-   "position": "MID",
-   "price": 5.3,
-   "owned": 0.1,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
-  },
-  {
-   "element_id": 158,
-   "name": "Gittens",
-   "position": "MID",
-   "price": 5.8,
-   "owned": 0.0,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
   },
   {
    "element_id": 160,
@@ -90,22 +30,29 @@
    "name": "Calafiori",
    "old": 5.6,
    "new": 5.5,
-   "owned": 38.6,
+   "owned": 38.5,
    "direction": "down"
   },
   {
    "name": "Tavernier",
    "old": 6.9,
    "new": 6.8,
-   "owned": 35.2,
+   "owned": 35.0,
    "direction": "down"
   },
   {
-   "name": "Calvert-Lewin",
-   "old": 6.4,
-   "new": 6.5,
-   "owned": 28.8,
-   "direction": "up"
+   "name": "N.Jackson",
+   "old": 7.1,
+   "new": 7.0,
+   "owned": 30.5,
+   "direction": "down"
+  },
+  {
+   "name": "Evanilson",
+   "old": 6.8,
+   "new": 6.7,
+   "owned": 30.0,
+   "direction": "down"
   },
   {
    "name": "Verbruggen",
@@ -115,74 +62,56 @@
    "direction": "up"
   },
   {
-   "name": "Ødegaard",
-   "old": 6.7,
-   "new": 6.8,
-   "owned": 19.8,
-   "direction": "up"
-  },
-  {
-   "name": "Cherki",
-   "old": 7.5,
-   "new": 7.4,
-   "owned": 18.1,
-   "direction": "down"
-  },
-  {
-   "name": "Mbeumo",
-   "old": 7.6,
-   "new": 7.5,
-   "owned": 11.3,
-   "direction": "down"
-  },
-  {
-   "name": "Neto",
+   "name": "Barnes",
    "old": 6.5,
    "new": 6.6,
-   "owned": 5.4,
+   "owned": 24.7,
    "direction": "up"
   },
   {
-   "name": "McBurnie",
-   "old": 5.6,
+   "name": "Muharemović",
+   "old": 5.4,
    "new": 5.5,
-   "owned": 2.4,
+   "owned": 15.3,
+   "direction": "up"
+  },
+  {
+   "name": "Hill",
+   "old": 5.9,
+   "new": 6.0,
+   "owned": 13.3,
+   "direction": "up"
+  },
+  {
+   "name": "Thiago",
+   "old": 7.8,
+   "new": 7.9,
+   "owned": 9.4,
+   "direction": "up"
+  },
+  {
+   "name": "Havertz",
+   "old": 7.4,
+   "new": 7.5,
+   "owned": 6.9,
+   "direction": "up"
+  },
+  {
+   "name": "Donnarumma",
+   "old": 5.4,
+   "new": 5.3,
+   "owned": 6.3,
    "direction": "down"
   },
   {
-   "name": "Rúben",
-   "old": 5.5,
-   "new": 5.4,
-   "owned": 1.7,
-   "direction": "down"
-  },
-  {
-   "name": "Foden",
-   "old": 6.8,
-   "new": 6.7,
-   "owned": 1.5,
-   "direction": "down"
-  },
-  {
-   "name": "Yalcouyé",
-   "old": 4.3,
-   "new": 4.2,
-   "owned": 1.3,
-   "direction": "down"
+   "name": "O.Dango",
+   "old": 6.3,
+   "new": 6.4,
+   "owned": 4.2,
+   "direction": "up"
   }
  ],
- "urgent": [
-  {
-   "element_id": 305,
-   "name": "Davis",
-   "position": "DEF",
-   "price": 3.9,
-   "owned": 5.0,
-   "severity": "WARNING",
-   "tag": "SQUAD",
-   "message": "new news: Illness - 75% chance of playing"
-  }
- ],
+ "urgent": [],
  "available": true,
  "window_hours": 24
 }

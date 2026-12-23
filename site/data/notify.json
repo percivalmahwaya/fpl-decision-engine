@@ -1,12 +1,11 @@
 {
  "should_email": false,
- "gate": "throttled, 33h of 48h",
+ "gate": "throttled, 39h of 48h",
  "reasons": [
-  "1 squad/watchlist change(s)",
   "transfer worth making"
  ],
- "subject": "FPL: 1 squad/watchlist change(s); transfer worth making",
- "body": "AVAILABILITY — players you own or watch:\n  [SQUAD] WARNING  Davis (DEF)  new news: Illness - 75% chance of playing\n\nFLAGGED IN YOUR SQUAD:\n  Davis (DEF) chance 75% — Illness - 75% chance of playing\n  Mateta (FWD) chance 75% — Thigh injury - 75% chance of playing\n\nTRANSFER — Davis out, Mendy in.\n  +2.05 expected points, 0.2m, 0.2m left in the bank.\n  Davis is flagged in the team news.\n  Owned by only 4%, so this is a differential rather than a template move.\n\nCAPTAIN — model says Wirtz (5.59 xPts).\n  You have Haaland recorded. Model disagrees.\n\nSnapshot #300 at 2026-12-22T19:23:22.340360+00:00",
+ "subject": "FPL: transfer worth making",
+ "body": "FLAGGED IN YOUR SQUAD:\n  Davis (DEF) chance 75% — Illness - 75% chance of playing\n  Mateta (FWD) chance 75% — Thigh injury - 75% chance of playing\n\nTRANSFER — Davis out, Mendy in.\n  +2.05 expected points, 0.2m, 0.2m left in the bank.\n  Davis is flagged in the team news.\n  Owned by only 4%, so this is a differential rather than a template move.\n\nCAPTAIN — model says Wirtz (5.59 xPts).\n  You have Haaland recorded. Model disagrees.\n\nSnapshot #301 at 2026-12-23T01:26:58.698073+00:00",
  "last_sent_at": "2026-12-21T10:43:30.372324+00:00",
  "deadline_sent_for_gw": 16
 }

@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 297,
- "latest_snapshot": 301,
+ "latest_snapshot": 302,
  "prev_taken_at": "2026-12-21T21:06:50.283527+00:00",
- "latest_taken_at": "2026-12-23T01:26:58.698073+00:00",
+ "latest_taken_at": "2026-12-23T10:13:26.676668+00:00",
  "alerts": [
   {
    "element_id": 54,
@@ -37,7 +37,7 @@
    "name": "Tavernier",
    "old": 6.9,
    "new": 6.8,
-   "owned": 35.0,
+   "owned": 34.9,
    "direction": "down"
   },
   {
@@ -51,7 +51,7 @@
    "name": "Evanilson",
    "old": 6.8,
    "new": 6.7,
-   "owned": 30.0,
+   "owned": 29.9,
    "direction": "down"
   },
   {
@@ -72,7 +72,7 @@
    "name": "Muharemović",
    "old": 5.4,
    "new": 5.5,
-   "owned": 15.3,
+   "owned": 15.4,
    "direction": "up"
   },
   {
@@ -86,7 +86,7 @@
    "name": "Thiago",
    "old": 7.8,
    "new": 7.9,
-   "owned": 9.4,
+   "owned": 9.5,
    "direction": "up"
   },
   {
@@ -100,7 +100,7 @@
    "name": "Donnarumma",
    "old": 5.4,
    "new": 5.3,
-   "owned": 6.3,
+   "owned": 6.2,
    "direction": "down"
   },
   {

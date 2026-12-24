@@ -1,15 +1,15 @@
 {
  "prev_snapshot": 300,
- "latest_snapshot": 304,
+ "latest_snapshot": 305,
  "prev_taken_at": "2026-12-22T19:23:22.340360+00:00",
- "latest_taken_at": "2026-12-24T01:30:34.795200+00:00",
+ "latest_taken_at": "2026-12-24T10:30:30.695451+00:00",
  "alerts": [
   {
    "element_id": 223,
    "name": "Mateta",
    "position": "FWD",
    "price": 6.4,
-   "owned": 3.2,
+   "owned": 3.1,
    "severity": "CRITICAL",
    "tag": "SQUAD",
    "message": "RULED OUT (Hamstring injury - Unknown return date)"
@@ -69,7 +69,7 @@
    "name": "Rudoni",
    "position": "MID",
    "price": 5.1,
-   "owned": 4.1,
+   "owned": 4.0,
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Shoulder injury - 75% chance of playing)"
@@ -260,14 +260,14 @@
    "name": "N.Jackson",
    "old": 7.1,
    "new": 7.0,
-   "owned": 30.3,
+   "owned": 30.2,
    "direction": "down"
   },
   {
    "name": "Evanilson",
    "old": 6.8,
    "new": 6.7,
-   "owned": 29.4,
+   "owned": 29.2,
    "direction": "down"
   },
   {
@@ -295,14 +295,14 @@
    "name": "Thiago",
    "old": 7.8,
    "new": 7.9,
-   "owned": 9.8,
+   "owned": 10.0,
    "direction": "up"
   },
   {
    "name": "Havertz",
    "old": 7.4,
    "new": 7.5,
-   "owned": 7.0,
+   "owned": 7.1,
    "direction": "up"
   },
   {
@@ -323,7 +323,7 @@
    "name": "O.Dango",
    "old": 6.3,
    "new": 6.4,
-   "owned": 4.5,
+   "owned": 4.6,
    "direction": "up"
   },
   {
@@ -347,7 +347,7 @@
    "name": "Mateta",
    "position": "FWD",
    "price": 6.4,
-   "owned": 3.2,
+   "owned": 3.1,
    "severity": "CRITICAL",
    "tag": "SQUAD",
    "message": "RULED OUT (Hamstring injury - Unknown return date)"

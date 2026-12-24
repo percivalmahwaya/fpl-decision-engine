@@ -1,18 +1,28 @@
 {
  "prev_snapshot": 300,
- "latest_snapshot": 305,
+ "latest_snapshot": 306,
  "prev_taken_at": "2026-12-22T19:23:22.340360+00:00",
- "latest_taken_at": "2026-12-24T10:30:30.695451+00:00",
+ "latest_taken_at": "2026-12-24T18:49:42.028013+00:00",
  "alerts": [
   {
    "element_id": 223,
    "name": "Mateta",
    "position": "FWD",
    "price": 6.4,
-   "owned": 3.1,
+   "owned": 3.0,
    "severity": "CRITICAL",
    "tag": "SQUAD",
    "message": "RULED OUT (Hamstring injury - Unknown return date)"
+  },
+  {
+   "element_id": 305,
+   "name": "Davis",
+   "position": "DEF",
+   "price": 3.9,
+   "owned": 4.9,
+   "severity": "GOOD",
+   "tag": "SQUAD",
+   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 204,
@@ -215,6 +225,26 @@
    "message": "cleared - news removed, fit again"
   },
   {
+   "element_id": 262,
+   "name": "Smith Rowe",
+   "position": "MID",
+   "price": 5.2,
+   "owned": 0.1,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 318,
+   "name": "Philogene",
+   "position": "MID",
+   "price": 5.3,
+   "owned": 0.1,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
    "element_id": 486,
    "name": "McAtee",
    "position": "MID",
@@ -253,6 +283,16 @@
    "severity": "GOOD",
    "tag": "-",
    "message": "improved 0% -> 75%"
+  },
+  {
+   "element_id": 635,
+   "name": "Larsson",
+   "position": "MID",
+   "price": 5.0,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
   }
  ],
  "price_moves": [
@@ -260,14 +300,14 @@
    "name": "N.Jackson",
    "old": 7.1,
    "new": 7.0,
-   "owned": 30.2,
+   "owned": 30.1,
    "direction": "down"
   },
   {
    "name": "Evanilson",
    "old": 6.8,
    "new": 6.7,
-   "owned": 29.2,
+   "owned": 28.8,
    "direction": "down"
   },
   {
@@ -281,7 +321,7 @@
    "name": "Muharemović",
    "old": 5.4,
    "new": 5.5,
-   "owned": 15.4,
+   "owned": 15.5,
    "direction": "up"
   },
   {
@@ -295,7 +335,7 @@
    "name": "Thiago",
    "old": 7.8,
    "new": 7.9,
-   "owned": 10.0,
+   "owned": 10.2,
    "direction": "up"
   },
   {
@@ -316,21 +356,21 @@
    "name": "Gomez",
    "old": 5.0,
    "new": 5.1,
-   "owned": 6.0,
+   "owned": 6.1,
    "direction": "up"
   },
   {
    "name": "O.Dango",
    "old": 6.3,
    "new": 6.4,
-   "owned": 4.6,
+   "owned": 4.8,
    "direction": "up"
   },
   {
    "name": "Alysson",
    "old": 5.0,
    "new": 5.1,
-   "owned": 3.6,
+   "owned": 3.8,
    "direction": "up"
   },
   {
@@ -347,7 +387,7 @@
    "name": "Mateta",
    "position": "FWD",
    "price": 6.4,
-   "owned": 3.1,
+   "owned": 3.0,
    "severity": "CRITICAL",
    "tag": "SQUAD",
    "message": "RULED OUT (Hamstring injury - Unknown return date)"

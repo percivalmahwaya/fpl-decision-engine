@@ -1,12 +1,12 @@
 {
  "should_email": false,
- "gate": "throttled, 40h of 48h",
+ "gate": "throttled, 48h of 48h",
  "reasons": [
-  "GW17 deadline in 24h",
+  "GW17 deadline in 16h",
   "transfer worth making"
  ],
- "subject": "FPL: GW17 deadline in 24h; transfer worth making",
- "body": "DEADLINE — GW17 in 24.3 hours (2026-12-26T11:00:00Z).\n\nFLAGGED IN YOUR SQUAD:\n  Mateta (FWD) chance 0% — Hamstring injury - Unknown return date\n\nTRANSFER — Mateta out, Calvert-Lewin in.\n  +4.81 expected points, 0.1m, 0.3m left in the bank.\n  Calvert-Lewin is his club's first-choice penalty taker.\n  Mateta is flagged in the team news.\n\nCAPTAIN — model says Wirtz (5.59 xPts).\n  You have Haaland recorded. Model disagrees.\n\nSnapshot #308 at 2026-12-25T10:41:07.560086+00:00",
+ "subject": "FPL: GW17 deadline in 16h; transfer worth making",
+ "body": "DEADLINE — GW17 in 16.2 hours (2026-12-26T11:00:00Z).\n\nFLAGGED IN YOUR SQUAD:\n  Mateta (FWD) chance 0% — Hamstring injury - Unknown return date\n\nTRANSFER — Mateta out, Calvert-Lewin in.\n  +4.81 expected points, 0.1m, 0.3m left in the bank.\n  Calvert-Lewin is his club's first-choice penalty taker.\n  Mateta is flagged in the team news.\n\nCAPTAIN — model says Wirtz (5.59 xPts).\n  You have Haaland recorded. Model disagrees.\n\nSnapshot #309 at 2026-12-25T18:45:41.535769+00:00",
  "last_sent_at": "2026-12-23T19:03:24.004922+00:00",
  "deadline_sent_for_gw": 16
 }

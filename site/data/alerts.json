@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 303,
- "latest_snapshot": 308,
+ "latest_snapshot": 309,
  "prev_taken_at": "2026-12-23T19:03:06.968133+00:00",
- "latest_taken_at": "2026-12-25T10:41:07.560086+00:00",
+ "latest_taken_at": "2026-12-25T18:45:41.535769+00:00",
  "alerts": [
   {
    "element_id": 305,
@@ -50,14 +50,14 @@
    "name": "Konsa",
    "old": 4.6,
    "new": 4.5,
-   "owned": 16.3,
+   "owned": 16.2,
    "direction": "down"
   },
   {
    "name": "Gomez",
    "old": 5.0,
    "new": 5.1,
-   "owned": 6.2,
+   "owned": 6.4,
    "direction": "up"
   },
   {

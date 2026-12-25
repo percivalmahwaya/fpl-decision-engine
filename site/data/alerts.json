@@ -1,19 +1,9 @@
 {
- "prev_snapshot": 300,
- "latest_snapshot": 306,
- "prev_taken_at": "2026-12-22T19:23:22.340360+00:00",
- "latest_taken_at": "2026-12-24T18:49:42.028013+00:00",
+ "prev_snapshot": 303,
+ "latest_snapshot": 307,
+ "prev_taken_at": "2026-12-23T19:03:06.968133+00:00",
+ "latest_taken_at": "2026-12-25T01:23:11.919526+00:00",
  "alerts": [
-  {
-   "element_id": 223,
-   "name": "Mateta",
-   "position": "FWD",
-   "price": 6.4,
-   "owned": 3.0,
-   "severity": "CRITICAL",
-   "tag": "SQUAD",
-   "message": "RULED OUT (Hamstring injury - Unknown return date)"
-  },
   {
    "element_id": 305,
    "name": "Davis",
@@ -22,206 +12,6 @@
    "owned": 4.9,
    "severity": "GOOD",
    "tag": "SQUAD",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 204,
-   "name": "Mitchell",
-   "position": "DEF",
-   "price": 4.2,
-   "owned": 2.6,
-   "severity": "GOOD",
-   "tag": "WATCH",
-   "message": "improved 25% -> 50%"
-  },
-  {
-   "element_id": 552,
-   "name": "Brobbey",
-   "position": "FWD",
-   "price": 5.6,
-   "owned": 3.2,
-   "severity": "CRITICAL",
-   "tag": "-",
-   "message": "RULED OUT (Unspecified injury - Unknown return date)"
-  },
-  {
-   "element_id": 280,
-   "name": "Coyle",
-   "position": "DEF",
-   "price": 4.0,
-   "owned": 0.6,
-   "severity": "CRITICAL",
-   "tag": "-",
-   "message": "RULED OUT (Concussion - Expected back 29 Dec)"
-  },
-  {
-   "element_id": 643,
-   "name": "Chilwell",
-   "position": "DEF",
-   "price": 4.3,
-   "owned": 0.2,
-   "severity": "CRITICAL",
-   "tag": "-",
-   "message": "RULED OUT (Calf injury - Unknown return date)"
-  },
-  {
-   "element_id": 12,
-   "name": "Saka",
-   "position": "MID",
-   "price": 9.4,
-   "owned": 4.5,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "new news: Thigh injury - Expected back 30 Dec"
-  },
-  {
-   "element_id": 183,
-   "name": "Rudoni",
-   "position": "MID",
-   "price": 5.1,
-   "owned": 4.0,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Shoulder injury - 75% chance of playing)"
-  },
-  {
-   "element_id": 335,
-   "name": "Stach",
-   "position": "MID",
-   "price": 5.9,
-   "owned": 1.3,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 50% (Knock - 50% chance of playing)"
-  },
-  {
-   "element_id": 448,
-   "name": "Burn",
-   "position": "DEF",
-   "price": 4.8,
-   "owned": 0.8,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 75% -> 50% (Ankle injury - 50% chance of playing)"
-  },
-  {
-   "element_id": 84,
-   "name": "Collins",
-   "position": "DEF",
-   "price": 5.4,
-   "owned": 0.6,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "new news: Knee injury - Unknown return date"
-  },
-  {
-   "element_id": 222,
-   "name": "Strand Larsen",
-   "position": "FWD",
-   "price": 5.9,
-   "owned": 0.4,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Ankle injury - 75% chance of playing)"
-  },
-  {
-   "element_id": 331,
-   "name": "Gudmundsson",
-   "position": "DEF",
-   "price": 4.5,
-   "owned": 0.2,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 50% (Groin injury - 50% chance of playing)"
-  },
-  {
-   "element_id": 147,
-   "name": "Tosin",
-   "position": "DEF",
-   "price": 4.3,
-   "owned": 0.1,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "new news: Calf injury - Expected back 6 Jan"
-  },
-  {
-   "element_id": 648,
-   "name": "Bahoya",
-   "position": "MID",
-   "price": 4.8,
-   "owned": 0.0,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Groin injury - 75% chance of playing)"
-  },
-  {
-   "element_id": 69,
-   "name": "Scott",
-   "position": "MID",
-   "price": 5.9,
-   "owned": 2.0,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 282,
-   "name": "Giles",
-   "position": "DEF",
-   "price": 4.0,
-   "owned": 1.7,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "improved 0% -> 50%"
-  },
-  {
-   "element_id": 336,
-   "name": "Okafor",
-   "position": "MID",
-   "price": 5.6,
-   "owned": 0.7,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "improved 0% -> 50%"
-  },
-  {
-   "element_id": 447,
-   "name": "Botman",
-   "position": "DEF",
-   "price": 5.0,
-   "owned": 0.6,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 107,
-   "name": "Furo",
-   "position": "FWD",
-   "price": 4.4,
-   "owned": 0.5,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "improved 0% -> 75%"
-  },
-  {
-   "element_id": 601,
-   "name": "Williams-Barnett",
-   "position": "MID",
-   "price": 4.4,
-   "owned": 0.5,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 203,
-   "name": "Canvot",
-   "position": "DEF",
-   "price": 4.7,
-   "owned": 0.1,
-   "severity": "GOOD",
-   "tag": "-",
    "message": "cleared - news removed, fit again"
   },
   {
@@ -245,46 +35,6 @@
    "message": "cleared - news removed, fit again"
   },
   {
-   "element_id": 486,
-   "name": "McAtee",
-   "position": "MID",
-   "price": 5.5,
-   "owned": 0.1,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "improved 0% -> 75%"
-  },
-  {
-   "element_id": 65,
-   "name": "J.Araujo",
-   "position": "DEF",
-   "price": 4.4,
-   "owned": 0.0,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 363,
-   "name": "Leoni",
-   "position": "DEF",
-   "price": 3.9,
-   "owned": 0.0,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "improved 0% -> 50%"
-  },
-  {
-   "element_id": 487,
-   "name": "Dominguez",
-   "position": "MID",
-   "price": 4.7,
-   "owned": 0.0,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "improved 0% -> 75%"
-  },
-  {
    "element_id": 635,
    "name": "Larsson",
    "position": "MID",
@@ -297,80 +47,17 @@
  ],
  "price_moves": [
   {
-   "name": "N.Jackson",
-   "old": 7.1,
-   "new": 7.0,
-   "owned": 30.1,
-   "direction": "down"
-  },
-  {
-   "name": "Evanilson",
-   "old": 6.8,
-   "new": 6.7,
-   "owned": 28.8,
-   "direction": "down"
-  },
-  {
-   "name": "Barnes",
-   "old": 6.5,
-   "new": 6.6,
-   "owned": 24.8,
-   "direction": "up"
-  },
-  {
-   "name": "Muharemović",
-   "old": 5.4,
-   "new": 5.5,
-   "owned": 15.5,
-   "direction": "up"
-  },
-  {
-   "name": "Hill",
-   "old": 5.9,
-   "new": 6.0,
-   "owned": 13.3,
-   "direction": "up"
-  },
-  {
-   "name": "Thiago",
-   "old": 7.8,
-   "new": 7.9,
-   "owned": 10.2,
-   "direction": "up"
-  },
-  {
-   "name": "Havertz",
-   "old": 7.4,
-   "new": 7.5,
-   "owned": 7.1,
-   "direction": "up"
-  },
-  {
-   "name": "Donnarumma",
-   "old": 5.4,
-   "new": 5.3,
-   "owned": 6.2,
+   "name": "Konsa",
+   "old": 4.6,
+   "new": 4.5,
+   "owned": 16.3,
    "direction": "down"
   },
   {
    "name": "Gomez",
    "old": 5.0,
    "new": 5.1,
-   "owned": 6.1,
-   "direction": "up"
-  },
-  {
-   "name": "O.Dango",
-   "old": 6.3,
-   "new": 6.4,
-   "owned": 4.8,
-   "direction": "up"
-  },
-  {
-   "name": "Alysson",
-   "old": 5.0,
-   "new": 5.1,
-   "owned": 3.8,
+   "owned": 6.2,
    "direction": "up"
   },
   {
@@ -379,20 +66,44 @@
    "new": 5.2,
    "owned": 1.5,
    "direction": "down"
-  }
- ],
- "urgent": [
+  },
   {
-   "element_id": 223,
-   "name": "Mateta",
-   "position": "FWD",
-   "price": 6.4,
-   "owned": 3.0,
-   "severity": "CRITICAL",
-   "tag": "SQUAD",
-   "message": "RULED OUT (Hamstring injury - Unknown return date)"
+   "name": "Tonali",
+   "old": 5.2,
+   "new": 5.1,
+   "owned": 1.4,
+   "direction": "down"
+  },
+  {
+   "name": "Davies",
+   "old": 3.9,
+   "new": 3.8,
+   "owned": 0.8,
+   "direction": "down"
+  },
+  {
+   "name": "Wharton",
+   "old": 5.3,
+   "new": 5.2,
+   "owned": 0.5,
+   "direction": "down"
+  },
+  {
+   "name": "Dowell",
+   "old": 4.3,
+   "new": 4.2,
+   "owned": 0.2,
+   "direction": "down"
+  },
+  {
+   "name": "Bidwell",
+   "old": 4.0,
+   "new": 3.9,
+   "owned": 0.1,
+   "direction": "down"
   }
  ],
+ "urgent": [],
  "available": true,
  "window_hours": 24
 }

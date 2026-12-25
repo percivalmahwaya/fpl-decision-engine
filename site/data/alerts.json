@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 303,
- "latest_snapshot": 307,
+ "latest_snapshot": 308,
  "prev_taken_at": "2026-12-23T19:03:06.968133+00:00",
- "latest_taken_at": "2026-12-25T01:23:11.919526+00:00",
+ "latest_taken_at": "2026-12-25T10:41:07.560086+00:00",
  "alerts": [
   {
    "element_id": 305,
@@ -78,7 +78,7 @@
    "name": "Davies",
    "old": 3.9,
    "new": 3.8,
-   "owned": 0.8,
+   "owned": 0.9,
    "direction": "down"
   },
   {

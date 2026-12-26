@@ -1,22 +1,173 @@
 {
  "prev_snapshot": 306,
- "latest_snapshot": 311,
+ "latest_snapshot": 312,
  "prev_taken_at": "2026-12-24T18:49:42.028013+00:00",
- "latest_taken_at": "2026-12-26T10:08:58.386434+00:00",
- "alerts": [],
+ "latest_taken_at": "2026-12-26T17:42:05.006344+00:00",
+ "alerts": [
+  {
+   "element_id": 367,
+   "name": "Gakpo",
+   "position": "MID",
+   "price": 7.0,
+   "owned": 5.8,
+   "severity": "WARNING",
+   "tag": "WATCH",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 61,
+   "name": "Truffert",
+   "position": "DEF",
+   "price": 5.4,
+   "owned": 3.2,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 2 Jan)"
+  },
+  {
+   "element_id": 551,
+   "name": "N.Angulo",
+   "position": "MID",
+   "price": 4.9,
+   "owned": 0.1,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 2 Jan)"
+  },
+  {
+   "element_id": 52,
+   "name": "Alysson",
+   "position": "MID",
+   "price": 5.1,
+   "owned": 4.6,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 627,
+   "name": "Barcola",
+   "position": "MID",
+   "price": 8.0,
+   "owned": 2.4,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 82,
+   "name": "Kelleher",
+   "position": "GKP",
+   "price": 5.0,
+   "owned": 5.6,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 254,
+   "name": "Robinson",
+   "position": "DEF",
+   "price": 4.3,
+   "owned": 0.9,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 532,
+   "name": "Ballard",
+   "position": "DEF",
+   "price": 4.7,
+   "owned": 0.7,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 553,
+   "name": "Isidor",
+   "position": "FWD",
+   "price": 5.3,
+   "owned": 0.7,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 336,
+   "name": "Okafor",
+   "position": "MID",
+   "price": 5.6,
+   "owned": 0.6,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 338,
+   "name": "Ampadu",
+   "position": "MID",
+   "price": 5.3,
+   "owned": 0.6,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 239,
+   "name": "Garner",
+   "position": "MID",
+   "price": 6.0,
+   "owned": 0.2,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 580,
+   "name": "Charles",
+   "position": "MID",
+   "price": 4.9,
+   "owned": 0.1,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 363,
+   "name": "Leoni",
+   "position": "DEF",
+   "price": 3.9,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 648,
+   "name": "Bahoya",
+   "position": "MID",
+   "price": 4.8,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  }
+ ],
  "price_moves": [
   {
    "name": "Konsa",
    "old": 4.6,
    "new": 4.5,
-   "owned": 15.9,
+   "owned": 16.1,
    "direction": "down"
   },
   {
    "name": "Guéhi",
    "old": 5.9,
    "new": 5.8,
-   "owned": 11.0,
+   "owned": 11.1,
    "direction": "down"
   },
   {
@@ -62,7 +213,18 @@
    "direction": "down"
   }
  ],
- "urgent": [],
+ "urgent": [
+  {
+   "element_id": 367,
+   "name": "Gakpo",
+   "position": "MID",
+   "price": 7.0,
+   "owned": 5.8,
+   "severity": "WARNING",
+   "tag": "WATCH",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  }
+ ],
  "available": true,
  "window_hours": 24
 }

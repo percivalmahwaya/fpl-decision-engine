@@ -159,9 +159,19 @@
    "captain": "Haaland",
    "captain_points": 26,
    "played": true
+  },
+  {
+   "gameweek": 17,
+   "points": 0,
+   "transfers": 2,
+   "formation": "3-4-3",
+   "decided_by": "unrecorded",
+   "captain": "Haaland",
+   "captain_points": null,
+   "played": true
   }
  ],
  "total_points": 884,
- "played": 16,
- "average": 55.2
+ "played": 17,
+ "average": 52.0
 }

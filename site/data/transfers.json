@@ -1,49 +1,28 @@
 {
- "bank": 0.4,
+ "bank": 0.9,
  "free_transfers": 1,
  "noise_floor": 0.17,
  "has_recommendation": true,
- "headline": "Mateta to Calvert-Lewin, +4.81 expected points",
+ "headline": "Davis to Maatsen, +2.19 expected points",
  "moves": [
-  {
-   "out": "Mateta",
-   "out_price": 6.4,
-   "out_ep": 0.0,
-   "in": "Calvert-Lewin",
-   "in_price": 6.5,
-   "in_ep": 4.81,
-   "in_club": "LEE",
-   "position": "FWD",
-   "gain": 4.814,
-   "net": 4.814,
-   "cost": 0.1,
-   "bank_after": 0.3,
-   "free": true,
-   "penalties": true,
-   "worth_it": true,
-   "reasons": [
-    "Mateta is flagged in the team news."
-   ]
-  },
   {
    "out": "Davis",
    "out_price": 3.9,
    "out_ep": 1.06,
-   "in": "Mendy",
-   "in_price": 4.1,
-   "in_ep": 3.11,
-   "in_club": "HUL",
+   "in": "Maatsen",
+   "in_price": 4.4,
+   "in_ep": 3.25,
+   "in_club": "AVL",
    "position": "DEF",
-   "gain": 2.052,
-   "net": -1.948,
-   "cost": 0.2,
-   "bank_after": 0.2,
-   "free": false,
+   "gain": 2.192,
+   "net": 2.192,
+   "cost": 0.5,
+   "bank_after": 0.4,
+   "free": true,
    "penalties": false,
-   "worth_it": false,
+   "worth_it": true,
    "reasons": [
-    "Owned by only 4%, so this is a differential rather than a template move.",
-    "Costs a 4 point hit, which this gain does not cover. Shown so the arithmetic is visible, not as advice."
+    "Owned by only 1%, so this is a differential rather than a template move."
    ]
   },
   {
@@ -58,7 +37,7 @@
    "gain": 1.038,
    "net": -2.962,
    "cost": 0.4,
-   "bank_after": 0.0,
+   "bank_after": 0.5,
    "free": false,
    "penalties": false,
    "worth_it": false,
@@ -79,7 +58,7 @@
    "gain": 0.747,
    "net": -3.253,
    "cost": -0.4,
-   "bank_after": 0.8,
+   "bank_after": 1.3,
    "free": false,
    "penalties": false,
    "worth_it": false,
@@ -101,15 +80,36 @@
    "gain": 0.623,
    "net": -3.377,
    "cost": 0.3,
-   "bank_after": 0.1,
+   "bank_after": 0.6,
    "free": false,
    "penalties": false,
    "worth_it": false,
    "reasons": [
     "Costs a 4 point hit, which this gain does not cover. Shown so the arithmetic is visible, not as advice."
    ]
+  },
+  {
+   "out": "Horníček",
+   "out_price": 5.0,
+   "out_ep": 3.28,
+   "in": "Pickford",
+   "in_price": 5.5,
+   "in_ep": 3.71,
+   "in_club": "EVE",
+   "position": "GKP",
+   "gain": 0.439,
+   "net": -3.561,
+   "cost": 0.5,
+   "bank_after": 0.4,
+   "free": false,
+   "penalties": false,
+   "worth_it": false,
+   "reasons": [
+    "Owned by only 8%, so this is a differential rather than a template move.",
+    "Costs a 4 point hit, which this gain does not cover. Shown so the arithmetic is visible, not as advice."
+   ]
   }
  ],
  "available": true,
- "gameweek": 17
+ "gameweek": 18
 }

@@ -1,6 +1,6 @@
 {
  "available": true,
- "gameweek": 17,
+ "gameweek": 18,
  "provisional": false,
  "formation": "3-4-3",
  "starting_xi": [
@@ -11,6 +11,15 @@
    "ep": 5.59,
    "p_play": 0.877,
    "if_played": 6.38,
+   "flagged": false
+  },
+  {
+   "name": "Calvert-Lewin",
+   "element_id": 346,
+   "position": "FWD",
+   "ep": 4.81,
+   "p_play": 0.919,
+   "if_played": 5.24,
    "flagged": false
   },
   {
@@ -41,15 +50,6 @@
    "flagged": false
   },
   {
-   "name": "Pickford",
-   "element_id": 226,
-   "position": "GKP",
-   "ep": 3.71,
-   "p_play": 0.942,
-   "if_played": 3.94,
-   "flagged": false
-  },
-  {
    "name": "Isak",
    "element_id": 379,
    "position": "FWD",
@@ -68,21 +68,21 @@
    "flagged": false
   },
   {
-   "name": "Mateta",
-   "element_id": 223,
-   "position": "FWD",
-   "ep": 3.54,
-   "p_play": 0.799,
-   "if_played": 4.43,
-   "flagged": true
-  },
-  {
    "name": "Hall",
    "element_id": 449,
    "position": "DEF",
    "ep": 3.35,
    "p_play": 0.938,
    "if_played": 3.58,
+   "flagged": false
+  },
+  {
+   "name": "Verbruggen",
+   "element_id": 109,
+   "position": "GKP",
+   "ep": 3.32,
+   "p_play": 0.958,
+   "if_played": 3.47,
    "flagged": false
   },
   {
@@ -142,19 +142,14 @@
    "flagged": false
   }
  ],
- "autosub_value": 4.89,
+ "autosub_value": 4.42,
  "notes": [
-  "Starting with a flag on Mateta. The bench covers a blank, but only for the first one that happens.",
   "At least one bench player is more likely than not to sit out. That costs nothing in the ordering, since the autosub falls through to the next player, but it does thin the cover."
  ],
  "bench_boost": {
   "value_now": 10.38,
   "verdict": "hold",
   "recent": [
-   [
-    12,
-    10.63
-   ],
    [
     13,
     11.2
@@ -166,11 +161,15 @@
    [
     16,
     9.99
+   ],
+   [
+    17,
+    10.38
    ]
   ],
   "double_gameweeks": [],
   "reasoning": [
-   "Your bench has been worth 11.1 points a week on average over the last 4 gameweeks, best 12.4. This week it is worth 10.4.",
+   "Your bench has been worth 11.0 points a week on average over the last 4 gameweeks, best 12.4. This week it is worth 10.4.",
    "Below the 12 point rule of thumb for a full bench of starters, so this is not the week.",
    "Bench order does not matter in a Bench Boost week: every player scores, so the ordering work is the one thing the chip switches off."
   ]

@@ -1,29 +1,29 @@
 {
  "prev_snapshot": 306,
- "latest_snapshot": 310,
+ "latest_snapshot": 311,
  "prev_taken_at": "2026-12-24T18:49:42.028013+00:00",
- "latest_taken_at": "2026-12-26T01:14:51.105728+00:00",
+ "latest_taken_at": "2026-12-26T10:08:58.386434+00:00",
  "alerts": [],
  "price_moves": [
   {
    "name": "Konsa",
    "old": 4.6,
    "new": 4.5,
-   "owned": 16.1,
+   "owned": 15.9,
    "direction": "down"
   },
   {
    "name": "Guéhi",
    "old": 5.9,
    "new": 5.8,
-   "owned": 11.1,
+   "owned": 11.0,
    "direction": "down"
   },
   {
    "name": "Schade",
    "old": 5.8,
    "new": 5.7,
-   "owned": 6.3,
+   "owned": 6.2,
    "direction": "down"
   },
   {

@@ -1,12 +1,12 @@
 {
  "should_email": false,
- "gate": "throttled, 8h of 48h",
+ "gate": "throttled, 12h of 48h",
  "reasons": [
   "1 squad/watchlist change(s)",
   "transfer worth making"
  ],
  "subject": "FPL: 1 squad/watchlist change(s); transfer worth making",
- "body": "AVAILABILITY — players you own or watch:\n  [WATCH] WARNING  Gakpo (MID)  worsened 100% -> 75% (Unspecified injury - 75% chance of playing)\n\nTRANSFER — Davis out, Maatsen in.\n  +2.19 expected points, 0.5m, 0.4m left in the bank.\n  Owned by only 1%, so this is a differential rather than a template move.\n\nCAPTAIN — model says Wirtz (5.59 xPts).\n  You have Haaland recorded. Model disagrees.\n\nSnapshot #312 at 2026-12-26T17:42:05.006344+00:00",
+ "body": "AVAILABILITY — players you own or watch:\n  [WATCH] WARNING  Gakpo (MID)  worsened 100% -> 75% (Unspecified injury - 75% chance of playing)\n\nTRANSFER — Davis out, Maatsen in.\n  +2.19 expected points, 0.5m, 0.4m left in the bank.\n  Owned by only 1%, so this is a differential rather than a template move.\n\nCAPTAIN — model says Wirtz (5.59 xPts).\n  You have Haaland recorded. Model disagrees.\n\nSnapshot #313 at 2026-12-26T21:56:08.326867+00:00",
  "last_sent_at": "2026-12-26T10:09:16.587167+00:00",
  "deadline_sent_for_gw": 17
 }

@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 306,
- "latest_snapshot": 312,
+ "latest_snapshot": 313,
  "prev_taken_at": "2026-12-24T18:49:42.028013+00:00",
- "latest_taken_at": "2026-12-26T17:42:05.006344+00:00",
+ "latest_taken_at": "2026-12-26T21:56:08.326867+00:00",
  "alerts": [
   {
    "element_id": 367,
@@ -25,11 +25,41 @@
    "message": "RULED OUT (Suspended until 2 Jan)"
   },
   {
+   "element_id": 358,
+   "name": "Kerkez",
+   "position": "DEF",
+   "price": 5.2,
+   "owned": 1.7,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 2 Jan)"
+  },
+  {
+   "element_id": 638,
+   "name": "Norton-Cuffy",
+   "position": "DEF",
+   "price": 3.9,
+   "owned": 0.4,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 2 Jan)"
+  },
+  {
    "element_id": 551,
    "name": "N.Angulo",
    "position": "MID",
    "price": 4.9,
    "owned": 0.1,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Suspended until 2 Jan)"
+  },
+  {
+   "element_id": 589,
+   "name": "Gourna-Douath",
+   "position": "MID",
+   "price": 4.9,
+   "owned": 0.0,
    "severity": "CRITICAL",
    "tag": "-",
    "message": "RULED OUT (Suspended until 2 Jan)"
@@ -45,14 +75,44 @@
    "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
   },
   {
+   "element_id": 586,
+   "name": "Mendy",
+   "position": "DEF",
+   "price": 4.1,
+   "owned": 4.4,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Thigh injury - 75% chance of playing)"
+  },
+  {
    "element_id": 627,
    "name": "Barcola",
    "position": "MID",
    "price": 8.0,
-   "owned": 2.4,
+   "owned": 2.3,
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 316,
+   "name": "Emersonn",
+   "position": "FWD",
+   "price": 5.3,
+   "owned": 2.1,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 541,
+   "name": "Meunier",
+   "position": "DEF",
+   "price": 4.4,
+   "owned": 0.2,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 25% (Muscular injury - 25% chance of playing)"
   },
   {
    "element_id": 82,
@@ -65,11 +125,31 @@
    "message": "cleared - news removed, fit again"
   },
   {
+   "element_id": 579,
+   "name": "Araujo",
+   "position": "DEF",
+   "price": 5.5,
+   "owned": 4.5,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
    "element_id": 254,
    "name": "Robinson",
    "position": "DEF",
    "price": 4.3,
    "owned": 0.9,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 448,
+   "name": "Burn",
+   "position": "DEF",
+   "price": 4.8,
+   "owned": 0.8,
    "severity": "GOOD",
    "tag": "-",
    "message": "cleared - news removed, fit again"
@@ -89,6 +169,16 @@
    "name": "Isidor",
    "position": "FWD",
    "price": 5.3,
+   "owned": 0.7,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 593,
+   "name": "Dedić",
+   "position": "DEF",
+   "price": 4.3,
    "owned": 0.7,
    "severity": "GOOD",
    "tag": "-",
@@ -160,7 +250,7 @@
    "name": "Konsa",
    "old": 4.6,
    "new": 4.5,
-   "owned": 16.1,
+   "owned": 16.0,
    "direction": "down"
   },
   {

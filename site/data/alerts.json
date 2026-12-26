@@ -1,70 +1,36 @@
 {
- "prev_snapshot": 303,
- "latest_snapshot": 309,
- "prev_taken_at": "2026-12-23T19:03:06.968133+00:00",
- "latest_taken_at": "2026-12-25T18:45:41.535769+00:00",
- "alerts": [
-  {
-   "element_id": 305,
-   "name": "Davis",
-   "position": "DEF",
-   "price": 3.9,
-   "owned": 4.9,
-   "severity": "GOOD",
-   "tag": "SQUAD",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 262,
-   "name": "Smith Rowe",
-   "position": "MID",
-   "price": 5.2,
-   "owned": 0.1,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 318,
-   "name": "Philogene",
-   "position": "MID",
-   "price": 5.3,
-   "owned": 0.1,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
-   "element_id": 635,
-   "name": "Larsson",
-   "position": "MID",
-   "price": 5.0,
-   "owned": 0.0,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  }
- ],
+ "prev_snapshot": 306,
+ "latest_snapshot": 310,
+ "prev_taken_at": "2026-12-24T18:49:42.028013+00:00",
+ "latest_taken_at": "2026-12-26T01:14:51.105728+00:00",
+ "alerts": [],
  "price_moves": [
   {
    "name": "Konsa",
    "old": 4.6,
    "new": 4.5,
-   "owned": 16.2,
+   "owned": 16.1,
    "direction": "down"
   },
   {
-   "name": "Gomez",
-   "old": 5.0,
-   "new": 5.1,
-   "owned": 6.4,
-   "direction": "up"
+   "name": "Guéhi",
+   "old": 5.9,
+   "new": 5.8,
+   "owned": 11.1,
+   "direction": "down"
   },
   {
-   "name": "Ayari",
-   "old": 5.3,
-   "new": 5.2,
-   "owned": 1.5,
+   "name": "Schade",
+   "old": 5.8,
+   "new": 5.7,
+   "owned": 6.3,
+   "direction": "down"
+  },
+  {
+   "name": "Elanga",
+   "old": 6.0,
+   "new": 5.9,
+   "owned": 2.1,
    "direction": "down"
   },
   {
@@ -75,17 +41,10 @@
    "direction": "down"
   },
   {
-   "name": "Davies",
-   "old": 3.9,
-   "new": 3.8,
-   "owned": 0.9,
-   "direction": "down"
-  },
-  {
-   "name": "Wharton",
-   "old": 5.3,
-   "new": 5.2,
-   "owned": 0.5,
+   "name": "Buendía",
+   "old": 5.7,
+   "new": 5.6,
+   "owned": 0.8,
    "direction": "down"
   },
   {
@@ -96,10 +55,10 @@
    "direction": "down"
   },
   {
-   "name": "Bidwell",
-   "old": 4.0,
-   "new": 3.9,
-   "owned": 0.1,
+   "name": "Awoniyi",
+   "old": 5.4,
+   "new": 5.3,
+   "owned": 0.2,
    "direction": "down"
   }
  ],

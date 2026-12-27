@@ -118,9 +118,9 @@
    "name": "Manzambi",
    "element_id": 53,
    "position": "MID",
-   "ep": 3.31,
+   "ep": 3.58,
    "p_play": 0.782,
-   "if_played": 4.24,
+   "if_played": 4.58,
    "flagged": false
   },
   {
@@ -142,12 +142,12 @@
    "flagged": false
   }
  ],
- "autosub_value": 4.42,
+ "autosub_value": 4.66,
  "notes": [
   "At least one bench player is more likely than not to sit out. That costs nothing in the ordering, since the autosub falls through to the next player, but it does thin the cover."
  ],
  "bench_boost": {
-  "value_now": 10.38,
+  "value_now": 10.65,
   "verdict": "hold",
   "recent": [
    [
@@ -169,7 +169,7 @@
   ],
   "double_gameweeks": [],
   "reasoning": [
-   "Your bench has been worth 11.0 points a week on average over the last 4 gameweeks, best 12.4. This week it is worth 10.4.",
+   "Your bench has been worth 11.0 points a week on average over the last 4 gameweeks, best 12.4. This week it is worth 10.6.",
    "Below the 12 point rule of thumb for a full bench of starters, so this is not the week.",
    "Bench order does not matter in a Bench Boost week: every player scores, so the ordering work is the one thing the chip switches off."
   ]

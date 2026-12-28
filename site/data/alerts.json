@@ -1,15 +1,15 @@
 {
  "prev_snapshot": 313,
- "latest_snapshot": 317,
+ "latest_snapshot": 318,
  "prev_taken_at": "2026-12-26T21:56:08.326867+00:00",
- "latest_taken_at": "2026-12-28T01:14:38.230350+00:00",
+ "latest_taken_at": "2026-12-28T11:40:20.053003+00:00",
  "alerts": [
   {
    "element_id": 165,
    "name": "João Pedro",
    "position": "FWD",
    "price": 7.7,
-   "owned": 33.0,
+   "owned": 33.6,
    "severity": "WARNING",
    "tag": "WATCH",
    "message": "worsened 100% -> 75% (Knee injury - 75% chance of playing)"
@@ -73,6 +73,16 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Knock - 75% chance of playing)"
+  },
+  {
+   "element_id": 474,
+   "name": "Jair Cunha",
+   "position": "DEF",
+   "price": 4.4,
+   "owned": 0.3,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Knee injury - 75% chance of playing)"
   },
   {
    "element_id": 416,
@@ -150,14 +160,14 @@
    "name": "Rogers",
    "old": 8.0,
    "new": 8.1,
-   "owned": 43.0,
+   "owned": 43.1,
    "direction": "up"
   },
   {
    "name": "João Pedro",
    "old": 7.5,
    "new": 7.7,
-   "owned": 33.0,
+   "owned": 33.6,
    "direction": "up"
   },
   {
@@ -171,63 +181,63 @@
    "name": "Tavernier",
    "old": 6.8,
    "new": 6.7,
-   "owned": 30.2,
+   "owned": 29.9,
    "direction": "down"
   },
   {
    "name": "Barnes",
    "old": 6.6,
    "new": 6.7,
-   "owned": 26.7,
+   "owned": 27.1,
    "direction": "up"
   },
   {
    "name": "Evanilson",
    "old": 6.7,
    "new": 6.6,
-   "owned": 23.3,
-   "direction": "down"
-  },
-  {
-   "name": "Isak",
-   "old": 9.2,
-   "new": 9.1,
-   "owned": 19.6,
+   "owned": 22.9,
    "direction": "down"
   },
   {
    "name": "Van Hecke",
    "old": 5.2,
    "new": 5.1,
-   "owned": 19.4,
+   "owned": 19.3,
+   "direction": "down"
+  },
+  {
+   "name": "Isak",
+   "old": 9.2,
+   "new": 9.1,
+   "owned": 19.3,
    "direction": "down"
   },
   {
    "name": "Gibbs-White",
    "old": 8.0,
    "new": 7.9,
-   "owned": 13.6,
+   "owned": 13.4,
    "direction": "down"
   },
   {
    "name": "Manzambi",
    "old": 6.2,
    "new": 6.3,
-   "owned": 10.5,
+   "owned": 10.7,
    "direction": "up"
   },
   {
    "name": "Ajer",
    "old": 4.7,
    "new": 4.8,
-   "owned": 7.6,
+   "owned": 7.7,
    "direction": "up"
   },
   {
    "name": "Dewsbury-Hall",
    "old": 6.7,
    "new": 6.6,
-   "owned": 6.2,
+   "owned": 6.1,
    "direction": "down"
   }
  ],
@@ -237,7 +247,7 @@
    "name": "João Pedro",
    "position": "FWD",
    "price": 7.7,
-   "owned": 33.0,
+   "owned": 33.6,
    "severity": "WARNING",
    "tag": "WATCH",
    "message": "worsened 100% -> 75% (Knee injury - 75% chance of playing)"

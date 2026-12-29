@@ -1,18 +1,68 @@
 {
  "prev_snapshot": 316,
- "latest_snapshot": 320,
+ "latest_snapshot": 321,
  "prev_taken_at": "2026-12-27T19:50:24.750600+00:00",
- "latest_taken_at": "2026-12-29T07:15:41.092605+00:00",
+ "latest_taken_at": "2026-12-29T17:19:34.583636+00:00",
  "alerts": [
   {
    "element_id": 497,
    "name": "Dubravka",
    "position": "GKP",
    "price": 3.8,
-   "owned": 12.7,
+   "owned": 12.5,
    "severity": "CRITICAL",
    "tag": "OWNED",
-   "message": "RULED OUT (Unspecified injury - Expected back 3 Jan)"
+   "message": "RULED OUT (Knee injury - Expected back 3 Jan)"
+  },
+  {
+   "element_id": 356,
+   "name": "Virgil",
+   "position": "DEF",
+   "price": 6.4,
+   "owned": 10.7,
+   "severity": "GOOD",
+   "tag": "OWNED",
+   "message": "improved 25% -> 50%"
+  },
+  {
+   "element_id": 495,
+   "name": "Austin",
+   "position": "GKP",
+   "price": 4.0,
+   "owned": 0.8,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Calf injury - Unknown return date)"
+  },
+  {
+   "element_id": 152,
+   "name": "Palestra",
+   "position": "DEF",
+   "price": 5.2,
+   "owned": 0.5,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Unspecified injury - Unknown return date)"
+  },
+  {
+   "element_id": 97,
+   "name": "Jensen",
+   "position": "MID",
+   "price": 5.4,
+   "owned": 0.1,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Knock - Unknown return date)"
+  },
+  {
+   "element_id": 428,
+   "name": "Cunha",
+   "position": "MID",
+   "price": 7.7,
+   "owned": 4.6,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 75% -> 50% (Unspecified injury - 50% chance of playing)"
   },
   {
    "element_id": 12,
@@ -29,10 +79,30 @@
    "name": "Muñoz",
    "position": "DEF",
    "price": 5.2,
-   "owned": 3.5,
+   "owned": 3.4,
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Knee injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 280,
+   "name": "Coyle",
+   "position": "DEF",
+   "price": 4.0,
+   "owned": 0.5,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "new news: Concussion - Expected back 2 Jan"
+  },
+  {
+   "element_id": 440,
+   "name": "Zirkzee",
+   "position": "FWD",
+   "price": 5.3,
+   "owned": 0.4,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
   },
   {
    "element_id": 415,
@@ -55,6 +125,16 @@
    "message": "worsened 100% -> 75% (Knee injury - 75% chance of playing)"
   },
   {
+   "element_id": 430,
+   "name": "Mount",
+   "position": "MID",
+   "price": 5.4,
+   "owned": 0.1,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
+  },
+  {
    "element_id": 558,
    "name": "Schlager",
    "position": "MID",
@@ -65,14 +145,54 @@
    "message": "worsened 100% -> 75% (Knee injury - 75% chance of playing)"
   },
   {
-   "element_id": 280,
-   "name": "Coyle",
-   "position": "DEF",
-   "price": 4.0,
-   "owned": 0.5,
+   "element_id": 548,
+   "name": "Rigg",
+   "position": "MID",
+   "price": 4.7,
+   "owned": 0.0,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 75% -> 50% (Unspecified injury - 50% chance of playing)"
+  },
+  {
+   "element_id": 316,
+   "name": "Emersonn",
+   "position": "FWD",
+   "price": 5.3,
+   "owned": 2.0,
    "severity": "GOOD",
    "tag": "-",
-   "message": "improved 0% -> 25%"
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 419,
+   "name": "Martinez",
+   "position": "DEF",
+   "price": 4.8,
+   "owned": 0.8,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "improved 50% -> 75%"
+  },
+  {
+   "element_id": 37,
+   "name": "Lindelöf",
+   "position": "DEF",
+   "price": 4.5,
+   "owned": 0.4,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "improved 0% -> 50%"
+  },
+  {
+   "element_id": 643,
+   "name": "Chilwell",
+   "position": "DEF",
+   "price": 4.3,
+   "owned": 0.2,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "improved 0% -> 50%"
   },
   {
    "element_id": 487,
@@ -90,50 +210,57 @@
    "name": "João Pedro",
    "old": 7.6,
    "new": 7.7,
-   "owned": 34.7,
+   "owned": 35.8,
    "direction": "up"
   },
   {
    "name": "Barnes",
    "old": 6.6,
    "new": 6.7,
-   "owned": 28.1,
+   "owned": 29.5,
    "direction": "up"
   },
   {
    "name": "Gibbs-White",
    "old": 8.0,
    "new": 7.9,
-   "owned": 12.8,
+   "owned": 11.9,
    "direction": "down"
   },
   {
    "name": "Ajer",
    "old": 4.7,
    "new": 4.8,
-   "owned": 8.2,
+   "owned": 9.0,
    "direction": "up"
   },
   {
    "name": "Kayode",
    "old": 4.5,
    "new": 4.6,
-   "owned": 7.9,
+   "owned": 8.1,
    "direction": "up"
   },
   {
    "name": "Dewsbury-Hall",
    "old": 6.7,
    "new": 6.6,
-   "owned": 5.8,
+   "owned": 5.3,
    "direction": "down"
   },
   {
    "name": "Hughes",
    "old": 4.2,
    "new": 4.1,
-   "owned": 4.5,
+   "owned": 4.8,
    "direction": "down"
+  },
+  {
+   "name": "Saliba",
+   "old": 5.9,
+   "new": 6.0,
+   "owned": 2.0,
+   "direction": "up"
   },
   {
    "name": "Gonzalo",
@@ -146,15 +273,8 @@
    "name": "Mykolenko",
    "old": 4.5,
    "new": 4.4,
-   "owned": 1.9,
-   "direction": "down"
-  },
-  {
-   "name": "Saliba",
-   "old": 5.9,
-   "new": 6.0,
    "owned": 1.8,
-   "direction": "up"
+   "direction": "down"
   },
   {
    "name": "Strand Larsen",

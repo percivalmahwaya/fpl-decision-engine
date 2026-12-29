@@ -1,13 +1,12 @@
 {
  "should_email": false,
- "gate": "throttled, 11h of 48h",
+ "gate": "throttled, 20h of 48h",
  "reasons": [
-  "1 squad/watchlist change(s)",
-  "GW18 deadline in 19h",
+  "GW18 deadline in 11h",
   "transfer worth making"
  ],
- "subject": "FPL: 1 squad/watchlist change(s); GW18 deadline in 19h; transfer worth making",
- "body": "AVAILABILITY — players you own or watch:\n  [WATCH] WARNING  João Pedro (FWD)  worsened 100% -> 75% (Knee injury - 75% chance of playing)\n\nDEADLINE — GW18 in 19.4 hours (2026-12-29T18:00:00Z).\n\nTRANSFER — Wirtz out, Gibbs-White in.\n  +1.53 expected points, -0.2m, 1.1m left in the bank.\n  Gibbs-White is his club's first-choice penalty taker.\n  Gibbs-White is his club's first-choice penalty taker. The model cannot see that: it is a scoring route assigned by the manager rather than earned in the form data.\n  Frees up 0.2m for later.\n\nCAPTAIN — model says Isak (5.70 xPts).\n  You have Haaland recorded. Model disagrees.\n\nSnapshot #319 at 2026-12-28T22:33:51.304181+00:00",
+ "subject": "FPL: GW18 deadline in 11h; transfer worth making",
+ "body": "DEADLINE — GW18 in 10.7 hours (2026-12-29T18:00:00Z).\n\nTRANSFER — Wirtz out, Gibbs-White in.\n  +1.53 expected points, -0.2m, 1.1m left in the bank.\n  Gibbs-White is his club's first-choice penalty taker.\n  Gibbs-White is his club's first-choice penalty taker. The model cannot see that: it is a scoring route assigned by the manager rather than earned in the form data.\n  Frees up 0.2m for later.\n\nCAPTAIN — model says Isak (5.70 xPts).\n  You have Haaland recorded. Model disagrees.\n\nSnapshot #320 at 2026-12-29T07:15:41.092605+00:00",
  "last_sent_at": "2026-12-28T11:40:37.301042+00:00",
  "deadline_sent_for_gw": 17
 }

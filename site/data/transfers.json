@@ -88,22 +88,23 @@
    ]
   },
   {
-   "out": "Hall",
-   "out_price": 5.2,
-   "out_ep": 3.14,
-   "in": "Gabriel",
-   "in_price": 8.4,
-   "in_ep": 4.06,
-   "in_club": "ARS",
-   "position": "DEF",
-   "gain": 0.922,
-   "net": -3.078,
-   "cost": 3.2,
-   "bank_after": 0.5,
+   "out": "Rogers",
+   "out_price": 8.1,
+   "out_ep": 4.68,
+   "in": "B.Fernandes",
+   "in_price": 11.8,
+   "in_ep": 5.58,
+   "in_club": "MUN",
+   "position": "MID",
+   "gain": 0.903,
+   "net": -3.097,
+   "cost": 3.7,
+   "bank_after": -0.0,
    "free": false,
-   "penalties": false,
+   "penalties": true,
    "worth_it": false,
    "reasons": [
+    "B.Fernandes is his club's first-choice penalty taker. The model cannot see that: it is a scoring route assigned by the manager rather than earned in the form data.",
     "Costs a 4 point hit, which this gain does not cover. Shown so the arithmetic is visible, not as advice."
    ]
   }

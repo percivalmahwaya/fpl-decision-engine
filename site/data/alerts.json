@@ -1,8 +1,8 @@
 {
- "prev_snapshot": 316,
- "latest_snapshot": 322,
- "prev_taken_at": "2026-12-27T19:50:24.750600+00:00",
- "latest_taken_at": "2026-12-29T23:43:26.487774+00:00",
+ "prev_snapshot": 319,
+ "latest_snapshot": 323,
+ "prev_taken_at": "2026-12-28T22:33:51.304181+00:00",
+ "latest_taken_at": "2026-12-30T06:38:30.979046+00:00",
  "alerts": [
   {
    "element_id": 497,
@@ -10,9 +10,9 @@
    "position": "GKP",
    "price": 3.8,
    "owned": 12.3,
-   "severity": "CRITICAL",
+   "severity": "WARNING",
    "tag": "OWNED",
-   "message": "RULED OUT (Knee injury - Expected back 3 Jan)"
+   "message": "new news: Knee injury - Expected back 3 Jan"
   },
   {
    "element_id": 356,
@@ -55,6 +55,16 @@
    "message": "RULED OUT (Unspecified injury - Unknown return date)"
   },
   {
+   "element_id": 280,
+   "name": "Coyle",
+   "position": "DEF",
+   "price": 4.0,
+   "owned": 0.5,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Concussion - Expected back 2 Jan)"
+  },
+  {
    "element_id": 97,
    "name": "Jensen",
    "position": "MID",
@@ -69,30 +79,10 @@
    "name": "Cunha",
    "position": "MID",
    "price": 7.7,
-   "owned": 4.6,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 75% -> 50% (Unspecified injury - 50% chance of playing)"
-  },
-  {
-   "element_id": 12,
-   "name": "Saka",
-   "position": "MID",
-   "price": 9.4,
    "owned": 4.5,
    "severity": "WARNING",
    "tag": "-",
-   "message": "new news: Thigh injury - Expected back 2 Jan"
-  },
-  {
-   "element_id": 201,
-   "name": "Muñoz",
-   "position": "DEF",
-   "price": 5.2,
-   "owned": 3.4,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Knee injury - 75% chance of playing)"
+   "message": "worsened 75% -> 50% (Unspecified injury - 50% chance of playing)"
   },
   {
    "element_id": 455,
@@ -125,16 +115,6 @@
    "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
   },
   {
-   "element_id": 280,
-   "name": "Coyle",
-   "position": "DEF",
-   "price": 4.0,
-   "owned": 0.5,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "new news: Concussion - Expected back 2 Jan"
-  },
-  {
    "element_id": 440,
    "name": "Zirkzee",
    "position": "FWD",
@@ -145,26 +125,6 @@
    "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
   },
   {
-   "element_id": 415,
-   "name": "Dorgu",
-   "position": "MID",
-   "price": 5.7,
-   "owned": 0.3,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Knock - 75% chance of playing)"
-  },
-  {
-   "element_id": 474,
-   "name": "Jair Cunha",
-   "position": "DEF",
-   "price": 4.4,
-   "owned": 0.3,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Knee injury - 75% chance of playing)"
-  },
-  {
    "element_id": 430,
    "name": "Mount",
    "position": "MID",
@@ -173,16 +133,6 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
-  },
-  {
-   "element_id": 558,
-   "name": "Schlager",
-   "position": "MID",
-   "price": 4.9,
-   "owned": 0.1,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Knee injury - 75% chance of playing)"
   },
   {
    "element_id": 548,
@@ -198,7 +148,7 @@
    "element_id": 316,
    "name": "Emersonn",
    "position": "FWD",
-   "price": 5.3,
+   "price": 5.2,
    "owned": 2.0,
    "severity": "GOOD",
    "tag": "-",
@@ -285,16 +235,6 @@
    "message": "improved 0% -> 50%"
   },
   {
-   "element_id": 487,
-   "name": "Dominguez",
-   "position": "MID",
-   "price": 4.7,
-   "owned": 0.0,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "cleared - news removed, fit again"
-  },
-  {
    "element_id": 589,
    "name": "Gourna-Douath",
    "position": "MID",
@@ -307,88 +247,88 @@
  ],
  "price_moves": [
   {
-   "name": "João Pedro",
-   "old": 7.6,
-   "new": 7.7,
-   "owned": 35.5,
+   "name": "De Cuyper",
+   "old": 5.8,
+   "new": 5.9,
+   "owned": 56.8,
    "direction": "up"
   },
   {
-   "name": "Barnes",
-   "old": 6.6,
-   "new": 6.7,
-   "owned": 28.7,
-   "direction": "up"
-  },
-  {
-   "name": "Gibbs-White",
-   "old": 8.0,
-   "new": 7.9,
-   "owned": 12.4,
+   "name": "Wirtz",
+   "old": 8.1,
+   "new": 8.0,
+   "owned": 35.0,
    "direction": "down"
   },
   {
-   "name": "Ajer",
+   "name": "Calvert-Lewin",
+   "old": 6.5,
+   "new": 6.6,
+   "owned": 31.5,
+   "direction": "up"
+  },
+  {
+   "name": "Ødegaard",
+   "old": 6.8,
+   "new": 6.9,
+   "owned": 22.1,
+   "direction": "up"
+  },
+  {
+   "name": "B.Fernandes",
+   "old": 11.7,
+   "new": 11.8,
+   "owned": 22.0,
+   "direction": "up"
+  },
+  {
+   "name": "Evanilson",
+   "old": 6.6,
+   "new": 6.5,
+   "owned": 20.5,
+   "direction": "down"
+  },
+  {
+   "name": "Hall",
+   "old": 5.2,
+   "new": 5.3,
+   "owned": 18.8,
+   "direction": "up"
+  },
+  {
+   "name": "Vuskovic",
+   "old": 5.6,
+   "new": 5.7,
+   "owned": 15.5,
+   "direction": "up"
+  },
+  {
+   "name": "Tzolakis",
    "old": 4.7,
    "new": 4.8,
-   "owned": 8.5,
+   "owned": 15.5,
    "direction": "up"
   },
   {
-   "name": "Kayode",
-   "old": 4.5,
-   "new": 4.6,
-   "owned": 8.0,
+   "name": "Thiago",
+   "old": 7.9,
+   "new": 8.0,
+   "owned": 13.0,
    "direction": "up"
   },
   {
-   "name": "Dewsbury-Hall",
-   "old": 6.7,
-   "new": 6.6,
-   "owned": 5.5,
+   "name": "Barry",
+   "old": 5.7,
+   "new": 5.6,
+   "owned": 9.6,
    "direction": "down"
   },
   {
-   "name": "Hughes",
-   "old": 4.2,
-   "new": 4.1,
-   "owned": 4.5,
-   "direction": "down"
-  },
-  {
-   "name": "Gonzalo",
-   "old": 5.6,
-   "new": 5.5,
-   "owned": 2.0,
-   "direction": "down"
-  },
-  {
-   "name": "Saliba",
-   "old": 5.9,
-   "new": 6.0,
-   "owned": 1.9,
+   "name": "Havertz",
+   "old": 7.5,
+   "new": 7.6,
+   "owned": 8.6,
    "direction": "up"
-  },
-  {
-   "name": "Mykolenko",
-   "old": 4.5,
-   "new": 4.4,
-   "owned": 1.9,
-   "direction": "down"
-  },
-  {
-   "name": "Strand Larsen",
-   "old": 5.9,
-   "new": 5.8,
-   "owned": 0.4,
-   "direction": "down"
-  },
-  {
-   "name": "Furlong",
-   "old": 3.9,
-   "new": 3.8,
-   "owned": 0.4,
-   "direction": "down"
   }
  ],
  "urgent": [],

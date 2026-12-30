@@ -21,7 +21,14 @@
    "name": "De Cuyper",
    "element_id": 115,
    "position": "DEF",
-   "ep": 4.89,
+   "ep": 4.88,
+   "flagged": false
+  },
+  {
+   "name": "Calvert-Lewin",
+   "element_id": 346,
+   "position": "FWD",
+   "ep": 4.72,
    "flagged": false
   },
   {
@@ -29,13 +36,6 @@
    "element_id": 40,
    "position": "MID",
    "ep": 4.68,
-   "flagged": false
-  },
-  {
-   "name": "Calvert-Lewin",
-   "element_id": 346,
-   "position": "FWD",
-   "ep": 4.56,
    "flagged": false
   },
   {

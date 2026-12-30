@@ -172,7 +172,7 @@
   },
   {
    "gameweek": 18,
-   "points": 25,
+   "points": 66,
    "transfers": 2,
    "formation": "3-4-3",
    "decided_by": "unrecorded",
@@ -181,7 +181,7 @@
    "played": true
   }
  ],
- "total_points": 969,
+ "total_points": 1010,
  "played": 18,
- "average": 53.8
+ "average": 56.1
 }

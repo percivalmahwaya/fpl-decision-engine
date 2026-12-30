@@ -1,11 +1,11 @@
 {
  "should_email": false,
- "gate": "throttled, 24h of 48h",
+ "gate": "throttled, 30h of 48h",
  "reasons": [
   "transfer worth making"
  ],
  "subject": "FPL: transfer worth making",
- "body": "FLAGGED IN YOUR SQUAD:\n  João Pedro (FWD) chance 75% — Knee injury - 75% chance of playing\n\nTRANSFER — João Pedro out, Isak in.\n  +3.01 expected points, 1.4m, 2.3m left in the bank.\n  João Pedro is flagged in the team news.\n\nCAPTAIN — model says Haaland (5.51 xPts).\n\nSnapshot #324 at 2026-12-30T17:04:14.978927+00:00",
+ "body": "TRANSFER — João Pedro out, Isak in.\n  +3.01 expected points, 1.4m, 2.3m left in the bank.\n\nCAPTAIN — model says Haaland (5.51 xPts).\n\nSnapshot #325 at 2026-12-30T23:40:27.383826+00:00",
  "last_sent_at": "2026-12-29T17:19:55.144248+00:00",
  "deadline_sent_for_gw": 18
 }

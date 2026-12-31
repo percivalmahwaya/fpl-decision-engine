@@ -8,144 +8,146 @@
    "name": "Haaland",
    "element_id": 411,
    "position": "FWD",
-   "ep": 5.51,
-   "p_play": 0.963,
-   "if_played": 5.73,
-   "flagged": false
-  },
-  {
-   "name": "De Cuyper",
-   "element_id": 115,
-   "position": "DEF",
-   "ep": 4.88,
-   "p_play": 0.898,
-   "if_played": 5.43,
-   "flagged": false
-  },
-  {
-   "name": "Calvert-Lewin",
-   "element_id": 346,
-   "position": "FWD",
-   "ep": 4.72,
-   "p_play": 0.912,
-   "if_played": 5.18,
-   "flagged": false
-  },
-  {
-   "name": "Rogers",
-   "element_id": 40,
-   "position": "MID",
-   "ep": 4.68,
-   "p_play": 0.942,
-   "if_played": 4.96,
+   "ep": 6.18,
+   "p_play": 0.94,
+   "if_played": 6.58,
    "flagged": false
   },
   {
    "name": "Groß",
    "element_id": 124,
    "position": "MID",
-   "ep": 4.47,
-   "p_play": 0.928,
-   "if_played": 4.82,
+   "ep": 5.06,
+   "p_play": 0.94,
+   "if_played": 5.38,
+   "flagged": false
+  },
+  {
+   "name": "Calvert-Lewin",
+   "element_id": 346,
+   "position": "FWD",
+   "ep": 4.88,
+   "p_play": 0.819,
+   "if_played": 5.95,
+   "flagged": false
+  },
+  {
+   "name": "Rogers",
+   "element_id": 40,
+   "position": "MID",
+   "ep": 4.85,
+   "p_play": 0.936,
+   "if_played": 5.18,
    "flagged": false
   },
   {
    "name": "Barnes",
    "element_id": 453,
    "position": "MID",
-   "ep": 4.23,
-   "p_play": 0.857,
-   "if_played": 4.94,
+   "ep": 4.59,
+   "p_play": 0.908,
+   "if_played": 5.06,
+   "flagged": false
+  },
+  {
+   "name": "De Cuyper",
+   "element_id": 115,
+   "position": "DEF",
+   "ep": 4.21,
+   "p_play": 0.783,
+   "if_played": 5.38,
    "flagged": false
   },
   {
    "name": "Manzambi",
    "element_id": 53,
    "position": "MID",
-   "ep": 3.88,
-   "p_play": 0.84,
-   "if_played": 4.62,
-   "flagged": false
-  },
-  {
-   "name": "Tavernier",
-   "element_id": 68,
-   "position": "MID",
-   "ep": 3.87,
-   "p_play": 0.828,
-   "if_played": 4.67,
+   "ep": 3.8,
+   "p_play": 0.809,
+   "if_played": 4.7,
    "flagged": false
   },
   {
    "name": "Bogle",
    "element_id": 330,
    "position": "DEF",
-   "ep": 3.66,
-   "p_play": 0.884,
-   "if_played": 4.14,
+   "ep": 3.42,
+   "p_play": 0.91,
+   "if_played": 3.75,
    "flagged": false
   },
   {
-   "name": "Horníček",
-   "element_id": 567,
+   "name": "Verbruggen",
+   "element_id": 109,
    "position": "GKP",
-   "ep": 3.33,
-   "p_play": 0.951,
-   "if_played": 3.5,
+   "ep": 3.21,
+   "p_play": 0.947,
+   "if_played": 3.38,
    "flagged": false
   },
   {
    "name": "Hall",
    "element_id": 449,
    "position": "DEF",
-   "ep": 3.21,
-   "p_play": 0.919,
+   "ep": 3.19,
+   "p_play": 0.912,
    "if_played": 3.5,
+   "flagged": false
+  },
+  {
+   "name": "Tavernier",
+   "element_id": 68,
+   "position": "MID",
+   "ep": 3.13,
+   "p_play": 0.674,
+   "if_played": 4.64,
    "flagged": false
   }
  ],
  "bench": [
   {
-   "name": "Verbruggen",
-   "element_id": 109,
+   "name": "Horníček",
+   "element_id": 567,
    "position": "GKP",
-   "ep": 3.25,
-   "p_play": 0.959,
-   "if_played": 3.39,
+   "ep": 3.13,
+   "p_play": 0.958,
+   "if_played": 3.26,
    "flagged": false
   },
   {
    "name": "João Pedro",
    "element_id": 165,
    "position": "FWD",
-   "ep": 3.13,
-   "p_play": 0.69,
-   "if_played": 4.54,
-   "flagged": false
-  },
-  {
-   "name": "Davis",
-   "element_id": 305,
-   "position": "DEF",
-   "ep": 1.51,
-   "p_play": 0.661,
-   "if_played": 2.28,
+   "ep": 2.03,
+   "p_play": 0.373,
+   "if_played": 5.45,
    "flagged": false
   },
   {
    "name": "Thomas",
    "element_id": 173,
    "position": "DEF",
-   "ep": 1.67,
-   "p_play": 0.784,
-   "if_played": 2.13,
+   "ep": 2.01,
+   "p_play": 0.819,
+   "if_played": 2.45,
+   "flagged": false
+  },
+  {
+   "name": "Davis",
+   "element_id": 305,
+   "position": "DEF",
+   "ep": 1.87,
+   "p_play": 0.788,
+   "if_played": 2.37,
    "flagged": false
   }
  ],
- "autosub_value": 3.38,
- "notes": [],
+ "autosub_value": 4.34,
+ "notes": [
+  "At least one bench player is more likely than not to sit out. That costs nothing in the ordering, since the autosub falls through to the next player, but it does thin the cover."
+ ],
  "bench_boost": {
-  "value_now": 9.56,
+  "value_now": 9.03,
   "verdict": "hold",
   "recent": [
    [
@@ -167,7 +169,7 @@
   ],
   "double_gameweeks": [],
   "reasoning": [
-   "Your bench has been worth 11.0 points a week on average over the last 4 gameweeks, best 12.4. This week it is worth 9.6.",
+   "Your bench has been worth 11.0 points a week on average over the last 4 gameweeks, best 12.4. This week it is worth 9.0.",
    "Below the 12 point rule of thumb for a full bench of starters, so this is not the week.",
    "Bench order does not matter in a Bench Boost week: every player scores, so the ordering work is the one thing the chip switches off."
   ]

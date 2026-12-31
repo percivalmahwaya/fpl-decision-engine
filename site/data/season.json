@@ -172,16 +172,16 @@
   },
   {
    "gameweek": 18,
-   "points": 66,
+   "points": 65,
    "transfers": 2,
    "formation": "3-4-3",
    "decided_by": "unrecorded",
    "captain": "Haaland",
-   "captain_points": null,
+   "captain_points": 4,
    "played": true
   }
  ],
- "total_points": 1010,
+ "total_points": 1009,
  "played": 18,
  "average": 56.1
 }

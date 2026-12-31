@@ -4,7 +4,7 @@
   "name": "Haaland",
   "element_id": 411,
   "position": "FWD",
-  "ep": 5.51,
+  "ep": 6.18,
   "flagged": false
  },
  "your_pick": "Haaland",
@@ -14,56 +14,56 @@
    "name": "Haaland",
    "element_id": 411,
    "position": "FWD",
-   "ep": 5.51,
-   "flagged": false
-  },
-  {
-   "name": "De Cuyper",
-   "element_id": 115,
-   "position": "DEF",
-   "ep": 4.88,
-   "flagged": false
-  },
-  {
-   "name": "Calvert-Lewin",
-   "element_id": 346,
-   "position": "FWD",
-   "ep": 4.72,
-   "flagged": false
-  },
-  {
-   "name": "Rogers",
-   "element_id": 40,
-   "position": "MID",
-   "ep": 4.68,
+   "ep": 6.18,
    "flagged": false
   },
   {
    "name": "Groß",
    "element_id": 124,
    "position": "MID",
-   "ep": 4.47,
+   "ep": 5.06,
+   "flagged": false
+  },
+  {
+   "name": "Calvert-Lewin",
+   "element_id": 346,
+   "position": "FWD",
+   "ep": 4.88,
+   "flagged": false
+  },
+  {
+   "name": "Rogers",
+   "element_id": 40,
+   "position": "MID",
+   "ep": 4.85,
    "flagged": false
   },
   {
    "name": "Barnes",
    "element_id": 453,
    "position": "MID",
-   "ep": 4.23,
+   "ep": 4.59,
+   "flagged": false
+  },
+  {
+   "name": "De Cuyper",
+   "element_id": 115,
+   "position": "DEF",
+   "ep": 4.21,
    "flagged": false
   },
   {
    "name": "Manzambi",
    "element_id": 53,
    "position": "MID",
-   "ep": 3.88,
+   "ep": 3.8,
    "flagged": false
   },
   {
-   "name": "Tavernier",
-   "element_id": 68,
-   "position": "MID",
-   "ep": 3.87,
+   "name": "Bogle",
+   "element_id": 330,
+   "position": "DEF",
+   "ep": 3.42,
    "flagged": false
   }
  ]

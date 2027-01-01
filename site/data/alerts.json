@@ -1,9 +1,19 @@
 {
  "prev_snapshot": 325,
- "latest_snapshot": 329,
+ "latest_snapshot": 330,
  "prev_taken_at": "2026-12-30T23:40:27.383826+00:00",
- "latest_taken_at": "2027-01-01T07:01:55.828770+00:00",
+ "latest_taken_at": "2027-01-01T17:30:10.712746+00:00",
  "alerts": [
+  {
+   "element_id": 356,
+   "name": "Virgil",
+   "position": "DEF",
+   "price": 6.3,
+   "owned": 10.3,
+   "severity": "WARNING",
+   "tag": "OWNED",
+   "message": "worsened 50% -> 25% (Knee injury - 25% chance of playing)"
+  },
   {
    "element_id": 643,
    "name": "Chilwell",
@@ -25,6 +35,16 @@
    "message": "RULED OUT (Concussion - Expected back 5 Jan)"
   },
   {
+   "element_id": 358,
+   "name": "Kerkez",
+   "position": "DEF",
+   "price": 5.2,
+   "owned": 1.6,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
+  },
+  {
    "element_id": 471,
    "name": "Milenković",
    "position": "DEF",
@@ -42,7 +62,37 @@
    "owned": 0.4,
    "severity": "WARNING",
    "tag": "-",
-   "message": "worsened 75% -> 25% (Thigh injury - 25% chance of playing)"
+   "message": "worsened 75% -> 25% (Hip injury - 25% chance of playing)"
+  },
+  {
+   "element_id": 267,
+   "name": "Lukić",
+   "position": "MID",
+   "price": 4.9,
+   "owned": 0.1,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 75% -> 50% (Hamstring injury - 50% chance of playing)"
+  },
+  {
+   "element_id": 77,
+   "name": "Adli",
+   "position": "MID",
+   "price": 4.8,
+   "owned": 0.0,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
+  },
+  {
+   "element_id": 371,
+   "name": "Gravenberch",
+   "position": "MID",
+   "price": 5.8,
+   "owned": 0.7,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "improved 0% -> 50%"
   },
   {
    "element_id": 280,
@@ -52,7 +102,47 @@
    "owned": 0.5,
    "severity": "GOOD",
    "tag": "-",
-   "message": "improved 0% -> 75%"
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 541,
+   "name": "Meunier",
+   "position": "DEF",
+   "price": 4.4,
+   "owned": 0.2,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "improved 25% -> 50%"
+  },
+  {
+   "element_id": 576,
+   "name": "Stroud",
+   "position": "MID",
+   "price": 4.8,
+   "owned": 0.1,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "improved 0% -> 50%"
+  },
+  {
+   "element_id": 547,
+   "name": "Mundle",
+   "position": "MID",
+   "price": 4.8,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "improved 0% -> 50%"
+  },
+  {
+   "element_id": 548,
+   "name": "Rigg",
+   "position": "MID",
+   "price": 4.7,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "improved 50% -> 75%"
   },
   {
    "element_id": 644,
@@ -70,84 +160,84 @@
    "name": "Rogers",
    "old": 8.1,
    "new": 8.2,
-   "owned": 44.8,
+   "owned": 45.2,
    "direction": "up"
   },
   {
    "name": "João Pedro",
    "old": 7.7,
    "new": 7.8,
-   "owned": 39.2,
+   "owned": 41.1,
    "direction": "up"
   },
   {
    "name": "Wirtz",
    "old": 8.0,
    "new": 8.1,
-   "owned": 37.8,
+   "owned": 39.8,
    "direction": "up"
   },
   {
    "name": "Calafiori",
    "old": 5.5,
    "new": 5.4,
-   "owned": 31.8,
+   "owned": 30.6,
    "direction": "down"
   },
   {
    "name": "Barnes",
    "old": 6.7,
    "new": 6.8,
-   "owned": 30.3,
+   "owned": 30.4,
    "direction": "up"
   },
   {
    "name": "Tavernier",
    "old": 6.7,
    "new": 6.6,
-   "owned": 23.5,
+   "owned": 21.0,
    "direction": "down"
   },
   {
    "name": "Isak",
    "old": 9.1,
    "new": 9.0,
-   "owned": 17.8,
+   "owned": 18.1,
    "direction": "down"
   },
   {
    "name": "Muharemović",
    "old": 5.5,
    "new": 5.6,
-   "owned": 17.6,
+   "owned": 18.0,
+   "direction": "up"
+  },
+  {
+   "name": "Bogle",
+   "old": 4.9,
+   "new": 5.0,
+   "owned": 13.4,
    "direction": "up"
   },
   {
    "name": "Konsa",
    "old": 4.5,
    "new": 4.4,
-   "owned": 13.8,
+   "owned": 13.3,
    "direction": "down"
-  },
-  {
-   "name": "Bogle",
-   "old": 4.9,
-   "new": 5.0,
-   "owned": 13.2,
-   "direction": "up"
   },
   {
    "name": "Manzambi",
    "old": 6.3,
    "new": 6.4,
-   "owned": 12.8,
+   "owned": 13.1,
    "direction": "up"
   },
   {
-   "name": "Trafford",
-   "old": 5.2,
-   "new": 5.3,
-   "owned": 12.2,
+   "name": "Jacquet",
+   "old": 5.3,
+   "new": 5.4,
+   "owned": 12.9,
    "direction": "up"
   }
  ],

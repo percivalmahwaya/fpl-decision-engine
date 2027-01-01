@@ -71,9 +71,9 @@
    "name": "Bogle",
    "element_id": 330,
    "position": "DEF",
-   "ep": 3.42,
+   "ep": 3.43,
    "p_play": 0.91,
-   "if_played": 3.75,
+   "if_played": 3.77,
    "flagged": false
   },
   {

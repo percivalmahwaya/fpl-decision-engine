@@ -55,7 +55,7 @@
    "position": "DEF",
    "club": "LEE",
    "price": 5.0,
-   "owned": 13.4,
+   "owned": 13.5,
    "status": "a",
    "chance": 100,
    "news": null,
@@ -150,7 +150,7 @@
    "element_id": 366,
    "position": "MID",
    "club": "LIV",
-   "price": 8.1,
+   "price": 8.2,
    "owned": 39.2,
    "status": "a",
    "chance": 100,
@@ -183,7 +183,7 @@
    "position": "MID",
    "club": "AVL",
    "price": 6.4,
-   "owned": 13.5,
+   "owned": 13.6,
    "status": "a",
    "chance": 100,
    "news": null,
@@ -230,8 +230,8 @@
    "element_id": 165,
    "position": "FWD",
    "club": "CHE",
-   "price": 7.8,
-   "owned": 41.3,
+   "price": 7.9,
+   "owned": 41.4,
    "status": "a",
    "chance": 100,
    "news": null,
@@ -242,6 +242,6 @@
    "flagged": false
   }
  ],
- "squad_value": 100.1,
+ "squad_value": 100.3,
  "count": 15
 }

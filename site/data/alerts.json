@@ -1,8 +1,8 @@
 {
- "prev_snapshot": 325,
- "latest_snapshot": 331,
- "prev_taken_at": "2026-12-30T23:40:27.383826+00:00",
- "latest_taken_at": "2027-01-01T23:46:04.606036+00:00",
+ "prev_snapshot": 328,
+ "latest_snapshot": 332,
+ "prev_taken_at": "2026-12-31T23:40:16.663077+00:00",
+ "latest_taken_at": "2027-01-02T06:32:27.005037+00:00",
  "alerts": [
   {
    "element_id": 356,
@@ -35,24 +35,24 @@
    "message": "RULED OUT (Suspended until 16 Jan)"
   },
   {
-   "element_id": 643,
-   "name": "Chilwell",
-   "position": "DEF",
-   "price": 4.3,
-   "owned": 0.2,
-   "severity": "CRITICAL",
-   "tag": "-",
-   "message": "RULED OUT (Calf injury - Expected back 24 Jan)"
-  },
-  {
-   "element_id": 72,
-   "name": "Gannon-Doak",
-   "position": "MID",
-   "price": 4.7,
+   "element_id": 137,
+   "name": "Tzimas",
+   "position": "FWD",
+   "price": 5.4,
    "owned": 0.0,
    "severity": "CRITICAL",
    "tag": "-",
-   "message": "RULED OUT (Concussion - Expected back 5 Jan)"
+   "message": "RULED OUT (Lack of match fitness - Expected back 5 Jan)"
+  },
+  {
+   "element_id": 543,
+   "name": "Diarra",
+   "position": "MID",
+   "price": 5.3,
+   "owned": 0.0,
+   "severity": "CRITICAL",
+   "tag": "-",
+   "message": "RULED OUT (Unspecified injury - Unknown return date)"
   },
   {
    "element_id": 230,
@@ -75,16 +75,6 @@
    "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
   },
   {
-   "element_id": 471,
-   "name": "Milenković",
-   "position": "DEF",
-   "price": 5.4,
-   "owned": 0.7,
-   "severity": "WARNING",
-   "tag": "-",
-   "message": "worsened 100% -> 75% (Ankle injury - 75% chance of playing)"
-  },
-  {
    "element_id": 483,
    "name": "Ndoye",
    "position": "MID",
@@ -92,7 +82,7 @@
    "owned": 0.4,
    "severity": "WARNING",
    "tag": "-",
-   "message": "worsened 75% -> 25% (Hip injury - 25% chance of playing)"
+   "message": "new news: Hip injury - 25% chance of playing"
   },
   {
    "element_id": 247,
@@ -123,6 +113,16 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
+  },
+  {
+   "element_id": 12,
+   "name": "Saka",
+   "position": "MID",
+   "price": 9.4,
+   "owned": 4.4,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "improved 0% -> 50%"
   },
   {
    "element_id": 371,
@@ -183,16 +183,6 @@
    "severity": "GOOD",
    "tag": "-",
    "message": "improved 0% -> 50%"
-  },
-  {
-   "element_id": 644,
-   "name": "Timber",
-   "position": "MID",
-   "price": 4.8,
-   "owned": 0.0,
-   "severity": "GOOD",
-   "tag": "-",
-   "message": "improved 0% -> 50%"
   }
  ],
  "price_moves": [
@@ -205,36 +195,22 @@
   },
   {
    "name": "João Pedro",
-   "old": 7.7,
-   "new": 7.8,
-   "owned": 41.3,
+   "old": 7.8,
+   "new": 7.9,
+   "owned": 41.4,
    "direction": "up"
   },
   {
    "name": "Wirtz",
    "old": 8.0,
-   "new": 8.1,
+   "new": 8.2,
    "owned": 39.2,
    "direction": "up"
   },
   {
-   "name": "Barnes",
-   "old": 6.7,
-   "new": 6.8,
-   "owned": 31.4,
-   "direction": "up"
-  },
-  {
-   "name": "Calafiori",
-   "old": 5.5,
-   "new": 5.4,
-   "owned": 31.0,
-   "direction": "down"
-  },
-  {
    "name": "Tavernier",
-   "old": 6.7,
-   "new": 6.6,
+   "old": 6.6,
+   "new": 6.5,
    "owned": 21.6,
    "direction": "down"
   },
@@ -253,24 +229,24 @@
    "direction": "down"
   },
   {
-   "name": "Konsa",
-   "old": 4.5,
-   "new": 4.4,
-   "owned": 13.6,
+   "name": "Evanilson",
+   "old": 6.5,
+   "new": 6.4,
+   "owned": 15.9,
    "direction": "down"
   },
   {
-   "name": "Manzambi",
-   "old": 6.3,
-   "new": 6.4,
+   "name": "Konsa",
+   "old": 4.5,
+   "new": 4.4,
    "owned": 13.5,
-   "direction": "up"
+   "direction": "down"
   },
   {
    "name": "Bogle",
    "old": 4.9,
    "new": 5.0,
-   "owned": 13.4,
+   "owned": 13.5,
    "direction": "up"
   },
   {
@@ -279,6 +255,20 @@
    "new": 5.4,
    "owned": 12.3,
    "direction": "up"
+  },
+  {
+   "name": "Hill",
+   "old": 6.0,
+   "new": 5.9,
+   "owned": 10.4,
+   "direction": "down"
+  },
+  {
+   "name": "Virgil",
+   "old": 6.4,
+   "new": 6.3,
+   "owned": 10.2,
+   "direction": "down"
   }
  ],
  "urgent": [],

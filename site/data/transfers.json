@@ -7,7 +7,7 @@
  "moves": [
   {
    "out": "João Pedro",
-   "out_price": 7.8,
+   "out_price": 7.9,
    "out_ep": 1.64,
    "in": "Havertz",
    "in_price": 7.6,
@@ -16,13 +16,13 @@
    "position": "FWD",
    "gain": 2.726,
    "net": 2.726,
-   "cost": -0.2,
-   "bank_after": 2.3,
+   "cost": -0.3,
+   "bank_after": 2.4,
    "free": true,
    "penalties": false,
    "worth_it": true,
    "reasons": [
-    "Frees up 0.2m for later.",
+    "Frees up 0.3m for later.",
     "Owned by only 9%, so this is a differential rather than a template move."
    ]
   },

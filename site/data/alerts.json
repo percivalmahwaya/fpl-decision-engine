@@ -1,8 +1,8 @@
 {
  "prev_snapshot": 328,
- "latest_snapshot": 332,
+ "latest_snapshot": 333,
  "prev_taken_at": "2026-12-31T23:40:16.663077+00:00",
- "latest_taken_at": "2027-01-02T06:32:27.005037+00:00",
+ "latest_taken_at": "2027-01-02T16:21:01.862501+00:00",
  "alerts": [
   {
    "element_id": 356,
@@ -55,6 +55,16 @@
    "message": "RULED OUT (Unspecified injury - Unknown return date)"
   },
   {
+   "element_id": 423,
+   "name": "Shaw",
+   "position": "DEF",
+   "price": 4.2,
+   "owned": 2.8,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
+  },
+  {
    "element_id": 230,
    "name": "Branthwaite",
    "position": "DEF",
@@ -65,14 +75,34 @@
    "message": "worsened 100% -> 75% (Knee injury - 75% chance of playing)"
   },
   {
-   "element_id": 358,
-   "name": "Kerkez",
+   "element_id": 9,
+   "name": "Hincapie",
    "position": "DEF",
    "price": 5.2,
-   "owned": 1.6,
+   "owned": 1.4,
    "severity": "WARNING",
    "tag": "-",
-   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
+   "message": "worsened 100% -> 75% (Foot injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 43,
+   "name": "Tielemans",
+   "position": "MID",
+   "price": 5.5,
+   "owned": 1.0,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Knee injury - 75% chance of playing)"
+  },
+  {
+   "element_id": 7,
+   "name": "Lewis-Skelly",
+   "position": "MID",
+   "price": 5.2,
+   "owned": 0.4,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Unspecified injury - 75% chance of playing)"
   },
   {
    "element_id": 483,
@@ -83,6 +113,16 @@
    "severity": "WARNING",
    "tag": "-",
    "message": "new news: Hip injury - 25% chance of playing"
+  },
+  {
+   "element_id": 421,
+   "name": "Heaven",
+   "position": "DEF",
+   "price": 4.2,
+   "owned": 0.2,
+   "severity": "WARNING",
+   "tag": "-",
+   "message": "worsened 100% -> 75% (Illness - 75% chance of playing)"
   },
   {
    "element_id": 247,
@@ -122,7 +162,37 @@
    "owned": 4.4,
    "severity": "GOOD",
    "tag": "-",
-   "message": "improved 0% -> 50%"
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 201,
+   "name": "Muñoz",
+   "position": "DEF",
+   "price": 5.1,
+   "owned": 3.2,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 627,
+   "name": "Barcola",
+   "position": "MID",
+   "price": 7.9,
+   "owned": 1.8,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 419,
+   "name": "Martinez",
+   "position": "DEF",
+   "price": 4.8,
+   "owned": 0.8,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 371,
@@ -135,11 +205,41 @@
    "message": "improved 0% -> 50%"
   },
   {
+   "element_id": 377,
+   "name": "Munoz",
+   "position": "MID",
+   "price": 6.4,
+   "owned": 0.6,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
    "element_id": 280,
    "name": "Coyle",
    "position": "DEF",
    "price": 4.0,
    "owned": 0.5,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 162,
+   "name": "Andrey Santos",
+   "position": "MID",
+   "price": 4.6,
+   "owned": 0.4,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 581,
+   "name": "Diomande",
+   "position": "DEF",
+   "price": 5.3,
+   "owned": 0.4,
    "severity": "GOOD",
    "tag": "-",
    "message": "cleared - news removed, fit again"
@@ -152,7 +252,27 @@
    "owned": 0.2,
    "severity": "GOOD",
    "tag": "-",
-   "message": "improved 25% -> 50%"
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 193,
+   "name": "Wright",
+   "position": "FWD",
+   "price": 5.3,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
+  },
+  {
+   "element_id": 297,
+   "name": "Gyabi",
+   "position": "MID",
+   "price": 4.4,
+   "owned": 0.0,
+   "severity": "GOOD",
+   "tag": "-",
+   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 547,
@@ -162,7 +282,7 @@
    "owned": 0.0,
    "severity": "GOOD",
    "tag": "-",
-   "message": "improved 0% -> 50%"
+   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 548,
@@ -172,7 +292,7 @@
    "owned": 0.0,
    "severity": "GOOD",
    "tag": "-",
-   "message": "improved 50% -> 75%"
+   "message": "cleared - news removed, fit again"
   },
   {
    "element_id": 576,
@@ -190,28 +310,28 @@
    "name": "Rogers",
    "old": 8.1,
    "new": 8.2,
-   "owned": 45.5,
+   "owned": 45.6,
    "direction": "up"
   },
   {
    "name": "João Pedro",
    "old": 7.8,
    "new": 7.9,
-   "owned": 41.4,
+   "owned": 41.6,
    "direction": "up"
   },
   {
    "name": "Wirtz",
    "old": 8.0,
    "new": 8.2,
-   "owned": 39.2,
+   "owned": 39.3,
    "direction": "up"
   },
   {
    "name": "Tavernier",
    "old": 6.6,
    "new": 6.5,
-   "owned": 21.6,
+   "owned": 21.4,
    "direction": "down"
   },
   {
@@ -225,15 +345,22 @@
    "name": "Isak",
    "old": 9.1,
    "new": 9.0,
-   "owned": 17.4,
+   "owned": 17.3,
    "direction": "down"
   },
   {
    "name": "Evanilson",
    "old": 6.5,
    "new": 6.4,
-   "owned": 15.9,
+   "owned": 15.7,
    "direction": "down"
+  },
+  {
+   "name": "Bogle",
+   "old": 4.9,
+   "new": 5.0,
+   "owned": 13.6,
+   "direction": "up"
   },
   {
    "name": "Konsa",
@@ -241,13 +368,6 @@
    "new": 4.4,
    "owned": 13.5,
    "direction": "down"
-  },
-  {
-   "name": "Bogle",
-   "old": 4.9,
-   "new": 5.0,
-   "owned": 13.5,
-   "direction": "up"
   },
   {
    "name": "Jacquet",
@@ -260,7 +380,7 @@
    "name": "Hill",
    "old": 6.0,
    "new": 5.9,
-   "owned": 10.4,
+   "owned": 10.3,
    "direction": "down"
   },
   {
